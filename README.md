@@ -28,6 +28,21 @@ Each list below is the same data as the API, on one page per medicine, with ever
 
 Compounded medicines are not FDA-approved. A listed price is what the provider's page stated on the day shown, not a quote for any one patient.
 
+## Price questions, one page each
+
+Each of these pages answers one question from the day's prices, with the figure, the providers behind it and the page every price was read on:
+
+- What compounded tirzepatide costs a month: [glp1prices.co/tirzepatide/monthly-cost](https://glp1prices.co/tirzepatide/monthly-cost); semaglutide: [glp1prices.co/semaglutide/monthly-cost](https://glp1prices.co/semaglutide/monthly-cost)
+- What it costs per milligram: [tirzepatide per mg](https://glp1prices.co/tirzepatide/price-per-mg), [semaglutide per mg](https://glp1prices.co/semaglutide/price-per-mg)
+- What a year of treatment costs: [tirzepatide per year](https://glp1prices.co/tirzepatide/cost-per-year), [semaglutide per year](https://glp1prices.co/semaglutide/cost-per-year)
+- Where it is cheapest today: [cheapest compounded tirzepatide](https://glp1prices.co/cheapest/tirzepatide), [cheapest compounded semaglutide](https://glp1prices.co/cheapest/semaglutide), [cheapest GLP-1 of any kind](https://glp1prices.co/cheapest/glp-1)
+- What a longer plan saves: [tirzepatide by plan length](https://glp1prices.co/tirzepatide/plans), [semaglutide by plan length](https://glp1prices.co/semaglutide/plans)
+- Tablets, drops and other forms with no injection: [oral tirzepatide](https://glp1prices.co/tirzepatide/oral), [oral semaglutide and the Wegovy pill](https://glp1prices.co/semaglutide/oral)
+- Brand-name forms: [Zepbound vials](https://glp1prices.co/brands/zepbound/vial), [the Wegovy pill](https://glp1prices.co/brands/wegovy/pill)
+- This week's offers from the providers themselves: [glp1prices.co/prices/deals](https://glp1prices.co/prices/deals)
+- One provider against another: [glp1prices.co/compare](https://glp1prices.co/compare); every provider and its prices: [glp1prices.co/providers](https://glp1prices.co/providers)
+- Prices where you live: [by state](https://glp1prices.co/prices/states); what your health plan covers in 2027: [glp1prices.co/coverage](https://glp1prices.co/coverage)
+
 ## Ask your assistant
 
 | Tool | What it answers | Try asking |
