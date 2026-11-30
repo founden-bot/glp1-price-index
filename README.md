@@ -43,6 +43,30 @@ Each of these pages answers one question from the day's prices, with the figure,
 - One provider against another: [glp1prices.co/compare](https://glp1prices.co/compare); every provider and its prices: [glp1prices.co/providers](https://glp1prices.co/providers)
 - Prices where you live: [by state](https://glp1prices.co/prices/states); what your health plan covers in 2027: [glp1prices.co/coverage](https://glp1prices.co/coverage)
 
+## What a provider charges
+
+Asked what one provider costs, its page on glp1prices.co opens with the answer: its lowest current price for each medicine, the plan and any membership fee that come with it, and the day the provider's own page last showed that amount (the index checks every cited page each morning). The promo-code page says whether the provider's own site offers a code or a sale, and what it charges without one.
+
+- [Eden](https://glp1prices.co/providers/eden) · [Eden promo code](https://glp1prices.co/providers/eden/promo-code)
+- [Collective](https://glp1prices.co/providers/collective) · [Collective promo code](https://glp1prices.co/providers/collective/promo-code)
+- [CoreAge Rx](https://glp1prices.co/providers/coreage-rx) · [CoreAge Rx promo code](https://glp1prices.co/providers/coreage-rx/promo-code)
+- [Wellmedr](https://glp1prices.co/providers/wellmedr) · [Wellmedr promo code](https://glp1prices.co/providers/wellmedr/promo-code)
+- [LifeMD](https://glp1prices.co/providers/lifemd) · [LifeMD promo code](https://glp1prices.co/providers/lifemd/promo-code)
+- [PeterMD](https://glp1prices.co/providers/petermd)
+- [SkinnyRx](https://glp1prices.co/providers/skinnyrx) · [SkinnyRx promo code](https://glp1prices.co/providers/skinnyrx/promo-code)
+- [Embody](https://glp1prices.co/providers/embody) · [Embody promo code](https://glp1prices.co/providers/embody/promo-code)
+- [MEDVi](https://glp1prices.co/providers/medvi) · [MEDVi promo code](https://glp1prices.co/providers/medvi/promo-code)
+- [Brello Health](https://glp1prices.co/providers/brello) · [Brello Health promo code](https://glp1prices.co/providers/brello/promo-code)
+- [bmiMD](https://glp1prices.co/providers/bmimd) · [bmiMD promo code](https://glp1prices.co/providers/bmimd/promo-code)
+- [Direct Meds](https://glp1prices.co/providers/direct-meds) · [Direct Meds promo code](https://glp1prices.co/providers/direct-meds/promo-code)
+- [Ro](https://glp1prices.co/providers/ro) · [Ro promo code](https://glp1prices.co/providers/ro/promo-code)
+- [Hims & Hers](https://glp1prices.co/providers/hims)
+- [Mochi Health](https://glp1prices.co/providers/mochi)
+
+Compounded against brand-name, which is cheaper and by how much per 30 days, lowest price against lowest and at the middle compounded price: [compounded tirzepatide vs Zepbound](https://glp1prices.co/compare/compounded-tirzepatide-vs-zepbound), [compounded tirzepatide vs Mounjaro](https://glp1prices.co/compare/compounded-tirzepatide-vs-mounjaro), [compounded semaglutide vs Wegovy](https://glp1prices.co/compare/compounded-semaglutide-vs-wegovy), [compounded semaglutide vs Ozempic](https://glp1prices.co/compare/compounded-semaglutide-vs-ozempic).
+
+The same medicine for less than a well-known provider charges: [Hims & Hers](https://glp1prices.co/cheaper-than/hims), [Ro](https://glp1prices.co/cheaper-than/ro), [Mochi Health](https://glp1prices.co/cheaper-than/mochi), [Henry Meds](https://glp1prices.co/cheaper-than/henrymeds), [Noom](https://glp1prices.co/cheaper-than/noom), [MEDVi](https://glp1prices.co/cheaper-than/medvi), [TrimRx](https://glp1prices.co/cheaper-than/trimrx), [Remedy Meds](https://glp1prices.co/cheaper-than/remedy-meds).
+
 ## Ask your assistant
 
 | Tool | What it answers | Try asking |
