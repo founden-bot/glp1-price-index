@@ -12,6 +12,7 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **RSS feed:** `https://glp1prices.co/feed.xml` (one item each day the index is read, and one per monthly report)
 - **Dataset:** November 2026 edition, 1,224 prices from 510 providers: [`glp1prices-november-2026.csv`](glp1prices-november-2026.csv) here, and on Zenodo as [10.5281/zenodo.24523120](https://doi.org/10.5281/zenodo.24523120)
 - **Official MCP Registry:** `co.glp1prices/glp1-price-index`
+- **Apify Store:** [`glp1prices-co/glp1-price-lookup`](https://apify.com/glp1prices-co/glp1-price-lookup), the index by weekly dose as an Apify Actor, for schedules, integrations and agents that run on Apify
 
 ## Ask your assistant
 
@@ -65,6 +66,16 @@ Paste one line and your readers see today's lowest prices, updated daily. The li
 ```
 
 Lists: `index` (the index at a glance), `compounded-tirzepatide`, `compounded-semaglutide`, `zepbound`, `wegovy`, `mounjaro`, `ozempic`. Settings: `source` (your site's name, so visits you send count as yours), `rows` (1 to 10), `theme` (`light`, `dark` or `auto`). More at [glp1prices.co/developers](https://glp1prices.co/developers).
+
+## Run it on Apify
+
+The Actor [GLP-1 Prices by Dose](https://apify.com/glp1prices-co/glp1-price-lookup) returns the index as an Apify dataset (CSV, Excel, JSON): every provider's price for compounded tirzepatide or semaglutide at each weekly dose, or a full current list including the brands, with cost per 30 days, per weekly injection and per mg, the source page and the day it was read. It suits a schedule that keeps a price sheet current, a Make, Zapier or n8n flow, or an agent that calls Apify Actors through Apify's MCP server. Apify charges $3 per 1,000 price rows; prices that cannot be put on a 30-day basis come free.
+
+```json
+{ "view": "by_dose", "medicines": ["tirzepatide"], "doses": ["5"], "maxRows": 50 }
+```
+
+Ready-made inputs: [tirzepatide 5 mg](https://apify.com/glp1prices-co/glp1-price-lookup/examples/tirzepatide-5-mg-price), [tirzepatide cost per mg](https://apify.com/glp1prices-co/glp1-price-lookup/examples/tirzepatide-cost-per-mg), [semaglutide 1 mg](https://apify.com/glp1prices-co/glp1-price-lookup/examples/semaglutide-1-mg-price), [cheapest compounded tirzepatide](https://apify.com/glp1prices-co/glp1-price-lookup/examples/cheapest-compounded-tirzepatide), [brand-name cash prices](https://apify.com/glp1prices-co/glp1-price-lookup/examples/brand-name-glp1-cash-prices).
 
 ## How the prices are read
 
