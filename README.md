@@ -14,6 +14,20 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **Official MCP Registry:** `co.glp1prices/glp1-price-index`
 - **Apify Store:** [`glp1prices-co/glp1-price-lookup`](https://apify.com/glp1prices-co/glp1-price-lookup), the index by weekly dose as an Apify Actor, for schedules, integrations and agents that run on Apify
 
+## The price pages
+
+Each list below is the same data as the API, on one page per medicine, with every provider's price, its dose, its plan and the day it was read:
+
+- [Compounded tirzepatide prices](https://glp1prices.co/tirzepatide), by dose ([2.5 mg](https://glp1prices.co/tirzepatide/2-5-mg) to [15 mg](https://glp1prices.co/tirzepatide/15-mg)) and per month
+- [Compounded semaglutide prices](https://glp1prices.co/semaglutide), by dose ([0.25 mg](https://glp1prices.co/semaglutide/0-25-mg) to [2.4 mg](https://glp1prices.co/semaglutide/2-4-mg))
+- [Wegovy price without insurance](https://glp1prices.co/brands/wegovy), pen and pill, from NovoCare, pharmacies and online clinics
+- [Zepbound price without insurance](https://glp1prices.co/brands/zepbound), vials and KwikPen, from LillyDirect, pharmacies and online clinics
+- [Ozempic](https://glp1prices.co/brands/ozempic) and [Mounjaro](https://glp1prices.co/brands/mounjaro) cash prices
+- [Compounded tirzepatide vs semaglutide](https://glp1prices.co/tirzepatide-vs-semaglutide), the two lists side by side
+- [Every GLP-1 price on one page](https://glp1prices.co/prices)
+
+Compounded medicines are not FDA-approved. A listed price is what the provider's page stated on the day shown, not a quote for any one patient.
+
 ## Ask your assistant
 
 | Tool | What it answers | Try asking |
