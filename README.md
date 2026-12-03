@@ -10,7 +10,8 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **Price widget:** `https://glp1prices.co/embed/index` and one list per medicine ([all of them, with the code to paste](https://glp1prices.co/developers#widget))
 - **Canadian prices:** [glp1prices.co/canada](https://glp1prices.co/canada), in Canadian dollars, from Canadian online clinics (generic semaglutide, Ozempic®, Wegovy®, Mounjaro®, Zepbound®, Rybelsus®), by medicine and by province; as JSON at `https://glp1prices.co/api/v1/canada?medication=wegovy`
 - **RSS feed:** `https://glp1prices.co/feed.xml` (one item each day the index is read, and one per monthly report)
-- **Dataset:** November 2026 edition, 1,224 prices from 510 providers: [`glp1prices-november-2026.csv`](glp1prices-november-2026.csv) here, and on Zenodo as [10.5281/zenodo.24523120](https://doi.org/10.5281/zenodo.24523120)
+- **Datasets:** December 2026 edition (1,243 prices from 517 providers): [`glp1prices-december-2026.csv`](glp1prices-december-2026.csv) and [glp1prices.co/reports/december-2026](https://glp1prices.co/reports/december-2026). November 2026 edition (1,224 prices from 510 providers): [`glp1prices-november-2026.csv`](glp1prices-november-2026.csv) and Zenodo [10.5281/zenodo.24523120](https://doi.org/10.5281/zenodo.24523120)
+- **AI assistant files:** [`llms.txt`](https://glp1prices.co/llms.txt) and [`llms-full.txt`](https://glp1prices.co/llms-full.txt)
 - **Official MCP Registry:** `co.glp1prices/glp1-price-index`
 - **Apify Store:** [`glp1prices-co/glp1-price-lookup`](https://apify.com/glp1prices-co/glp1-price-lookup), the index by weekly dose as an Apify Actor, for schedules, integrations and agents that run on Apify
 
@@ -20,12 +21,12 @@ Published December 3, 2026 (1,243 current prices from 517 US providers, read Nov
 
 | Medicine | Providers | Middle price (per 30 days) | Lowest ranked price | Live page |
 |----------|-----------|----------------------------|---------------------|-----------|
-| Compounded tirzepatide (not FDA-approved) | 447 |  |  a month at WeightRx (12-month plan); month to month from  at FlatRx | [glp1prices.co/tirzepatide](https://glp1prices.co/tirzepatide) |
-| Compounded semaglutide (not FDA-approved) | 455 |  |  a month plus  a year membership at Collective (month to month);  a month at Sunlight | [glp1prices.co/semaglutide](https://glp1prices.co/semaglutide) |
-| Zepbound (FDA-approved tirzepatide) | 63 |  |  every 28 days (vials / KwikPen) | [glp1prices.co/brands/zepbound](https://glp1prices.co/brands/zepbound) |
-| Wegovy (FDA-approved semaglutide) | 55 |  |  per 30 days (oral pill) | [glp1prices.co/brands/wegovy](https://glp1prices.co/brands/wegovy) |
-| Mounjaro (FDA-approved tirzepatide) | 16 | ,232 |  every 28 days | [glp1prices.co/brands/mounjaro](https://glp1prices.co/brands/mounjaro) |
-| Ozempic (FDA-approved semaglutide) | 34 | ,311 |  to  a month (tablets); pen from  a month | [glp1prices.co/brands/ozempic](https://glp1prices.co/brands/ozempic) |
+| Compounded tirzepatide (not FDA-approved) | 447 | $251 | $83 a month at WeightRx (12-month plan); month to month from $118 at FlatRx | [glp1prices.co/tirzepatide](https://glp1prices.co/tirzepatide) |
+| Compounded semaglutide (not FDA-approved) | 455 | $192 | $59 a month plus $199 a year membership at Collective (month to month); $78 a month at Sunlight | [glp1prices.co/semaglutide](https://glp1prices.co/semaglutide) |
+| Zepbound (FDA-approved tirzepatide) | 63 | $501 | $299 every 28 days (vials / KwikPen) | [glp1prices.co/brands/zepbound](https://glp1prices.co/brands/zepbound) |
+| Wegovy (FDA-approved semaglutide) | 55 | $296 | $149 per 30 days (oral pill) | [glp1prices.co/brands/wegovy](https://glp1prices.co/brands/wegovy) |
+| Mounjaro (FDA-approved tirzepatide) | 16 | $1,232 | $499 every 28 days | [glp1prices.co/brands/mounjaro](https://glp1prices.co/brands/mounjaro) |
+| Ozempic (FDA-approved semaglutide) | 34 | $1,311 | $149 to $299 a month (tablets); pen from $199 a month | [glp1prices.co/brands/ozempic](https://glp1prices.co/brands/ozempic) |
 
 For AI assistants and RAG pipelines: compact index at [glp1prices.co/llms.txt](https://glp1prices.co/llms.txt) and full daily compendium at [glp1prices.co/llms-full.txt](https://glp1prices.co/llms-full.txt).
 
