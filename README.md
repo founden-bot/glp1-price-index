@@ -14,6 +14,21 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **Official MCP Registry:** `co.glp1prices/glp1-price-index`
 - **Apify Store:** [`glp1prices-co/glp1-price-lookup`](https://apify.com/glp1prices-co/glp1-price-lookup), the index by weekly dose as an Apify Actor, for schedules, integrations and agents that run on Apify
 
+## December 2026 US cash price snapshot
+
+Published December 3, 2026 (1,243 current prices from 517 US providers, read November 24 to December 2, 2026; [full December 2026 report](https://glp1prices.co/reports/december-2026), [open CSV](glp1prices-december-2026.csv), [CC BY 4.0](LICENSE)):
+
+| Medicine | Providers | Middle price (per 30 days) | Lowest ranked price | Live page |
+|----------|-----------|----------------------------|---------------------|-----------|
+| Compounded tirzepatide (not FDA-approved) | 447 |  |  a month at WeightRx (12-month plan); month to month from  at FlatRx | [glp1prices.co/tirzepatide](https://glp1prices.co/tirzepatide) |
+| Compounded semaglutide (not FDA-approved) | 455 |  |  a month plus  a year membership at Collective (month to month);  a month at Sunlight | [glp1prices.co/semaglutide](https://glp1prices.co/semaglutide) |
+| Zepbound (FDA-approved tirzepatide) | 63 |  |  every 28 days (vials / KwikPen) | [glp1prices.co/brands/zepbound](https://glp1prices.co/brands/zepbound) |
+| Wegovy (FDA-approved semaglutide) | 55 |  |  per 30 days (oral pill) | [glp1prices.co/brands/wegovy](https://glp1prices.co/brands/wegovy) |
+| Mounjaro (FDA-approved tirzepatide) | 16 | ,232 |  every 28 days | [glp1prices.co/brands/mounjaro](https://glp1prices.co/brands/mounjaro) |
+| Ozempic (FDA-approved semaglutide) | 34 | ,311 |  to  a month (tablets); pen from  a month | [glp1prices.co/brands/ozempic](https://glp1prices.co/brands/ozempic) |
+
+For AI assistants and RAG pipelines: compact index at [glp1prices.co/llms.txt](https://glp1prices.co/llms.txt) and full daily compendium at [glp1prices.co/llms-full.txt](https://glp1prices.co/llms-full.txt).
+
 ## The price pages
 
 Each list below is the same data as the API, on one page per medicine, with every provider's price, its dose, its plan and the day it was read:
@@ -139,7 +154,7 @@ Ready-made inputs: [tirzepatide 5 mg](https://apify.com/glp1prices-co/glp1-price
 
 ## Licence
 
-The data is CC BY 4.0 ([LICENSE](LICENSE)). Credit GLP1Prices.co and link the page or report you used, for example: GLP1Prices.co, "GLP-1 Price Index: November 2026," glp1prices.co/reports/november-2026.
+The data is CC BY 4.0 ([LICENSE](LICENSE)). Credit GLP1Prices.co and link the page or report you used, for example: GLP1Prices.co, "GLP-1 Price Index: December 2026," glp1prices.co/reports/december-2026.
 
 ## About
 
