@@ -1,0 +1,202 @@
+{
+  "index": "GLP1Prices.co",
+  "generated_on": "2026-12-03",
+  "license": "CC BY 4.0",
+  "attribution": "GLP1Prices.co (https://glp1prices.co)",
+  "comparisons": [
+    {
+      "product": "Wegovy pill",
+      "strength": "1.5 mg",
+      "reviewed_on": "2026-12-02",
+      "page": "https://glp1prices.co/brands/wegovy/pill#cash-pay-total",
+      "options": [
+        {
+          "provider": "NovoCare (Novo Nordisk)",
+          "requires_existing_prescription": true,
+          "charges": [
+            {
+              "period": "Per 30-day fill",
+              "medication_usd": 149,
+              "care_usd": 0,
+              "total_usd": 149,
+              "starting_price": false
+            }
+          ],
+          "eligibility": "Your prescriber sends a valid Wegovy prescription to NovoCare. The cash price is for one 30-tablet bottle and is paid outside insurance.",
+          "additional_costs": null,
+          "price_checked_on": "2026-12-02",
+          "price_source_url": "https://www.novocare.com/patient/medicines/wegovy/savings-offer.html",
+          "terms_source_urls": [
+            "https://www.novocare.com/eligibility/delivery.html"
+          ]
+        },
+        {
+          "provider": "Sesame",
+          "requires_existing_prescription": false,
+          "charges": [
+            {
+              "period": "First month",
+              "medication_usd": 149,
+              "care_usd": 99,
+              "total_usd": 248,
+              "starting_price": false
+            },
+            {
+              "period": "Later, at the same strength",
+              "medication_usd": 149,
+              "care_usd": 99,
+              "total_usd": 248,
+              "starting_price": false
+            }
+          ],
+          "eligibility": "Insurance is optional for the care plan. A Sesame clinician reviews your intake and can send a prescription to NovoCare for a separate cash payment.",
+          "additional_costs": "Lab work can cost extra in AZ, HI, ND, NJ, NY, OK, RI, SD and WY, or when done outside Quest Diagnostics.",
+          "price_checked_on": "2026-12-02",
+          "price_source_url": "https://sesamecare.com/service/online-weight-loss-program",
+          "terms_source_urls": [
+            "https://sesamecare.com/medication/wegovy-pill"
+          ]
+        },
+        {
+          "provider": "Ro",
+          "requires_existing_prescription": false,
+          "charges": [
+            {
+              "period": "First month",
+              "medication_usd": 149,
+              "care_usd": 39,
+              "total_usd": 188,
+              "starting_price": true
+            },
+            {
+              "period": "Later, at the same strength",
+              "medication_usd": 149,
+              "care_usd": 149,
+              "total_usd": 298,
+              "starting_price": false
+            }
+          ],
+          "eligibility": "The advertised starting price is for new patients paying cash for the pill. Ro excludes Medicaid and some other government plans. Other government coverage may qualify for certain cash options, which Ro checks.",
+          "additional_costs": null,
+          "price_checked_on": "2026-12-02",
+          "price_source_url": "https://ro.co/weight-loss/pricing/",
+          "terms_source_urls": [
+            "https://ro.co/weight-loss/wegovy-pill/",
+            "https://ro.co/weight-loss/insurance/"
+          ]
+        },
+        {
+          "provider": "LifeMD",
+          "requires_existing_prescription": false,
+          "charges": [
+            {
+              "period": "First month",
+              "medication_usd": 149,
+              "care_usd": 39,
+              "total_usd": 188,
+              "starting_price": true
+            },
+            {
+              "period": "Later, at the same strength",
+              "medication_usd": null,
+              "care_usd": 149,
+              "total_usd": null,
+              "starting_price": false
+            }
+          ],
+          "eligibility": "LifeMD publishes a starting price for new patients whose prescription is not covered. It gives no price by strength. LifeMD's weight-management FAQ lists exclusions for Medicare, Medicaid, TRICARE and other government coverage. Confirm your coverage with LifeMD before enrolling.",
+          "additional_costs": null,
+          "price_checked_on": "2026-12-02",
+          "price_source_url": "https://lifemd.com/weight-care/wegovy-pill-no-injection-v3a/",
+          "terms_source_urls": [
+            "https://lifemd.com/weight-management/"
+          ]
+        }
+      ]
+    },
+    {
+      "product": "Zepbound vial",
+      "strength": "2.5 mg",
+      "reviewed_on": "2026-12-02",
+      "page": "https://glp1prices.co/brands/zepbound/vial#cash-pay-total",
+      "options": [
+        {
+          "provider": "LillyDirect (Eli Lilly)",
+          "requires_existing_prescription": true,
+          "charges": [
+            {
+              "period": "Per 28-day fill",
+              "medication_usd": 299,
+              "care_usd": 0,
+              "total_usd": 299,
+              "starting_price": false
+            }
+          ],
+          "eligibility": "Your prescriber sends a Zepbound vial prescription to LillyDirect for cash payment. The price covers four single-dose vials for 28 days.",
+          "additional_costs": "LillyDirect says needles and syringes are purchased separately.",
+          "price_checked_on": "2026-12-02",
+          "price_source_url": "https://www.lilly.com/lillydirect/zepbound",
+          "terms_source_urls": [
+            "https://zepbound.lilly.com/hcp/coverage-savings"
+          ]
+        },
+        {
+          "provider": "Sesame",
+          "requires_existing_prescription": false,
+          "charges": [
+            {
+              "period": "One fill plus one month of care",
+              "medication_usd": 299,
+              "care_usd": 99,
+              "total_usd": 398,
+              "starting_price": false
+            },
+            {
+              "period": "Later, per fill plus a month of care",
+              "medication_usd": 299,
+              "care_usd": 99,
+              "total_usd": 398,
+              "starting_price": false
+            }
+          ],
+          "eligibility": "If a Sesame clinician issues a vial prescription, ask them to send it to LillyDirect. Sesame bills care monthly, and LillyDirect bills for each 28-day fill.",
+          "additional_costs": "Lab work can cost extra in AZ, HI, ND, NJ, NY, OK, RI, SD and WY, or when done outside Quest Diagnostics.",
+          "price_checked_on": "2026-12-02",
+          "price_source_url": "https://sesamecare.com/medication/zepbound",
+          "terms_source_urls": [
+            "https://sesamecare.com/service/online-weight-loss-program",
+            "https://www.lilly.com/lillydirect/zepbound"
+          ]
+        },
+        {
+          "provider": "LifeMD",
+          "requires_existing_prescription": false,
+          "charges": [
+            {
+              "period": "First month",
+              "medication_usd": 299,
+              "care_usd": 75,
+              "total_usd": 374,
+              "starting_price": true
+            },
+            {
+              "period": "Later, at the same strength",
+              "medication_usd": null,
+              "care_usd": 149,
+              "total_usd": null,
+              "starting_price": false
+            }
+          ],
+          "eligibility": "LifeMD publishes a starting price for new patients whose prescription is not covered. It gives no price by strength. LifeMD's weight-management FAQ lists exclusions for Medicare, Medicaid, TRICARE and other government coverage. Confirm your coverage with LifeMD before enrolling.",
+          "additional_costs": "The vial requires needles and syringes, which may cost extra.",
+          "price_checked_on": "2026-12-02",
+          "price_source_url": "https://lifemd.com/weight-care/lillydirect/zepbound-kwikpen-foundayo/",
+          "terms_source_urls": [
+            "https://lifemd.com/weight-management/",
+            "https://www.lilly.com/lillydirect/zepbound"
+          ]
+        }
+      ]
+    }
+  ]
+}
