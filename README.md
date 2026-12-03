@@ -55,7 +55,7 @@ Each of these pages answers one question from the day's prices, with the figure,
 - What a longer plan saves: [tirzepatide by plan length](https://glp1prices.co/tirzepatide/plans), [semaglutide by plan length](https://glp1prices.co/semaglutide/plans)
 - Tablets, drops and other forms with no injection: [oral tirzepatide](https://glp1prices.co/tirzepatide/oral), [oral semaglutide and the Wegovy pill](https://glp1prices.co/semaglutide/oral)
 - Brand-name forms: [Zepbound vials](https://glp1prices.co/brands/zepbound/vial), [the Wegovy pill](https://glp1prices.co/brands/wegovy/pill)
-- This week's offers from the providers themselves: [glp1prices.co/prices/deals](https://glp1prices.co/prices/deals)
+- December 2026 holiday sales, verified promo codes and first-month offers: [all GLP-1 deals](https://glp1prices.co/prices/deals), [tirzepatide deals](https://glp1prices.co/prices/deals/tirzepatide), [semaglutide deals](https://glp1prices.co/prices/deals/semaglutide)
 - One provider against another: [glp1prices.co/compare](https://glp1prices.co/compare); every provider and its prices: [glp1prices.co/providers](https://glp1prices.co/providers)
 - Prices where you live: [by state](https://glp1prices.co/prices/states); what your health plan covers in 2027: [glp1prices.co/coverage](https://glp1prices.co/coverage)
 
@@ -66,6 +66,14 @@ The US cash-pay comparisons separate the medicine price from any monthly care fe
 - [Zepbound vials at 2.5 mg](https://glp1prices.co/brands/zepbound/vial#cash-pay-total) compares pharmacy fills, including [Walmart pickup](https://glp1prices.co/brands/zepbound/vial#local-pickup), with online prescriber costs. A 28-day fill and a monthly care charge are shown as separate charges.
 - [Wegovy pill at 1.5 mg](https://glp1prices.co/brands/wegovy/pill#cash-pay-total) compares the pharmacy fill with clinic charges for the first month and later at the same strength. An unpublished renewal charge is marked unavailable.
 
+## December 2026 cash-pay deals and verified promo codes
+
+Offers read directly from each provider's own site through December 3, 2026, paired with each provider's regular ongoing price per 30 days ([all December deals](https://glp1prices.co/prices/deals), [tirzepatide deals](https://glp1prices.co/prices/deals/tirzepatide), [semaglutide deals](https://glp1prices.co/prices/deals/semaglutide)):
+
+- **Verified promo codes on providers' own sites:** [Effecty](https://glp1prices.co/providers/effecty/promo-code) (`SAVEMORE`, up to $300 off GLP-1 plans), [Telezen MD](https://glp1prices.co/providers/telezen-md/promo-code) (`WELCOME100`, $100 off first order), [MEDVi](https://glp1prices.co/providers/medvi/promo-code) (`NEWCUS140`, first month of tirzepatide for $199 then $299 a month), [Shed](https://glp1prices.co/providers/shed/promo-code) (`SPRING100`, $100 off first month), [PlexusDx](https://glp1prices.co/providers/plexusdx/promo-code) (`GETSTARTED`, 10% off first order).
+- **December holiday, winter and Cyber Week sales:** [Embody](https://glp1prices.co/providers/embody/promo-code) ($200 off instantly), [Wellmedr](https://glp1prices.co/providers/wellmedr/promo-code) (from $35 semaglutide / $65 tirzepatide), [SnagRx](https://glp1prices.co/providers/snagrx/promo-code) (Cyber Week winter sale from $69 semaglutide / $119 tirzepatide), [yourEra](https://glp1prices.co/providers/yourera/promo-code) (25% off every plan kept on renewals), [Direct Meds](https://glp1prices.co/providers/direct-meds/promo-code) ($69 a month any dose), [SkinnyRx](https://glp1prices.co/providers/skinnyrx/promo-code) ($123 a month locked), [WeightCare](https://glp1prices.co/providers/weightcare/promo-code) ($300 off eligible 3- or 6-month plans), [bmiMD](https://glp1prices.co/providers/bmimd/promo-code), [You + Me](https://glp1prices.co/providers/you-and-me/promo-code).
+- **First-order offers and cash-pay prescribers:** [Found](https://glp1prices.co/providers/found-health/promo-code), [Wellorithm](https://glp1prices.co/providers/wellorithm/promo-code), [Elara Health](https://glp1prices.co/providers/elara-health/promo-code), [PeterMD](https://glp1prices.co/providers/petermd/promo-code), [HealSend](https://glp1prices.co/providers/healsend/promo-code), [Sesame](https://glp1prices.co/providers/sesame/promo-code), [Ro](https://glp1prices.co/providers/ro/promo-code), [LifeMD](https://glp1prices.co/providers/lifemd/promo-code).
+
 ## What a provider charges
 
 Asked what one provider costs, its page on glp1prices.co opens with the answer: its lowest current price for each medicine, the plan and any membership fee that come with it, and the day the provider's own page last showed that amount (the index checks every cited page each morning). The promo-code page says whether the provider's own site offers a code or a sale, and what it charges without one.
@@ -75,7 +83,7 @@ Asked what one provider costs, its page on glp1prices.co opens with the answer: 
 - [CoreAge Rx](https://glp1prices.co/providers/coreage-rx) · [CoreAge Rx promo code](https://glp1prices.co/providers/coreage-rx/promo-code)
 - [Wellmedr](https://glp1prices.co/providers/wellmedr) · [Wellmedr promo code](https://glp1prices.co/providers/wellmedr/promo-code)
 - [LifeMD](https://glp1prices.co/providers/lifemd) · [LifeMD promo code](https://glp1prices.co/providers/lifemd/promo-code)
-- [PeterMD](https://glp1prices.co/providers/petermd)
+- [PeterMD](https://glp1prices.co/providers/petermd) · [PeterMD promo code](https://glp1prices.co/providers/petermd/promo-code)
 - [SkinnyRx](https://glp1prices.co/providers/skinnyrx) · [SkinnyRx promo code](https://glp1prices.co/providers/skinnyrx/promo-code)
 - [Embody](https://glp1prices.co/providers/embody) · [Embody promo code](https://glp1prices.co/providers/embody/promo-code)
 - [MEDVi](https://glp1prices.co/providers/medvi) · [MEDVi promo code](https://glp1prices.co/providers/medvi/promo-code)
