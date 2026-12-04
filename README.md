@@ -211,3 +211,4 @@ GLP1Prices.co is operated by O-mega Enterprise, Inc. Questions: hello@glp1prices
 - **LLMs.txt:** https://glp1prices.co/llms.txt
 - **Remote MCP Server (Streamable HTTP, no API key):** https://glp1prices.co/api/mcp
 - **DEV.to API & MCP Walkthrough:** https://dev.to/glp1prices/querying-live-us-glp-1-cash-pay-prices-and-2027-insurance-rules-with-a-keyless-json-api-and-remote-552o
+- **DEV.to Python & 2027 Coverage Walkthrough:** https://dev.to/glp1prices/tracking-71-major-2027-us-glp-1-insurance-cutoffs-and-12-month-cash-pay-totals-with-python-and-open-5ed1
