@@ -178,6 +178,11 @@ The Actor [GLP-1 Prices by Dose](https://apify.com/glp1prices-co/glp1-price-look
 
 Ready-made inputs: [tirzepatide 5 mg](https://apify.com/glp1prices-co/glp1-price-lookup/examples/tirzepatide-5-mg-price), [tirzepatide cost per mg](https://apify.com/glp1prices-co/glp1-price-lookup/examples/tirzepatide-cost-per-mg), [semaglutide 1 mg](https://apify.com/glp1prices-co/glp1-price-lookup/examples/semaglutide-1-mg-price), [cheapest compounded tirzepatide](https://apify.com/glp1prices-co/glp1-price-lookup/examples/cheapest-compounded-tirzepatide), [brand-name cash prices](https://apify.com/glp1prices-co/glp1-price-lookup/examples/brand-name-glp1-cash-prices).
 
+
+## 2027 Insurance Coverage Cutoffs and Cash-Pay Switch
+
+See [COVERAGE-2027.md](COVERAGE-2027.md) for the verified 71-plan table of 2027 US weight-loss GLP-1 coverage decisions (with primary payer quotes and live cash-pay clinic comparisons): [2027 Coverage Hub](https://glp1prices.co/coverage), [CVS Caremark](https://glp1prices.co/coverage/cvs-caremark), [Express Scripts](https://glp1prices.co/coverage/express-scripts), [UnitedHealthcare](https://glp1prices.co/coverage/unitedhealthcare), [Aetna](https://glp1prices.co/coverage/aetna), [Cigna](https://glp1prices.co/coverage/cigna), [Medicare](https://glp1prices.co/coverage/medicare), [California Medi-Cal](https://glp1prices.co/coverage/medicaid-ca), [North Carolina Medicaid](https://glp1prices.co/coverage/medicaid-nc), [BCBS Texas](https://glp1prices.co/coverage/bcbs-texas), and [CalPERS](https://glp1prices.co/coverage/calpers).
+
 ## How the prices are read
 
 - Each price is the provider's own, read on its own page. A price stated for a supply of days is put on a 30-day basis; a monthly price on a plan of known length is read as four weekly doses; a yearly membership written into a price is spread over twelve months. A promotional, first-month or coupon price is never taken as a provider's ongoing price. Full method: [glp1prices.co/methodology](https://glp1prices.co/methodology).
