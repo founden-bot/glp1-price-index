@@ -1,0 +1,6 @@
+key,label,common_name,us_provider_count,us_lowest_usd,us_lowest_text,us_lowest_provider,us_median_usd,us_read_on,canada_clinic_count,canada_lowest_cad,canada_lowest_text,canada_lowest_provider,canada_high_cad,canada_read_on,glp1prices_url
+ozempic,Ozempic®,semaglutide injection (Novo Nordisk),34,149,$149-$299/mo,GoodRx,1311,2026-11-24,6,124.99,C$124.99 a pen,Mira Health,200,2026-11-27,https://glp1prices.co/canada/vs-us
+wegovy,Wegovy®,semaglutide injection / tablet (Novo Nordisk),56,149,$149/30 days,Amazon Pharmacy,298,2026-12-04,5,339.99,from C$339.99 a month,Phoenix,465,2026-11-27,https://glp1prices.co/canada/vs-us
+mounjaro,Mounjaro®,tirzepatide injection (Eli Lilly),16,534.6428571428572,$499/28 days,Amazon Pharmacy,1232,2026-12-02,6,329,from C$329 a pen,Pocketpills,465,2026-11-27,https://glp1prices.co/canada/vs-us
+zepbound,Zepbound®,tirzepatide injection (Eli Lilly),65,320.3571428571429,$299/28 days,Amazon Pharmacy,480,2026-12-04,5,329,from C$329 a pen,Pocketpills,465,2026-11-27,https://glp1prices.co/canada/vs-us
+non-brand-semaglutide,US Compounded vs Canadian Generic Semaglutide,semaglutide (non-brand cash market),461,80.98214285714286,$59/mo + $199/yr membership,Collective,192,2026-12-04,5,124.99,C$124.99 a pen,Mira Health,149,2026-11-27,https://glp1prices.co/canada/vs-us
