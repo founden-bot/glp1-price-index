@@ -14,44 +14,44 @@ Verified US GLP-1 telehealth clinics and pharmacies whose own web pages state HS
 
 | Provider | Status | Lowest Ongoing Price | Checked | Full Price Details |
 | --- | --- | --- | --- | --- |
-| Ascend Vitality | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/ascend-vitality) |
-| Biotech Lifestyle | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/biotech-lifestyle) |
-| Direct Meds | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/direct-meds) |
-| Gala Health | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/gala-health) |
-| LumiMeds | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/lumimeds) |
-| Maximus | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/maximus) |
-| Oak Longevity | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/oak) |
-| Pepti | HSA/FSA card accepted | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/pepti) |
-| PlexusDx | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/plexusdx) |
-| Shed | HSA/FSA card accepted | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/shed) |
-| You + Me | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/you-and-me) |
+| Pepti | HSA/FSA card accepted | about $106 per 30 days ($99/28 days) | 2026-11-24 | [View prices](https://glp1prices.co/providers/pepti) |
+| Oak Longevity | HSA/FSA card accepted | about $108 per 30 days (from $101 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/oak) |
+| Biotech Lifestyle | HSA/FSA card accepted | about $110 per 30 days ($103 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/biotech-lifestyle) |
+| Gala Health | HSA/FSA card accepted | about $138 per 30 days (from $129 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/gala-health) |
+| LumiMeds | HSA/FSA card accepted | about $147 per 30 days ($137 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/lumimeds) |
+| PlexusDx | HSA/FSA card accepted | about $160 per 30 days ($149 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/plexusdx) |
+| Shed | HSA/FSA card accepted | about $213 per 30 days ($199 a month) | 2026-11-24 | [View prices](https://glp1prices.co/providers/shed) |
+| You + Me | HSA/FSA card accepted | about $267 per 30 days ($249 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/you-and-me) |
+| Maximus | HSA/FSA card accepted | about $268 per 30 days ($249.99 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/maximus) |
+| Direct Meds | HSA/FSA card accepted | about $318 per 30 days ($297 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/direct-meds) |
+| Ascend Vitality | HSA/FSA card accepted | from $89 a month | 2026-12-03 | [View prices](https://glp1prices.co/providers/ascend-vitality) |
 
 ## Providers Listing Plans as HSA/FSA Eligible (12)
 
 | Provider | Status | Lowest Ongoing Price | Checked | Full Price Details |
 | --- | --- | --- | --- | --- |
-| Collective | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/collective) |
-| CoreAge Rx | HSA/FSA eligible | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/coreage-rx) |
-| Effecty | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/effecty) |
-| Elevated Health | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/elevated-health) |
-| HealSend | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/healsend) |
-| HealthRX | HSA/FSA eligible | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/healthrx) |
-| LifeMD | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/lifemd) |
-| MEDVi | HSA/FSA eligible | See provider page | 2026-12-04 | [View prices](https://glp1prices.co/providers/medvi) |
-| Measured | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/measured) |
-| SkinnyRx | HSA/FSA eligible | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/skinnyrx) |
-| StackMD | HSA/FSA eligible | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/stackmd) |
-| Telezen MD | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/telezen-md) |
+| Collective | HSA/FSA eligible | about $81 per 30 days ($59 a month + $199 a year membership) | 2026-12-03 | [View prices](https://glp1prices.co/providers/collective) |
+| CoreAge Rx | HSA/FSA eligible | about $85 per 30 days (from $79 a month) | 2026-11-24 | [View prices](https://glp1prices.co/providers/coreage-rx) |
+| StackMD | HSA/FSA eligible | about $125 per 30 days (from $125 a month) | 2026-11-24 | [View prices](https://glp1prices.co/providers/stackmd) |
+| HealthRX | HSA/FSA eligible | about $149 per 30 days ($139 a month) | 2026-11-24 | [View prices](https://glp1prices.co/providers/healthrx) |
+| SkinnyRx | HSA/FSA eligible | about $159 per 30 days ($148 a month) | 2026-11-24 | [View prices](https://glp1prices.co/providers/skinnyrx) |
+| Effecty | HSA/FSA eligible | about $182 per 30 days ($170 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/effecty) |
+| MEDVi | HSA/FSA eligible | about $213 per 30 days ($199 a month) | 2026-12-04 | [View prices](https://glp1prices.co/providers/medvi) |
+| Measured | HSA/FSA eligible | about $213 per 30 days ($199 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/measured) |
+| HealSend | HSA/FSA eligible | about $278 per 30 days ($259 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/healsend) |
+| Elevated Health | HSA/FSA eligible | about $317 per 30 days ($296 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/elevated-health) |
+| LifeMD | HSA/FSA eligible | from $188 first month | 2026-12-03 | [View prices](https://glp1prices.co/providers/lifemd) |
+| Telezen MD | HSA/FSA eligible | from $89 a month | 2026-12-03 | [View prices](https://glp1prices.co/providers/telezen-md) |
 
 ## Providers Noting Itemized Reimbursement Receipts (5)
 
 | Provider | Status | Lowest Ongoing Price | Checked | Full Price Details |
 | --- | --- | --- | --- | --- |
-| MaxLife | Reimbursement receipt | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/maxlife) |
-| Sesame | Reimbursement receipt | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/sesame) |
-| Sipra | Reimbursement receipt | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/sipra) |
-| WeightCare | Reimbursement receipt | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/weightcare) |
-| yourEra | Reimbursement receipt | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/yourera) |
+| MaxLife | Reimbursement receipt | about $95 per 30 days ($89 a month) | 2026-11-24 | [View prices](https://glp1prices.co/providers/maxlife) |
+| yourEra | Reimbursement receipt | about $199 per 30 days ($186 a month) | 2026-11-24 | [View prices](https://glp1prices.co/providers/yourera) |
+| Sipra | Reimbursement receipt | about $213 per 30 days ($199/28 days) | 2026-11-24 | [View prices](https://glp1prices.co/providers/sipra) |
+| Sesame | Reimbursement receipt | about $266 per 30 days (from $248 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/sesame) |
+| WeightCare | Reimbursement receipt | about $428 per 30 days ($399 a month) | 2026-12-03 | [View prices](https://glp1prices.co/providers/weightcare) |
 
 ## Year-End FSA Spending Rules (IRS Publications 502 & 969)
 
