@@ -8,17 +8,50 @@ Verified US GLP-1 telehealth clinics and pharmacies whose own web pages state HS
 - **Live JSON API (no key):** `https://glp1prices.co/api/v1/hsa-fsa` (and MCP tool `find_glp1_hsa_fsa` at `https://glp1prices.co/api/mcp`)
 - **Machine-readable CSV:** [`glp1prices-hsa-fsa-december-2026.csv`](glp1prices-hsa-fsa-december-2026.csv)
 
-**Summary (December 2026):** 28 verified US providers (0 explicitly stating HSA/FSA card payment acceptance, 0 listing plans as HSA/FSA eligible, and 0 noting itemized reimbursement receipts). Compounded GLP-1 medications are not FDA-approved. Eligibility requires a physician prescription and depends on individual HSA/FSA plan rules under IRS Publications 502 and 969.
+**Summary (December 2026):** 28 verified US providers (11 explicitly stating HSA/FSA card payment acceptance, 12 listing plans as HSA/FSA eligible, and 5 noting itemized reimbursement receipts). Compounded GLP-1 medications are not FDA-approved. Eligibility requires a physician prescription and depends on individual HSA/FSA plan rules under IRS Publications 502 and 969.
 
-## Providers Stating Direct HSA/FSA Card Acceptance
-
-| Provider | Status | Lowest Ongoing Price | Checked | Full Price Details |
-| --- | --- | --- | --- | --- |
-
-## Providers Listing Plans as HSA/FSA Eligible
+## Providers Stating Direct HSA/FSA Card Acceptance (11)
 
 | Provider | Status | Lowest Ongoing Price | Checked | Full Price Details |
 | --- | --- | --- | --- | --- |
+| Ascend Vitality | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/ascend-vitality) |
+| Biotech Lifestyle | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/biotech-lifestyle) |
+| Direct Meds | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/direct-meds) |
+| Gala Health | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/gala-health) |
+| LumiMeds | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/lumimeds) |
+| Maximus | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/maximus) |
+| Oak Longevity | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/oak) |
+| Pepti | HSA/FSA card accepted | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/pepti) |
+| PlexusDx | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/plexusdx) |
+| Shed | HSA/FSA card accepted | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/shed) |
+| You + Me | HSA/FSA card accepted | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/you-and-me) |
+
+## Providers Listing Plans as HSA/FSA Eligible (12)
+
+| Provider | Status | Lowest Ongoing Price | Checked | Full Price Details |
+| --- | --- | --- | --- | --- |
+| Collective | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/collective) |
+| CoreAge Rx | HSA/FSA eligible | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/coreage-rx) |
+| Effecty | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/effecty) |
+| Elevated Health | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/elevated-health) |
+| HealSend | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/healsend) |
+| HealthRX | HSA/FSA eligible | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/healthrx) |
+| LifeMD | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/lifemd) |
+| MEDVi | HSA/FSA eligible | See provider page | 2026-12-04 | [View prices](https://glp1prices.co/providers/medvi) |
+| Measured | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/measured) |
+| SkinnyRx | HSA/FSA eligible | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/skinnyrx) |
+| StackMD | HSA/FSA eligible | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/stackmd) |
+| Telezen MD | HSA/FSA eligible | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/telezen-md) |
+
+## Providers Noting Itemized Reimbursement Receipts (5)
+
+| Provider | Status | Lowest Ongoing Price | Checked | Full Price Details |
+| --- | --- | --- | --- | --- |
+| MaxLife | Reimbursement receipt | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/maxlife) |
+| Sesame | Reimbursement receipt | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/sesame) |
+| Sipra | Reimbursement receipt | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/sipra) |
+| WeightCare | Reimbursement receipt | See provider page | 2026-12-03 | [View prices](https://glp1prices.co/providers/weightcare) |
+| yourEra | Reimbursement receipt | See provider page | 2026-11-24 | [View prices](https://glp1prices.co/providers/yourera) |
 
 ## Year-End FSA Spending Rules (IRS Publications 502 & 969)
 
