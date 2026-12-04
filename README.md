@@ -10,7 +10,7 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **Price widget:** `https://glp1prices.co/embed/index` and one list per medicine ([all of them, with the code to paste](https://glp1prices.co/developers#widget))
 - **Canadian prices:** [glp1prices.co/canada](https://glp1prices.co/canada), in Canadian dollars, from Canadian online clinics (generic semaglutide, Ozempic®, Wegovy®, Mounjaro®, Zepbound®, Rybelsus®), by medicine and by province; as JSON at `https://glp1prices.co/api/v1/canada?medication=wegovy`
 - **RSS feed:** `https://glp1prices.co/feed.xml` (one item each day the index is read, and one per monthly report)
-- **Datasets:** December 2026 edition (1,243 prices from 517 providers): [`glp1prices-december-2026.csv`](glp1prices-december-2026.csv), [`glp1prices-december-2026-deals.json`](glp1prices-december-2026-deals.json) (29 active offers and verified promo codes), [`glp1prices-cash-pay-comparisons.json`](glp1prices-cash-pay-comparisons.json) (Wegovy pill and Zepbound vial first-fill vs ongoing totals), and [glp1prices.co/reports/december-2026](https://glp1prices.co/reports/december-2026) and Zenodo [10.5281/zenodo.24774610](https://doi.org/10.5281/zenodo.24774610). November 2026 edition (1,224 prices from 510 providers): [`glp1prices-november-2026.csv`](glp1prices-november-2026.csv) and Zenodo [10.5281/zenodo.24523120](https://doi.org/10.5281/zenodo.24523120)
+- **Datasets:** December 2026 edition (1,243 prices from 517 providers): [`glp1prices-december-2026.csv`](glp1prices-december-2026.csv), [`glp1prices-december-2026-deals.json`](glp1prices-december-2026-deals.json) (29 active offers and verified promo codes), [`glp1prices-cash-pay-comparisons.json`](glp1prices-cash-pay-comparisons.json) (Wegovy pill and Zepbound vial first-fill vs ongoing totals), [`glp1prices-hsa-fsa-december-2026.csv`](glp1prices-hsa-fsa-december-2026.csv) (28 providers that say they take HSA or FSA money), and [glp1prices.co/reports/december-2026](https://glp1prices.co/reports/december-2026) and Zenodo [10.5281/zenodo.24774610](https://doi.org/10.5281/zenodo.24774610). November 2026 edition (1,224 prices from 510 providers): [`glp1prices-november-2026.csv`](glp1prices-november-2026.csv) and Zenodo [10.5281/zenodo.24523120](https://doi.org/10.5281/zenodo.24523120)
 - **AI assistant files:** [`llms.txt`](https://glp1prices.co/llms.txt) and [`llms-full.txt`](https://glp1prices.co/llms-full.txt)
 - **Official MCP Registry:** `co.glp1prices/glp1-price-index`
 - **Apify Store:** [`glp1prices-co/glp1-price-lookup`](https://apify.com/glp1prices-co/glp1-price-lookup), the index by weekly dose as an Apify Actor, for schedules, integrations and agents that run on Apify
@@ -58,6 +58,16 @@ Each of these pages answers one question from the day's prices, with the figure,
 - December 2026 holiday sales, verified promo codes and first-month offers: [all GLP-1 deals](https://glp1prices.co/prices/deals), [tirzepatide deals](https://glp1prices.co/prices/deals/tirzepatide), [semaglutide deals](https://glp1prices.co/prices/deals/semaglutide)
 - One provider against another: [glp1prices.co/compare](https://glp1prices.co/compare); every provider and its prices: [glp1prices.co/providers](https://glp1prices.co/providers)
 - Prices where you live: [by state](https://glp1prices.co/prices/states); what your health plan covers in 2027: [glp1prices.co/coverage](https://glp1prices.co/coverage)
+
+## Providers that take HSA and FSA money (December 2026)
+
+Money left in a calendar-year health FSA is lost after December 31 unless the employer's plan has a carryover or a grace period (IRS Publication 969). [`glp1prices-hsa-fsa-december-2026.csv`](glp1prices-hsa-fsa-december-2026.csv) lists the 28 US GLP-1 providers whose own pages, read November 24 to December 4, 2026, say they take HSA or FSA cards (11), call their plans HSA or FSA eligible (12), or support reimbursement (5), with the page and the day each was read. Today's prices beside each, cheapest first:
+
+- [GLP-1 providers that take HSA and FSA](https://glp1prices.co/prices/hsa-fsa)
+- [Compounded tirzepatide with HSA or FSA](https://glp1prices.co/tirzepatide/hsa-fsa)
+- [Compounded semaglutide with HSA or FSA](https://glp1prices.co/semaglutide/hsa-fsa)
+
+Whether a GLP-1 purchase qualifies depends on a diagnosed condition and the plan administrator (IRS Publication 502). Compounded medicines are not FDA-approved.
 
 ## First fill and ongoing costs
 
