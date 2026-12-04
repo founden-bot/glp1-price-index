@@ -2,7 +2,7 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.glp1prices/glp1-price-index",
   "title": "GLP1Prices.co: daily US price index of tirzepatide and semaglutide",
-  "description": "Daily US cash prices of tirzepatide and semaglutide by provider, lowest first, each with its source.",
+  "description": "Daily US & Canadian GLP-1 cash prices (tirzepatide, semaglutide, Zepbound, Wegovy, Mounjaro, Ozempic), verified promo codes, and HSA/FSA providers.",
   "version": "1.0.0",
   "websiteUrl": "https://glp1prices.co/developers",
   "repository": {
