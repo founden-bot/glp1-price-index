@@ -1,5 +1,8 @@
 # 2027 GLP-1 Insurance Coverage Decisions and Cash-Pay Alternatives (US)
 
+Download the machine-readable CSV of all 71 primary-source 2027 plans: [`glp1prices-coverage-2027.csv`](./glp1prices-coverage-2027.csv) (CC BY 4.0).
+
+
 Verified plan-by-plan record of 71 US public programs, pharmacy benefit managers (PBMs), insurers, and major employers on Wegovy and Zepbound weight-loss coverage for 2027, compiled from each payer's own published documents by [GLP1Prices.co](https://glp1prices.co/coverage).
 
 When an insurer or PBM ends or restricts weight-loss GLP-1 coverage on January 1, 2027, patients pay cash directly through manufacturer programs ([Zepbound vials](https://glp1prices.co/brands/zepbound/vial), [Wegovy pill and pens](https://glp1prices.co/brands/wegovy/pill)), or compare cash prices across US telehealth providers for [compounded tirzepatide](https://glp1prices.co/tirzepatide) and [compounded semaglutide](https://glp1prices.co/semaglutide) (compounded medicines are not FDA-approved). Patients with remaining 2026 FSA balances or HSA funds can also check [28 providers with published HSA/FSA statements](https://glp1prices.co/prices/hsa-fsa).
