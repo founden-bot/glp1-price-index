@@ -6,12 +6,18 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 
 - **Website:** [glp1prices.co](https://glp1prices.co)
 - **MCP server:** `https://glp1prices.co/api/mcp` (remote, Streamable HTTP, no key)
-- **JSON API:** `https://glp1prices.co/api/v1/prices` and `https://glp1prices.co/api/v1/deals` ([OpenAPI](https://glp1prices.co/openapi.json), no key, CORS open)
+- **JSON API:** `https://glp1prices.co/api/v1/prices`, `https://glp1prices.co/api/v1/deals`, and `https://glp1prices.co/api/v1/hsa-fsa` ([OpenAPI](https://glp1prices.co/openapi.json), no key, CORS open)
 - **Price widget:** `https://glp1prices.co/embed/index` and one list per medicine ([all of them, with the code to paste](https://glp1prices.co/developers#widget))
 - **Canadian prices:** [glp1prices.co/canada](https://glp1prices.co/canada), in Canadian dollars, from Canadian online clinics (generic semaglutide, Ozempic®, Wegovy®, Mounjaro®, Zepbound®, Rybelsus®), by medicine and by province; as JSON at `https://glp1prices.co/api/v1/canada?medication=wegovy`
 - **RSS feed:** `https://glp1prices.co/feed.xml` (one item each day the index is read, and one per monthly report)
 - **Datasets:** December 2026 edition (1,243 prices from 517 providers): [`glp1prices-december-2026.csv`](glp1prices-december-2026.csv), [`glp1prices-december-2026-deals.json`](glp1prices-december-2026-deals.json) (29 active offers and verified promo codes), [`glp1prices-cash-pay-comparisons.json`](glp1prices-cash-pay-comparisons.json) (Wegovy pill and Zepbound vial first-fill vs ongoing totals), [`glp1prices-hsa-fsa-december-2026.csv`](glp1prices-hsa-fsa-december-2026.csv) (28 providers that say they take HSA or FSA money), and [glp1prices.co/reports/december-2026](https://glp1prices.co/reports/december-2026) and Zenodo [10.5281/zenodo.24774610](https://doi.org/10.5281/zenodo.24774610). November 2026 edition (1,224 prices from 510 providers): [`glp1prices-november-2026.csv`](glp1prices-november-2026.csv) and Zenodo [10.5281/zenodo.24523120](https://doi.org/10.5281/zenodo.24523120)
 - **AI assistant files:** [`llms.txt`](https://glp1prices.co/llms.txt) and [`llms-full.txt`](https://glp1prices.co/llms-full.txt)
+
+## December 2026 Reference Tables (Human & AI-Readable)
+
+- **[HSA & FSA GLP-1 Providers (December 2026)](HSA-FSA-PROVIDERS.md)**: 28 verified US providers accepting HSA/FSA cards or reimbursement ([live page](https://glp1prices.co/prices/hsa-fsa), [tirzepatide](https://glp1prices.co/tirzepatide/hsa-fsa), [semaglutide](https://glp1prices.co/semaglutide/hsa-fsa))
+- **[Verified Promo Codes & December 2026 Deals](PROMO-CODES-DECEMBER-2026.md)**: live provider-printed promo codes and seasonal cash offers beside ongoing rates ([live page](https://glp1prices.co/prices/deals))
+- **[Brand-Name vs Compounded Cash Prices (December 2026)](BRAND-VS-COMPOUNDED-2026.md)**: Wegovy pill, Zepbound vials, Mounjaro, Ozempic beside compounded tirzepatide and semaglutide ([live comparisons](https://glp1prices.co/tirzepatide-vs-semaglutide))
 - **Official MCP Registry:** `co.glp1prices/glp1-price-index`
 - **Apify Store:** [`glp1prices-co/glp1-price-lookup`](https://apify.com/glp1prices-co/glp1-price-lookup), the index by weekly dose as an Apify Actor, for schedules, integrations and agents that run on Apify
 
