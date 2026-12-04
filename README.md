@@ -197,3 +197,9 @@ The data is CC BY 4.0 ([LICENSE](LICENSE)). Credit GLP1Prices.co and link the pa
 ## About
 
 GLP1Prices.co is operated by O-mega Enterprise, Inc. Questions: hello@glp1prices.co. This repository documents the hosted server and API and carries the monthly data files; the index itself runs at glp1prices.co.
+
+### New December 2026 Open CSV Datasets (CC BY 4.0)
+
+- [`glp1prices-coverage-2027.csv`](./glp1prices-coverage-2027.csv) - 71 primary-source 2027 US GLP-1 insurance formulary cutoff decisions (PBMs, commercial insurers, Medicare, Medicaid, FEHB, TRICARE, VA, CalPERS, Kaiser) with direct source links and live self-pay alternatives at [glp1prices.co/coverage](https://glp1prices.co/coverage).
+- [`glp1prices-true-cost-12mo-december-2026.csv`](./glp1prices-true-cost-12mo-december-2026.csv) - 40 verified 12-month standard titration totals (flat-rate and full dose ladders) separating headline starting prices from full-year costs at [glp1prices.co/prices/true-cost](https://glp1prices.co/prices/true-cost).
+- [`glp1prices-us-vs-canada-december-2026.csv`](./glp1prices-us-vs-canada-december-2026.csv) - Cross-border North American GLP-1 cash benchmarks comparing US prices (USD) beside Canadian online clinic prices (CAD) at [glp1prices.co/canada/vs-us](https://glp1prices.co/canada/vs-us).
