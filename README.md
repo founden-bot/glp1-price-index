@@ -203,3 +203,11 @@ GLP1Prices.co is operated by O-mega Enterprise, Inc. Questions: hello@glp1prices
 - [`glp1prices-coverage-2027.csv`](./glp1prices-coverage-2027.csv) - 71 primary-source 2027 US GLP-1 insurance formulary cutoff decisions (PBMs, commercial insurers, Medicare, Medicaid, FEHB, TRICARE, VA, CalPERS, Kaiser) with direct source links and live self-pay alternatives at [glp1prices.co/coverage](https://glp1prices.co/coverage).
 - [`glp1prices-true-cost-12mo-december-2026.csv`](./glp1prices-true-cost-12mo-december-2026.csv) - 40 verified 12-month standard titration totals (flat-rate and full dose ladders) separating headline starting prices from full-year costs at [glp1prices.co/prices/true-cost](https://glp1prices.co/prices/true-cost).
 - [`glp1prices-us-vs-canada-december-2026.csv`](./glp1prices-us-vs-canada-december-2026.csv) - Cross-border North American GLP-1 cash benchmarks comparing US prices (USD) beside Canadian online clinic prices (CAD) at [glp1prices.co/canada/vs-us](https://glp1prices.co/canada/vs-us).
+
+### Machine-Readable Discovery & Walkthroughs
+
+- **OpenAPI 3.1:** https://glp1prices.co/openapi.json
+- **APIs.json (v0.18):** https://glp1prices.co/apis.json
+- **LLMs.txt:** https://glp1prices.co/llms.txt
+- **Remote MCP Server (Streamable HTTP, no API key):** https://glp1prices.co/api/mcp
+- **DEV.to API & MCP Walkthrough:** https://dev.to/glp1prices/querying-live-us-glp-1-cash-pay-prices-and-2027-insurance-rules-with-a-keyless-json-api-and-remote-552o
