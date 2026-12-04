@@ -1,41 +1,41 @@
-drug,provider_slug,provider,product,dose_model,starting_30d_usd,top_dose_30d_usd,year_medicine_usd,year_all_in_usd,read_on,glp1prices_url
-tirzepatide,collective,Collective,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/collective
-tirzepatide,flatrx,FlatRx,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-12-02,https://glp1prices.co/providers/flatrx
-tirzepatide,arbor,Arbor,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/arbor
-tirzepatide,halwel,Halwel,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/halwel
-tirzepatide,mint-med,Mint Med,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/mint-med
-tirzepatide,peplux,PEPLUX,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/peplux
-tirzepatide,maxlife,MaxLife,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/maxlife
-tirzepatide,vaylen,Vaylen Health,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/vaylen
-tirzepatide,fresh-day,Fresh Day Meds,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/fresh-day
-tirzepatide,mondae,Mondae,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/mondae
-tirzepatide,coreage-rx,CoreAge Rx,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-12-02,https://glp1prices.co/providers/coreage-rx
-tirzepatide,eden,Eden,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/eden
-tirzepatide,embody,Embody,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/embody
-tirzepatide,fitpeo,FitPeo,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/fitpeo
-tirzepatide,nexlife,NexLife,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/nexlife
-tirzepatide,ourview-health,OurView Health,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/ourview-health
-tirzepatide,bmimd,bmiMD,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/bmimd
-tirzepatide,bodybuilding-health,Bodybuilding Health+,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-12-02,https://glp1prices.co/providers/bodybuilding-health
-tirzepatide,auren-rx,Auren Rx,Compounded tirzepatide with glycine or B12,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/auren-rx
-tirzepatide,avono-health,Avono Health,Compounded tirzepatide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/avono-health
-semaglutide,collective,Collective,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/collective
-semaglutide,embody,Embody,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/embody
-semaglutide,avono-health,Avono Health,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/avono-health
-semaglutide,teleclinic,TeleClinic,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/teleclinic
-semaglutide,vaylen,Vaylen Health,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/vaylen
-semaglutide,mondae,Mondae,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/mondae
-semaglutide,maxlife,MaxLife,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/maxlife
-semaglutide,arbor,Arbor,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/arbor
-semaglutide,mint-med,Mint Med,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/mint-med
-semaglutide,revel-rx,Revel RX,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/revel-rx
-semaglutide,yucca-health,Yucca Health,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/yucca-health
-semaglutide,halwel,Halwel,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/halwel
-semaglutide,clover-meds,Clover Meds,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/clover-meds
-semaglutide,tmates,TMates,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/tmates
-semaglutide,eden,Eden,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/eden
-semaglutide,fitpeo,FitPeo,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/fitpeo
-semaglutide,lttl,Lttl,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/lttl
-semaglutide,10rx,10Rx,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-30,https://glp1prices.co/providers/10rx
-semaglutide,astra-health,Astra Health,Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/astra-health
-semaglutide,center-for-medical-weight-loss,Center for Medical Weight Loss (CMWL),Compounded semaglutide,flat,NaN,NaN,NaN,NaN,2026-11-24,https://glp1prices.co/providers/center-for-medical-weight-loss
+drug,provider_slug,provider,product,dose_model,starting_30d_usd,top_dose_30d_usd,year_one_medicine_usd,year_one_all_in_usd,spread_vs_median_year_usd,read_on,glp1prices_url
+tirzepatide,collective,Collective,Compounded tirzepatide,flat,92,92,1116,1548,-1817,2026-11-24,https://glp1prices.co/providers/collective
+tirzepatide,flatrx,FlatRx,Compounded tirzepatide,flat,126,126,1538,1970,-1395,2026-12-02,https://glp1prices.co/providers/flatrx
+tirzepatide,arbor,Arbor,Compounded tirzepatide,flat,128,128,1551,1983,-1382,2026-11-24,https://glp1prices.co/providers/arbor
+tirzepatide,halwel,Halwel,Compounded tirzepatide,flat,128,128,1551,1983,-1382,2026-11-24,https://glp1prices.co/providers/halwel
+tirzepatide,mint-med,Mint Med,Compounded tirzepatide,flat,128,128,1551,1983,-1382,2026-11-24,https://glp1prices.co/providers/mint-med
+tirzepatide,peplux,PEPLUX,Compounded tirzepatide,flat,128,128,1551,1983,-1382,2026-11-24,https://glp1prices.co/providers/peplux
+tirzepatide,maxlife,MaxLife,Compounded tirzepatide,flat,129,129,1564,1996,-1369,2026-11-24,https://glp1prices.co/providers/maxlife
+tirzepatide,vaylen,Vaylen Health,Compounded tirzepatide,flat,133,133,1616,2048,-1317,2026-11-24,https://glp1prices.co/providers/vaylen
+tirzepatide,fresh-day,Fresh Day Meds,Compounded tirzepatide,flat,134,134,1629,2061,-1304,2026-11-24,https://glp1prices.co/providers/fresh-day
+tirzepatide,mondae,Mondae,Compounded tirzepatide,flat,135,135,1643,2075,-1290,2026-11-24,https://glp1prices.co/providers/mondae
+tirzepatide,coreage-rx,CoreAge Rx,Compounded tirzepatide,flat,138,138,1682,2114,-1251,2026-12-02,https://glp1prices.co/providers/coreage-rx
+tirzepatide,eden,Eden,Compounded tirzepatide,flat,138,138,1682,2114,-1251,2026-11-24,https://glp1prices.co/providers/eden
+tirzepatide,embody,Embody,Compounded tirzepatide,flat,138,138,1682,2114,-1251,2026-11-24,https://glp1prices.co/providers/embody
+tirzepatide,fitpeo,FitPeo,Compounded tirzepatide,flat,138,138,1682,2114,-1251,2026-11-24,https://glp1prices.co/providers/fitpeo
+tirzepatide,nexlife,NexLife,Compounded tirzepatide,flat,138,138,1682,2114,-1251,2026-11-24,https://glp1prices.co/providers/nexlife
+tirzepatide,ourview-health,OurView Health,Compounded tirzepatide,flat,138,138,1682,2114,-1251,2026-11-24,https://glp1prices.co/providers/ourview-health
+tirzepatide,bmimd,bmiMD,Compounded tirzepatide,flat,149,149,1812,2244,-1121,2026-11-24,https://glp1prices.co/providers/bmimd
+tirzepatide,bodybuilding-health,Bodybuilding Health+,Compounded tirzepatide,flat,149,149,1812,2244,-1121,2026-12-02,https://glp1prices.co/providers/bodybuilding-health
+tirzepatide,auren-rx,Auren Rx,Compounded tirzepatide with glycine or B12,flat,149,149,1812,2244,-1121,2026-11-24,https://glp1prices.co/providers/auren-rx
+tirzepatide,avono-health,Avono Health,Compounded tirzepatide,flat,149,149,1812,2244,-1121,2026-11-24,https://glp1prices.co/providers/avono-health
+semaglutide,collective,Collective,Compounded semaglutide,flat,81,81,985,1417,-1218,2026-11-24,https://glp1prices.co/providers/collective
+semaglutide,embody,Embody,Compounded semaglutide,flat,85,85,1030,1462,-1173,2026-11-24,https://glp1prices.co/providers/embody
+semaglutide,avono-health,Avono Health,Compounded semaglutide,flat,85,85,1030,1462,-1173,2026-11-24,https://glp1prices.co/providers/avono-health
+semaglutide,teleclinic,TeleClinic,Compounded semaglutide,flat,85,85,1030,1462,-1173,2026-11-24,https://glp1prices.co/providers/teleclinic
+semaglutide,vaylen,Vaylen Health,Compounded semaglutide,flat,89,89,1082,1514,-1121,2026-11-24,https://glp1prices.co/providers/vaylen
+semaglutide,mondae,Mondae,Compounded semaglutide,flat,93,93,1134,1566,-1069,2026-11-24,https://glp1prices.co/providers/mondae
+semaglutide,maxlife,MaxLife,Compounded semaglutide,flat,95,95,1160,1592,-1043,2026-11-24,https://glp1prices.co/providers/maxlife
+semaglutide,arbor,Arbor,Compounded semaglutide,flat,95,95,1160,1592,-1043,2026-11-24,https://glp1prices.co/providers/arbor
+semaglutide,mint-med,Mint Med,Compounded semaglutide,flat,95,95,1160,1592,-1043,2026-11-24,https://glp1prices.co/providers/mint-med
+semaglutide,revel-rx,Revel RX,Compounded semaglutide,flat,95,95,1160,1592,-1043,2026-11-24,https://glp1prices.co/providers/revel-rx
+semaglutide,yucca-health,Yucca Health,Compounded semaglutide,flat,95,95,1160,1592,-1043,2026-11-24,https://glp1prices.co/providers/yucca-health
+semaglutide,halwel,Halwel,Compounded semaglutide,flat,98,98,1186,1618,-1017,2026-11-24,https://glp1prices.co/providers/halwel
+semaglutide,clover-meds,Clover Meds,Compounded semaglutide,flat,105,105,1278,1710,-925,2026-11-24,https://glp1prices.co/providers/clover-meds
+semaglutide,tmates,TMates,Compounded semaglutide,flat,105,105,1278,1710,-925,2026-11-24,https://glp1prices.co/providers/tmates
+semaglutide,eden,Eden,Compounded semaglutide,flat,106,106,1291,1723,-912,2026-11-24,https://glp1prices.co/providers/eden
+semaglutide,fitpeo,FitPeo,Compounded semaglutide,flat,106,106,1291,1723,-912,2026-11-24,https://glp1prices.co/providers/fitpeo
+semaglutide,lttl,Lttl,Compounded semaglutide,flat,106,106,1291,1723,-912,2026-11-24,https://glp1prices.co/providers/lttl
+semaglutide,10rx,10Rx,Compounded semaglutide,flat,106,106,1291,1723,-912,2026-11-30,https://glp1prices.co/providers/10rx
+semaglutide,astra-health,Astra Health,Compounded semaglutide,flat,106,106,1291,1723,-912,2026-11-24,https://glp1prices.co/providers/astra-health
+semaglutide,center-for-medical-weight-loss,Center for Medical Weight Loss (CMWL),Compounded semaglutide,flat,106,106,1291,1723,-912,2026-11-24,https://glp1prices.co/providers/center-for-medical-weight-loss
