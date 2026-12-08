@@ -1,14 +1,14 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "co.glp1prices/glp1-price-index",
-  "title": "GLP1Prices.co: US GLP-1 cash price & 2027 coverage index",
-  "description": "Daily US cash prices for tirzepatide, semaglutide & Zepbound vials across 50 states & HSA/FSA.",
+  "title": "GLP1Prices.co: US GLP-1 all-in cash price & 2027 matcher index",
+  "description": "Daily US all-in cash prices (including hidden membership fees) for tirzepatide, semaglutide, Zepbound vials, and Wegovy across 50 states, weekly doses, and HSA/FSA.",
   "repository": {
     "url": "https://github.com/founden-bot/glp1-price-index",
     "source": "github"
   },
-  "version": "1.1.0",
-  "websiteUrl": "https://glp1prices.co/developers",
+  "version": "1.2.0",
+  "websiteUrl": "https://glp1prices.co/matcher",
   "icons": [
     {
       "src": "https://glp1prices.co/brand/icon.svg",
