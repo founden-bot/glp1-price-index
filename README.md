@@ -6,7 +6,8 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 
 - **Website:** [glp1prices.co](https://glp1prices.co)
 - **2027 Cash-Pay Matcher:** [glp1prices.co/matcher](https://glp1prices.co/matcher) (3-tap dose, state, no-membership, cancel-anytime & HSA/FSA matcher)
-- **MCP server:** `https://glp1prices.co/api/mcp` (remote, Streamable HTTP, no key; includes `compare_glp1_prices(drug, dose, state, no_membership, cancel_anytime, hsa_fsa)`)
+- **12-Month Cost & HSA/FSA Calculator:** [glp1prices.co/calculator](https://glp1prices.co/calculator) (12-month Semaglutide vs Tirzepatide titration, labs/supplies, 50-state filter & Dec 31 HSA/FSA savings)
+- **MCP server (v1.3.0):** `https://glp1prices.co/api/mcp` (remote, Streamable HTTP, no key; includes `compare_glp1_prices` and `match_glp1_clinic_by_state`)
 - **JSON API:** `https://glp1prices.co/api/v1/compare`, `https://glp1prices.co/api/v1/prices`, `https://glp1prices.co/api/v1/deals`, and `https://glp1prices.co/api/v1/hsa-fsa` ([OpenAPI](https://glp1prices.co/openapi.json), no key, CORS open)
 - **Price widget:** `https://glp1prices.co/embed/index` and one list per medicine ([all of them, with the code to paste](https://glp1prices.co/developers#widget))
 - **Canadian prices:** [glp1prices.co/canada](https://glp1prices.co/canada), in Canadian dollars, from Canadian online clinics (generic semaglutide, Ozempic®, Wegovy®, Mounjaro®, Zepbound®, Rybelsus®), by medicine and by province; as JSON at `https://glp1prices.co/api/v1/canada?medication=wegovy`
@@ -22,7 +23,8 @@ Machine-readable open dataset covering 877 verified US cash-pay provider rows ac
 - **CSV:** [`data/2027-us-glp1-cash-pay-benchmark.csv`](data/2027-us-glp1-cash-pay-benchmark.csv)
 - **JSON:** [`data/2027-us-glp1-cash-pay-benchmark.json`](data/2027-us-glp1-cash-pay-benchmark.json)
 - **Interactive 3-Tap Matcher:** [glp1prices.co/matcher](https://glp1prices.co/matcher)
-- **Remote MCP Server (`compare_glp1_prices`):** `https://glp1prices.co/api/mcp` ([Official MCP Registry v1.2.0](https://registry.modelcontextprotocol.io/v0.1/servers/co.glp1prices%2Fglp1-price-index/versions/1.2.0))
+- **12-Month Titration & HSA/FSA Calculator:** [glp1prices.co/calculator](https://glp1prices.co/calculator)
+- **Remote MCP Server (`compare_glp1_prices`, `match_glp1_clinic_by_state`):** `https://glp1prices.co/api/mcp` ([Official MCP Registry v1.3.0](https://registry.modelcontextprotocol.io/v0.1/servers/co.glp1prices%2Fglp1-price-index/versions/1.3.0))
 - **Keyless Compare API:** `https://glp1prices.co/api/v1/compare?drug=tirzepatide&dose=5&state=TX&no_membership=true`
 - **Full LLM Answer File:** [glp1prices.co/llms-full.txt](https://glp1prices.co/llms-full.txt)
 
