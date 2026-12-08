@@ -5,8 +5,9 @@
 What US providers charge people paying cash for tirzepatide and semaglutide, compounded and brand-name (Zepbound, Mounjaro, Wegovy, Ozempic), read from each provider's own web page and dated. GLP1Prices.co keeps the index current every day and opens it four ways: a remote MCP server for AI assistants, a keyless JSON API, a price list any web page can embed, and a monthly open dataset.
 
 - **Website:** [glp1prices.co](https://glp1prices.co)
-- **MCP server:** `https://glp1prices.co/api/mcp` (remote, Streamable HTTP, no key)
-- **JSON API:** `https://glp1prices.co/api/v1/prices`, `https://glp1prices.co/api/v1/deals`, and `https://glp1prices.co/api/v1/hsa-fsa` ([OpenAPI](https://glp1prices.co/openapi.json), no key, CORS open)
+- **2027 Cash-Pay Matcher:** [glp1prices.co/matcher](https://glp1prices.co/matcher) (3-tap dose, state, no-membership, cancel-anytime & HSA/FSA matcher)
+- **MCP server:** `https://glp1prices.co/api/mcp` (remote, Streamable HTTP, no key; includes `compare_glp1_prices(drug, dose, state, no_membership, cancel_anytime, hsa_fsa)`)
+- **JSON API:** `https://glp1prices.co/api/v1/compare`, `https://glp1prices.co/api/v1/prices`, `https://glp1prices.co/api/v1/deals`, and `https://glp1prices.co/api/v1/hsa-fsa` ([OpenAPI](https://glp1prices.co/openapi.json), no key, CORS open)
 - **Price widget:** `https://glp1prices.co/embed/index` and one list per medicine ([all of them, with the code to paste](https://glp1prices.co/developers#widget))
 - **Canadian prices:** [glp1prices.co/canada](https://glp1prices.co/canada), in Canadian dollars, from Canadian online clinics (generic semaglutide, Ozempic®, Wegovy®, Mounjaro®, Zepbound®, Rybelsus®), by medicine and by province; as JSON at `https://glp1prices.co/api/v1/canada?medication=wegovy`
 - **RSS feed:** `https://glp1prices.co/feed.xml` (one item each day the index is read, and one per monthly report)
