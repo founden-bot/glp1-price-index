@@ -15,6 +15,9 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 
 ## December 2026 Reference Tables (Human & AI-Readable)
 
+- **Same Price at Every Dose (Flat-Rate Compounded Tirzepatide & Semaglutide)** ([SAME-PRICE-ANY-DOSE.md](SAME-PRICE-ANY-DOSE.md)): Live flat-rate provider list at [glp1prices.co/prices/same-price-any-dose](https://glp1prices.co/prices/same-price-any-dose).
+- **No Membership Fee (Compounded Tirzepatide & Semaglutide)** ([NO-MEMBERSHIP-FEE.md](NO-MEMBERSHIP-FEE.md)): Live zero-membership-fee list at [glp1prices.co/prices/no-membership-fee](https://glp1prices.co/prices/no-membership-fee).
+
 - **[HSA & FSA GLP-1 Providers (December 2026)](HSA-FSA-PROVIDERS.md)**: 28 verified US providers accepting HSA/FSA cards or reimbursement ([live page](https://glp1prices.co/prices/hsa-fsa), [tirzepatide](https://glp1prices.co/tirzepatide/hsa-fsa), [semaglutide](https://glp1prices.co/semaglutide/hsa-fsa))
 - **[Verified Promo Codes & December 2026 Deals](PROMO-CODES-DECEMBER-2026.md)**: live provider-printed promo codes and seasonal cash offers beside ongoing rates ([live page](https://glp1prices.co/prices/deals))
 - **[Brand-Name vs Compounded Cash Prices (December 2026)](BRAND-VS-COMPOUNDED-2026.md)**: Wegovy pill, Zepbound vials, Mounjaro, Ozempic beside compounded tirzepatide and semaglutide ([live comparisons](https://glp1prices.co/tirzepatide-vs-semaglutide))
