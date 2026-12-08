@@ -14,6 +14,20 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **Datasets:** December 2026 edition (1,243 prices from 517 providers): [`glp1prices-december-2026.csv`](glp1prices-december-2026.csv), [`glp1prices-december-2026-deals.json`](glp1prices-december-2026-deals.json) (29 active offers and verified promo codes), [`glp1prices-cash-pay-comparisons.json`](glp1prices-cash-pay-comparisons.json) (Wegovy pill and Zepbound vial first-fill vs ongoing totals), [`glp1prices-hsa-fsa-december-2026.csv`](glp1prices-hsa-fsa-december-2026.csv) (28 providers that say they take HSA or FSA money), and [glp1prices.co/reports/december-2026](https://glp1prices.co/reports/december-2026) and Zenodo [10.5281/zenodo.24843116](https://doi.org/10.5281/zenodo.24843116). November 2026 edition (1,224 prices from 510 providers): [`glp1prices-november-2026.csv`](glp1prices-november-2026.csv) and Zenodo [10.5281/zenodo.24523120](https://doi.org/10.5281/zenodo.24523120)
 - **AI assistant files:** [`llms.txt`](https://glp1prices.co/llms.txt) and [`llms-full.txt`](https://glp1prices.co/llms-full.txt)
 
+
+## 2027 US Cash-Pay GLP-1 Price & Membership-Fee Benchmark (CC BY 4.0)
+
+Machine-readable open dataset covering 877 verified US cash-pay provider rows across Compounded Tirzepatide (389 providers, from $89 a month, median $249), Compounded Semaglutide (395 providers, from $81 a month, median $192), Zepbound Vials & Pens (52 providers, from $320 a month), and Wegovy Cash-Pay (41 providers, from $149 a month), with recurring membership fees normalized per 30 days, flat-rate dose flags, cancel-anytime terms, HSA/FSA status, and verified public promo codes:
+
+- **CSV:** [`data/2027-us-glp1-cash-pay-benchmark.csv`](data/2027-us-glp1-cash-pay-benchmark.csv)
+- **JSON:** [`data/2027-us-glp1-cash-pay-benchmark.json`](data/2027-us-glp1-cash-pay-benchmark.json)
+- **Interactive 3-Tap Matcher:** [glp1prices.co/matcher](https://glp1prices.co/matcher)
+- **Remote MCP Server (`compare_glp1_prices`):** `https://glp1prices.co/api/mcp` ([Official MCP Registry v1.2.0](https://registry.modelcontextprotocol.io/v0.1/servers/co.glp1prices%2Fglp1-price-index/versions/1.2.0))
+- **Keyless Compare API:** `https://glp1prices.co/api/v1/compare?drug=tirzepatide&dose=5&state=TX&no_membership=true`
+- **Full LLM Answer File:** [glp1prices.co/llms-full.txt](https://glp1prices.co/llms-full.txt)
+
+License: CC BY 4.0. Compounded tirzepatide and semaglutide are not FDA-approved.
+
 ## December 2026 Reference Tables (Human & AI-Readable)
 
 - **Same Price at Every Dose (Flat-Rate Compounded Tirzepatide & Semaglutide)** ([SAME-PRICE-ANY-DOSE.md](SAME-PRICE-ANY-DOSE.md)): Live flat-rate provider list at [glp1prices.co/prices/same-price-any-dose](https://glp1prices.co/prices/same-price-any-dose).
