@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use the GLP1Prices.co cash-pay pricing or 2027 US insurance/Medicaid coverage datasets, please cite them as below."
+title: "US GLP-1 2027 Insurance & Medicaid Coverage (89 Primary-Source Plans), 50-State Cash Floors, HSA/FSA Clinics, and Zepbound Cash Vials vs Compounded Tirzepatide Dataset"
+version: "2026.12.3"
+date-released: "2026-12-08"
+doi: "10.5281/zenodo.24971995"
+url: "https://glp1prices.co/coverage"
+repository-code: "https://github.com/founden-bot/glp1-price-index"
+license: CC-BY-4.0
+authors:
+  - name: "GLP1Prices.co"
+    website: "https://glp1prices.co"
+keywords:
+  - glp-1
+  - tirzepatide
+  - semaglutide
+  - zepbound
+  - wegovy
+  - medicaid
+  - hsa-fsa
+  - healthcare-pricing
+  - open-data
