@@ -12,9 +12,9 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **GLP-1 Switch Savings Calculator:** [glp1prices.co/tools/glp1-switch-savings-calculator](https://glp1prices.co/tools/glp1-switch-savings-calculator) (calculate 12-month savings switching off Wegovy, Zepbound, Ozempic, Mounjaro, or high-fee telehealth clinics by dose and US state)
 - **12 Verified 2027 Telehealth Clinic Pricing Reviews:** [glp1prices.co/reviews](https://glp1prices.co/reviews) (fee-transparency, HSA/FSA, state licensing, and cancellation audits for top US cash-pay clinics)
 - **2027 Dose, Switching & Deductible-Reset Guides:** [glp1prices.co/costs](https://glp1prices.co/costs) (12 guides covering dose pricing, Ozempic/Mounjaro switching, LillyDirect vs telehealth, NovoCare Wegovy, FSA/HSA, and Jan 1 deductible resets)
-- **Top 36 US State Cash-Pay Hubs:** [glp1prices.co/prices/states](https://glp1prices.co/prices/states) (state-licensed clinic comparisons and 12-month cash totals across 36 high-population US states)
+- **All 50 US States + DC (51) Cash-Pay Hubs:** [glp1prices.co/prices/states](https://glp1prices.co/prices/states) (state-licensed clinic comparisons and 12-month cash totals across 36 high-population US states)
 - **Verified GLP-1 Promo Codes:** [glp1prices.co/codes](https://glp1prices.co/codes) (1-click verified clinic promo codes & automatic cash discounts beside regular ongoing prices)
-- **MCP server (v1.6.0):** `https://glp1prices.co/api/mcp` (remote, Streamable HTTP, no key; includes `calculate_glp1_switch_savings`, `check_glp1_eligibility_and_hsa`, `compare_glp1_prices`, `match_glp1_clinic_by_state`, and `estimate_12month_titration_cost`)
+- **MCP server (v1.7.0):** `https://glp1prices.co/api/mcp` (remote, Streamable HTTP, no key; includes `calculate_glp1_switch_savings`, `check_glp1_eligibility_and_hsa`, `compare_glp1_prices`, `match_glp1_clinic_by_state`, and `estimate_12month_titration_cost`)
 - **JSON API:** `https://glp1prices.co/api/v1/compare`, `https://glp1prices.co/api/v1/prices`, `https://glp1prices.co/api/v1/deals`, and `https://glp1prices.co/api/v1/hsa-fsa` ([OpenAPI](https://glp1prices.co/openapi.json), no key, CORS open)
 - **Price widget:** `https://glp1prices.co/embed/index` and one list per medicine ([all of them, with the code to paste](https://glp1prices.co/developers#widget))
 - **Canadian prices:** [glp1prices.co/canada](https://glp1prices.co/canada), in Canadian dollars, from Canadian online clinics (generic semaglutide, Ozempic®, Wegovy®, Mounjaro®, Zepbound®, Rybelsus®), by medicine and by province; as JSON at `https://glp1prices.co/api/v1/canada?medication=wegovy`
@@ -258,3 +258,10 @@ GLP1Prices.co is operated by O-mega Enterprise, Inc. Questions: hello@glp1prices
   - 2027 GLP-1 Telehealth Hidden-Fee & Dose-Escalation Audit: https://glp1prices.co/blog/2027-glp1-hidden-fees-and-dose-escalation-audit
   - Dec 31 FSA Spend-Down & Jan 1, 2027 Insurance Cutoff Benchmark: https://glp1prices.co/blog/december-31-fsa-and-january-2027-glp1-coverage-reset-benchmark
 - **Verified GLP-1 Promo Codes Hub:** https://glp1prices.co/codes
+
+## Latest 2027 Tools & 50-State+DC Coverage
+
+- **3, 6 & 12-Month GLP-1 Titration Cost Planner (Month-4 Trap Detector):** https://glp1prices.co/tools/glp1-titration-12-month-cost-planner
+- **All 50 US States + DC GLP-1 Cash-Pay Hubs (51 Jurisdictions):** https://glp1prices.co/prices/states
+- **12 Bottom-Funnel Titration & Clinic-Switching Showdowns:** https://glp1prices.co/compare
+- **MCP v1.7.0 (`glp1_titration_cost_planner`):** https://glp1prices.co/api/mcp
