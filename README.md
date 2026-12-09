@@ -7,6 +7,7 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **Website:** [glp1prices.co](https://glp1prices.co)
 - **2027 Cash-Pay Matcher:** [glp1prices.co/matcher](https://glp1prices.co/matcher) (3-tap dose, state, no-membership, cancel-anytime & HSA/FSA matcher)
 - **12-Month Cost & HSA/FSA Calculator:** [glp1prices.co/calculator](https://glp1prices.co/calculator) (12-month Semaglutide vs Tirzepatide titration, labs/supplies, 50-state filter & Dec 31 HSA/FSA savings)
+- **Verified GLP-1 Promo Codes:** [glp1prices.co/codes](https://glp1prices.co/codes) (1-click verified clinic promo codes & automatic cash discounts beside regular ongoing prices)
 - **MCP server (v1.3.0):** `https://glp1prices.co/api/mcp` (remote, Streamable HTTP, no key; includes `compare_glp1_prices` and `match_glp1_clinic_by_state`)
 - **JSON API:** `https://glp1prices.co/api/v1/compare`, `https://glp1prices.co/api/v1/prices`, `https://glp1prices.co/api/v1/deals`, and `https://glp1prices.co/api/v1/hsa-fsa` ([OpenAPI](https://glp1prices.co/openapi.json), no key, CORS open)
 - **Price widget:** `https://glp1prices.co/embed/index` and one list per medicine ([all of them, with the code to paste](https://glp1prices.co/developers#widget))
