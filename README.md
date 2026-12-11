@@ -8,10 +8,11 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **2027 Cash-Pay Matcher:** [glp1prices.co/matcher](https://glp1prices.co/matcher) (3-tap dose, state, no-membership, cancel-anytime & HSA/FSA matcher)
 - **12-Month Cost & HSA/FSA Calculator:** [glp1prices.co/calculator](https://glp1prices.co/calculator) (12-month Semaglutide vs Tirzepatide titration, labs/supplies, 50-state filter & Dec 31 HSA/FSA savings)
 - **Interactive 12-Month Dose Titration Calculator:** [glp1prices.co/tools/titration-cost-calculator](https://glp1prices.co/tools/titration-cost-calculator) (simulate standard, gradual, or maintenance step-up schedules by US state with hidden membership fees and high-dose surcharges exposed)
-- **GLP-1 Eligibility & HSA/FSA Net-Cost Checker:** [glp1prices.co/tools/glp1-eligibility-hsa-checker](https://glp1prices.co/tools/glp1-eligibility-hsa-checker) (check BMI criteria, filter licensed US telehealth clinics by state and injectable/oral medication, and compute federal HSA/FSA tax savings)
-- **GLP-1 Switch Savings Calculator:** [glp1prices.co/tools/glp1-switch-savings-calculator](https://glp1prices.co/tools/glp1-switch-savings-calculator) (calculate 12-month savings switching off Wegovy, Zepbound, Ozempic, Mounjaro, or high-fee telehealth clinics by dose and US state)
-- **12 Verified 2027 Telehealth Clinic Pricing Reviews:** [glp1prices.co/reviews](https://glp1prices.co/reviews) (fee-transparency, HSA/FSA, state licensing, and cancellation audits for top US cash-pay clinics)
-- **2027 Dose, Switching & Deductible-Reset Guides:** [glp1prices.co/costs](https://glp1prices.co/costs) (12 guides covering dose pricing, Ozempic/Mounjaro switching, LillyDirect vs telehealth, NovoCare Wegovy, FSA/HSA, and Jan 1 deductible resets)
+- **Per-Milligram & Per-Shot Index:** [glp1prices.co/tirzepatide/price-per-mg](https://glp1prices.co/tirzepatide/price-per-mg) and [glp1prices.co/semaglutide/price-per-mg](https://glp1prices.co/semaglutide/price-per-mg) (normalized cost per mg and per weekly injection from starting dose through top maintenance strength)
+- **Brand-Vial vs Direct Telehealth Break-Even Calculator:** [glp1prices.co/tools/brand-vial-vs-telehealth-cost](https://glp1prices.co/tools/brand-vial-vs-telehealth-cost) and [glp1prices.co/zepbound-vials-vs-compounded-tirzepatide](https://glp1prices.co/zepbound-vials-vs-compounded-tirzepatide) (28-day LillyDirect & NovoCare cash math vs all-in telehealth programs)
+- **Plan-Length & True 12-Month Cost Index:** [glp1prices.co/tirzepatide/plans](https://glp1prices.co/tirzepatide/plans), [glp1prices.co/semaglutide/plans](https://glp1prices.co/semaglutide/plans), and [glp1prices.co/prices/true-cost](https://glp1prices.co/prices/true-cost)
+- **US vs Canada Cash Prices (CAD):** [glp1prices.co/canada](https://glp1prices.co/canada) and [glp1prices.co/canada/vs-us](https://glp1prices.co/canada/vs-us)
+- **2027 Coverage Decisions (89 US Plans Audited) & Dec 31 FSA Deadline:** [glp1prices.co/coverage](https://glp1prices.co/coverage) and [glp1prices.co/prices/fsa-deadline-glp1](https://glp1prices.co/prices/fsa-deadline-glp1)
 - **All 50 US States + DC (51) Cash-Pay Hubs:** [glp1prices.co/prices/states](https://glp1prices.co/prices/states) (state-licensed clinic comparisons and 12-month cash totals across 36 high-population US states)
 - **Verified GLP-1 Promo Codes:** [glp1prices.co/codes](https://glp1prices.co/codes) (1-click verified clinic promo codes & automatic cash discounts beside regular ongoing prices)
 - **MCP server (v1.7.0):** `https://glp1prices.co/api/mcp` (remote, Streamable HTTP, no key; includes `calculate_glp1_switch_savings`, `check_glp1_eligibility_and_hsa`, `compare_glp1_prices`, `match_glp1_clinic_by_state`, and `estimate_12month_titration_cost`)
@@ -252,7 +253,6 @@ GLP1Prices.co is operated by O-mega Enterprise, Inc. Questions: hello@glp1prices
 - **Self-hosted live CSV & JSON dataset (1,258 rows, 521 US providers, CC BY 4.0):** https://glp1prices.co/data
   - Direct live CSV: https://glp1prices.co/data/glp1-cash-prices.csv
   - Direct live JSON: https://glp1prices.co/data/glp1-cash-prices.json
-- **15 2027 GLP-1 Cash-Pay Buyer Guides (dose, Dec 31 HSA/FSA, no-membership, maintenance, 2027 cutoffs):** https://glp1prices.co/guides
 - **2027 GLP-1 Price Benchmark Studies (Blog):** https://glp1prices.co/blog
   - 2027 US GLP-1 Cash-Pay Price Index Benchmark: https://glp1prices.co/blog/2027-us-glp1-cash-pay-price-index-benchmark
   - 2027 GLP-1 Telehealth Hidden-Fee & Dose-Escalation Audit: https://glp1prices.co/blog/2027-glp1-hidden-fees-and-dose-escalation-audit
@@ -261,7 +261,6 @@ GLP1Prices.co is operated by O-mega Enterprise, Inc. Questions: hello@glp1prices
 
 ## Latest 2027 Tools & 50-State+DC Coverage
 
-- **3, 6 & 12-Month GLP-1 Titration Cost Planner (Month-4 Trap Detector):** https://glp1prices.co/tools/glp1-titration-12-month-cost-planner
 - **All 50 US States + DC GLP-1 Cash-Pay Hubs (51 Jurisdictions):** https://glp1prices.co/prices/states
 - **12 Bottom-Funnel Titration & Clinic-Switching Showdowns:** https://glp1prices.co/compare
 - **MCP v1.7.0 (`glp1_titration_cost_planner`):** https://glp1prices.co/api/mcp
