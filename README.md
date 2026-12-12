@@ -264,3 +264,22 @@ GLP1Prices.co is operated by O-mega Enterprise, Inc. Questions: hello@glp1prices
 - **All 50 US States + DC GLP-1 Cash-Pay Hubs (51 Jurisdictions):** https://glp1prices.co/prices/states
 - **12 Bottom-Funnel Titration & Clinic-Switching Showdowns:** https://glp1prices.co/compare
 - **MCP v1.7.0 (`glp1_titration_cost_planner`):** https://glp1prices.co/api/mcp
+
+## Top 12 US States: 2027 GLP-1 Cash-Pay Hubs (Dec 12, 2026)
+
+Every state page below verifies provider-stated telehealth licensing and separates starting-dose floors from 30-day medians. Compounded tirzepatide and semaglutide are not FDA-approved.
+
+| State | Checked Clinics | State Hub | Compounded Tirzepatide | Compounded Semaglutide |
+| --- | ---: | --- | --- | --- |
+| California (CA) | 244 | [CA Cash Prices](https://glp1prices.co/prices/states/california) | [CA Tirzepatide ($84+ / $245 med)](https://glp1prices.co/prices/compounded/tirzepatide/california) | [CA Semaglutide ($49+ / $185 med)](https://glp1prices.co/prices/compounded/semaglutide/california) |
+| Texas (TX) | 263 | [TX Cash Prices](https://glp1prices.co/prices/states/texas) | [TX Tirzepatide ($84+ / $245 med)](https://glp1prices.co/prices/compounded/tirzepatide/texas) | [TX Semaglutide ($49+ / $182 med)](https://glp1prices.co/prices/compounded/semaglutide/texas) |
+| Florida (FL) | 271 | [FL Cash Prices](https://glp1prices.co/prices/states/florida) | [FL Tirzepatide ($84+ / $245 med)](https://glp1prices.co/prices/compounded/tirzepatide/florida) | [FL Semaglutide ($49+ / $182 med)](https://glp1prices.co/prices/compounded/semaglutide/florida) |
+| New York (NY) | 255 | [NY Cash Prices](https://glp1prices.co/prices/states/new-york) | [NY Tirzepatide ($84+ / $244 med)](https://glp1prices.co/prices/compounded/tirzepatide/new-york) | [NY Semaglutide ($49+ / $182 med)](https://glp1prices.co/prices/compounded/semaglutide/new-york) |
+| Pennsylvania (PA) | 256 | [PA Cash Prices](https://glp1prices.co/prices/states/pennsylvania) | [PA Tirzepatide ($84+ / $245 med)](https://glp1prices.co/prices/compounded/tirzepatide/pennsylvania) | [PA Semaglutide ($49+ / $182 med)](https://glp1prices.co/prices/compounded/semaglutide/pennsylvania) |
+| Illinois (IL) | 258 | [IL Cash Prices](https://glp1prices.co/prices/states/illinois) | [IL Tirzepatide ($84+ / $241 med)](https://glp1prices.co/prices/compounded/tirzepatide/illinois) | [IL Semaglutide ($49+ / $181 med)](https://glp1prices.co/prices/compounded/semaglutide/illinois) |
+| Ohio (OH) | 254 | [OH Cash Prices](https://glp1prices.co/prices/states/ohio) | [OH Tirzepatide ($84+ / $245 med)](https://glp1prices.co/prices/compounded/tirzepatide/ohio) | [OH Semaglutide ($49+ / $181 med)](https://glp1prices.co/prices/compounded/semaglutide/ohio) |
+| Georgia (GA) | 257 | [GA Cash Prices](https://glp1prices.co/prices/states/georgia) | [GA Tirzepatide ($84+ / $241 med)](https://glp1prices.co/prices/compounded/tirzepatide/georgia) | [GA Semaglutide ($49+ / $181 med)](https://glp1prices.co/prices/compounded/semaglutide/georgia) |
+| North Carolina (NC) | 252 | [NC Cash Prices](https://glp1prices.co/prices/states/north-carolina) | [NC Tirzepatide ($84+ / $245 med)](https://glp1prices.co/prices/compounded/tirzepatide/north-carolina) | [NC Semaglutide ($49+ / $182 med)](https://glp1prices.co/prices/compounded/semaglutide/north-carolina) |
+| Michigan (MI) | 255 | [MI Cash Prices](https://glp1prices.co/prices/states/michigan) | [MI Tirzepatide ($84+ / $243 med)](https://glp1prices.co/prices/compounded/tirzepatide/michigan) | [MI Semaglutide ($49+ / $181 med)](https://glp1prices.co/prices/compounded/semaglutide/michigan) |
+| New Jersey (NJ) | 243 | [NJ Cash Prices](https://glp1prices.co/prices/states/new-jersey) | [NJ Tirzepatide ($84+ / $245 med)](https://glp1prices.co/prices/compounded/tirzepatide/new-jersey) | [NJ Semaglutide ($49+ / $185 med)](https://glp1prices.co/prices/compounded/semaglutide/new-jersey) |
+| Virginia (VA) | 253 | [VA Cash Prices](https://glp1prices.co/prices/states/virginia) | [VA Tirzepatide ($84+ / $245 med)](https://glp1prices.co/prices/compounded/tirzepatide/virginia) | [VA Semaglutide ($49+ / $182 med)](https://glp1prices.co/prices/compounded/semaglutide/virginia) |
