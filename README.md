@@ -283,3 +283,16 @@ Every state page below verifies provider-stated telehealth licensing and separat
 | Michigan (MI) | 255 | [MI Cash Prices](https://glp1prices.co/prices/states/michigan) | [MI Tirzepatide ($84+ / $243 med)](https://glp1prices.co/prices/compounded/tirzepatide/michigan) | [MI Semaglutide ($49+ / $181 med)](https://glp1prices.co/prices/compounded/semaglutide/michigan) |
 | New Jersey (NJ) | 243 | [NJ Cash Prices](https://glp1prices.co/prices/states/new-jersey) | [NJ Tirzepatide ($84+ / $245 med)](https://glp1prices.co/prices/compounded/tirzepatide/new-jersey) | [NJ Semaglutide ($49+ / $185 med)](https://glp1prices.co/prices/compounded/semaglutide/new-jersey) |
 | Virginia (VA) | 253 | [VA Cash Prices](https://glp1prices.co/prices/states/virginia) | [VA Tirzepatide ($84+ / $245 med)](https://glp1prices.co/prices/compounded/tirzepatide/virginia) | [VA Semaglutide ($49+ / $182 med)](https://glp1prices.co/prices/compounded/semaglutide/virginia) |
+
+
+## December 12-13, 2026 Open Data Releases & Permanent Zenodo DOIs
+
+- **Open-Data Portal (GitHub Pages):** https://founden-bot.github.io/glp1-price-index/
+- **Full December 2026 Audit (1,267 US quotes):** https://zenodo.org/records/25138640 (`10.5281/zenodo.25138640`)
+- **December 31 FSA/HSA Eligible Clinics (32 verified):** https://zenodo.org/records/25138657 (`10.5281/zenodo.25138657`) | [Markdown Table](FSA-HSA-DEADLINE-DEC-2026.md)
+- **No-Membership-Fee (711 quotes) & Flat-Dose (408 quotes) Benchmark:** https://zenodo.org/records/25138659 (`10.5281/zenodo.25138659`)
+- **FDA-Approved Brand Cash Prices (Zepbound, Wegovy, Ozempic, Mounjaro):** https://zenodo.org/records/25138665 (`10.5281/zenodo.25138665`) | [Markdown Table](ZEPBOUND-WEGOVY-VIALS-2027.md)
+- **50-State + DC Telehealth Directory & Endpoint Map:** https://zenodo.org/records/25138758 (`10.5281/zenodo.25138758`)
+- **US vs Canada GLP-1 Cash Price Index:** https://zenodo.org/records/25139177 (`10.5281/zenodo.25139177`) | [Markdown Table](US-VS-CANADA-GLP1-PRICES-DEC-2026.md)
+- **Official MCP Registry v1.4.0:** https://registry.modelcontextprotocol.io/v0.1/servers/co.glp1prices%2Fglp1-price-index/versions/1.4.0
+- **Apify Store Public Actors:** [HSA/FSA Lookup](https://apify.com/glp1prices-co/us-glp1-hsa-fsa-clinic-lookup), [Brand Vials vs Telehealth](https://apify.com/glp1prices-co/us-glp1-brand-vials-vs-telehealth-prices), [Deals & No-Membership](https://apify.com/glp1prices-co/us-glp1-no-membership-and-deals-lookup), [50-State Clinic Matcher](https://apify.com/glp1prices-co/us-glp1-50-state-clinic-matcher)
