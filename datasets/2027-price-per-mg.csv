@@ -1,0 +1,13 @@
+medication,dose_mg_weekly,lowest_provider,provider_slug,lowest_usd_per_mg,lowest_usd_per_injection,median_usd_per_mg,glp1prices_url
+tirzepatide,2.5,WeightRx,weightrx,8.3,20.75,21.37,https://glp1prices.co/tirzepatide/price-per-mg
+tirzepatide,5,DoctorAdam,doctoradam,4.2,21,10.5,https://glp1prices.co/tirzepatide/price-per-mg
+tirzepatide,7.5,DoctorAdam,doctoradam,2.8,21,7.12,https://glp1prices.co/tirzepatide/price-per-mg
+tirzepatide,10,DoctorAdam,doctoradam,2.1,21,5.48,https://glp1prices.co/tirzepatide/price-per-mg
+tirzepatide,12.5,DoctorAdam,doctoradam,1.68,21,4.39,https://glp1prices.co/tirzepatide/price-per-mg
+tirzepatide,15,DoctorAdam,doctoradam,1.4,21,3.66,https://glp1prices.co/tirzepatide/price-per-mg
+semaglutide,0.25,DoctorAdam,doctoradam,49,12.25,163.33,https://glp1prices.co/semaglutide/price-per-mg
+semaglutide,0.5,DoctorAdam,doctoradam,24.5,12.25,79.33,https://glp1prices.co/semaglutide/price-per-mg
+semaglutide,1,DoctorAdam,doctoradam,12.25,12.25,39.67,https://glp1prices.co/semaglutide/price-per-mg
+semaglutide,1.7,DoctorAdam,doctoradam,7.21,12.25,23.47,https://glp1prices.co/semaglutide/price-per-mg
+semaglutide,2,DoctorAdam,doctoradam,6.13,12.25,19.83,https://glp1prices.co/semaglutide/price-per-mg
+semaglutide,2.4,Collective,collective,7.87,18.9,16.63,https://glp1prices.co/semaglutide/price-per-mg

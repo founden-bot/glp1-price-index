@@ -1,0 +1,34 @@
+provider,provider_slug,price_lock_or_guarantee,cancel_channel,notice_window,checked_on,glp1prices_url
+bmiMD,bmimd,None stated,dashboard,2 days,2026-11-27,https://glp1prices.co/providers/bmimd
+Brello Health,brello,None stated,dashboard,2 days,2026-11-27,https://glp1prices.co/providers/brello
+Collective,collective,price-lock,Not audited,-,2026-12-01,https://glp1prices.co/providers/collective
+Direct Meds,direct-meds,None stated,dashboard,You will receive advance notificati,2026-12-05,https://glp1prices.co/providers/direct-meds
+Eden,eden,None stated,dashboard,2 days,2026-11-27,https://glp1prices.co/providers/eden
+Embody,embody,None stated,dashboard,3 days,2026-11-27,https://glp1prices.co/providers/embody
+Found,found-health,None stated,dashboard,1 days,2026-11-27,https://glp1prices.co/providers/found-health
+Fridays,fridays,None stated,email,3 days,2026-12-09,https://glp1prices.co/providers/fridays
+Gala Health,gala-health,None stated,support,3 days,2026-11-27,https://glp1prices.co/providers/gala-health
+Happy Care Meds,happy-care-meds,None stated,email,3 days,2026-12-11,https://glp1prices.co/providers/happy-care-meds
+Hims & Hers,hims,None stated,dashboard,2 days,2026-11-27,https://glp1prices.co/providers/hims
+Ivim Health,ivim-health,None stated,dashboard,-,2026-12-03,https://glp1prices.co/providers/ivim-health
+KindleeRx,kindleerx,None stated,dashboard,-,2026-12-11,https://glp1prices.co/providers/kindleerx
+Lemonaid Health,lemonaid,None stated,dashboard,-,2026-11-27,https://glp1prices.co/providers/lemonaid
+LifeMD,lifemd,None stated,dashboard,-,2026-11-27,https://glp1prices.co/providers/lifemd
+LumiMeds,lumimeds,price-lock (for life),not-stated,-,2026-12-01,https://glp1prices.co/providers/lumimeds
+Maximus,maximus,None stated,dashboard,before the renewal date,2026-11-27,https://glp1prices.co/providers/maximus
+MEDVi,medvi,None stated,dashboard,3 days,2026-11-27,https://glp1prices.co/providers/medvi
+Mochi Health,mochi,None stated,dashboard,at any time prior to a refill reque,2026-11-27,https://glp1prices.co/providers/mochi
+Mondae,mondae,price-lock (while you remain a member),Not audited,-,2026-12-01,https://glp1prices.co/providers/mondae
+Noom,noom,None stated,not-stated,Paid plans renew on their own unles,2026-11-27,https://glp1prices.co/providers/noom
+OrderlyMeds,orderlymeds,None stated,not-stated,-,2026-11-27,https://glp1prices.co/providers/orderlymeds
+PlushCare,plushcare,None stated,email,-,2026-11-27,https://glp1prices.co/providers/plushcare
+Pomegranate Health,pomegranate-health,None stated,support,1 days,2026-11-27,https://glp1prices.co/providers/pomegranate-health
+Remedy Meds,remedy-meds,None stated,not-stated,at any time before the Renewal Date,2026-11-27,https://glp1prices.co/providers/remedy-meds
+Ro,ro,None stated,dashboard,2 days,2026-11-27,https://glp1prices.co/providers/ro
+Sesame,sesame,None stated,email,2 days,2026-11-27,https://glp1prices.co/providers/sesame
+SkinnyRx,skinnyrx,None stated,not-stated,To avoid being charged for the next,2026-11-27,https://glp1prices.co/providers/skinnyrx
+SnagRx,snagrx,price-lock (for life),Not audited,-,2026-12-03,https://glp1prices.co/providers/snagrx
+Sprout Health,sprout-health,price-lock (while you stay on the plan),not-stated,2 days,2026-12-01,https://glp1prices.co/providers/sprout-health
+Surfbound Health,surfbound-health,price-lock (for the treatment period you started),Not audited,-,2026-12-03,https://glp1prices.co/providers/surfbound-health
+Surna Health,surna-health,None stated,dashboard,If you cancel before the refill dat,2026-12-11,https://glp1prices.co/providers/surna-health
+Wellmedr,wellmedr,None stated,chat,10 days,2026-11-27,https://glp1prices.co/providers/wellmedr

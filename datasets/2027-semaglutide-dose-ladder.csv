@@ -1,0 +1,151 @@
+medication,dose_mg_weekly,provider,provider_slug,stated_price,cost_per_30_days_usd,pricing_model,term_months,verified_on,glp1prices_url
+semaglutide,0.25,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,0.25,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,0.25,DoctorAdam,doctoradam,from $49/mo,52.5,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,0.25,Collective,collective,$59/mo + $199/yr membership,80.98,same,1,2026-12-06,https://glp1prices.co/providers/collective
+semaglutide,0.25,Sunlight,sunlight,$78/mo,83.57,advertised,1,2026-12-06,https://glp1prices.co/providers/sunlight
+semaglutide,0.25,CoreAge Rx,coreage-rx,from $79/mo,84.64,advertised,12,2026-11-30,https://glp1prices.co/providers/coreage-rx
+semaglutide,0.25,Embody,embody,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/embody
+semaglutide,0.25,Avono Health,avono-health,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/avono-health
+semaglutide,0.25,Southern Vitality and Weight Loss,southern-vitality,from $79/4 weeks,84.64,advertised,12,2026-12-06,https://glp1prices.co/providers/southern-vitality
+semaglutide,0.25,TeleClinic,teleclinic,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/teleclinic
+semaglutide,0.25,Vaylen Health,vaylen,$83/mo,88.93,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+semaglutide,0.25,Limitless Health,limitless-health,$84/mo,90,advertised,3,2026-12-06,https://glp1prices.co/providers/limitless-health
+semaglutide,0.25,Mondae,mondae,$87/mo,93.21,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+semaglutide,0.25,Luma Health (mylumahealth.com),luma-health-international,$87/mo,93.21,advertised,1,2026-12-06,https://glp1prices.co/providers/luma-health-international
+semaglutide,0.25,Arbor,arbor,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+semaglutide,0.25,MaxLife,maxlife,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+semaglutide,0.25,Nu Image Medical,nu-image-medical,from $89/mo,95.36,advertised,6,2026-12-06,https://glp1prices.co/providers/nu-image-medical
+semaglutide,0.25,Nu Image Medical,nu-image-medical,from $89/mo,95.36,advertised,5,2026-12-06,https://glp1prices.co/providers/nu-image-medical
+semaglutide,0.25,Mint Med,mint-med,$89/mo,95.36,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+semaglutide,0.25,Revel RX,revel-rx,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/revel-rx
+semaglutide,0.25,Science & Co,science-and-co,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/science-and-co
+semaglutide,0.25,Trava Health,trava-health,from $89/mo,95.36,advertised,3,2026-12-06,https://glp1prices.co/providers/trava-health
+semaglutide,0.25,Yucca Health,yucca-health,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/yucca-health
+semaglutide,0.25,Halwel,halwel,$91/mo,97.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+semaglutide,0.25,boostAGErx,boostagerx,from $95/mo,101.79,advertised,3,2026-12-06,https://glp1prices.co/providers/boostagerx
+semaglutide,0.5,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,0.5,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,0.5,DoctorAdam,doctoradam,from $49/mo,52.5,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,0.5,Collective,collective,$59/mo + $199/yr membership,80.98,same,1,2026-12-06,https://glp1prices.co/providers/collective
+semaglutide,0.5,Embody,embody,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/embody
+semaglutide,0.5,Avono Health,avono-health,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/avono-health
+semaglutide,0.5,TeleClinic,teleclinic,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/teleclinic
+semaglutide,0.5,Vaylen Health,vaylen,$83/mo,88.93,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+semaglutide,0.5,Mondae,mondae,$87/mo,93.21,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+semaglutide,0.5,Arbor,arbor,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+semaglutide,0.5,MaxLife,maxlife,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+semaglutide,0.5,Mint Med,mint-med,$89/mo,95.36,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+semaglutide,0.5,Revel RX,revel-rx,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/revel-rx
+semaglutide,0.5,Science & Co,science-and-co,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/science-and-co
+semaglutide,0.5,Yucca Health,yucca-health,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/yucca-health
+semaglutide,0.5,Halwel,halwel,$91/mo,97.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+semaglutide,0.5,Clover Meds,clover-meds,$98/mo,105,same,1,2026-12-06,https://glp1prices.co/providers/clover-meds
+semaglutide,0.5,TMates,tmates,$98/mo,105,same,1,2026-12-06,https://glp1prices.co/providers/tmates
+semaglutide,0.5,Eden,eden,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/eden
+semaglutide,0.5,FitPeo,fitpeo,$99/mo,106.07,same,3,2026-12-06,https://glp1prices.co/providers/fitpeo
+semaglutide,0.5,Lttl,lttl,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/lttl
+semaglutide,0.5,Astra Health,astra-health,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/astra-health
+semaglutide,0.5,Center for Medical Weight Loss (CMWL),center-for-medical-weight-loss,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/center-for-medical-weight-loss
+semaglutide,0.5,Dose,dose-health,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/dose-health
+semaglutide,0.5,FlatRx,flatrx,$99/mo,106.07,same,1,2026-12-08,https://glp1prices.co/providers/flatrx
+semaglutide,1,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,1,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,1,DoctorAdam,doctoradam,from $49/mo,52.5,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,1,Collective,collective,$59/mo + $199/yr membership,80.98,same,1,2026-12-06,https://glp1prices.co/providers/collective
+semaglutide,1,Embody,embody,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/embody
+semaglutide,1,Avono Health,avono-health,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/avono-health
+semaglutide,1,TeleClinic,teleclinic,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/teleclinic
+semaglutide,1,Vaylen Health,vaylen,$83/mo,88.93,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+semaglutide,1,Mondae,mondae,$87/mo,93.21,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+semaglutide,1,Arbor,arbor,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+semaglutide,1,MaxLife,maxlife,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+semaglutide,1,Mint Med,mint-med,$89/mo,95.36,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+semaglutide,1,Revel RX,revel-rx,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/revel-rx
+semaglutide,1,Science & Co,science-and-co,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/science-and-co
+semaglutide,1,Yucca Health,yucca-health,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/yucca-health
+semaglutide,1,Halwel,halwel,$91/mo,97.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+semaglutide,1,Clover Meds,clover-meds,$98/mo,105,same,1,2026-12-06,https://glp1prices.co/providers/clover-meds
+semaglutide,1,TMates,tmates,$98/mo,105,same,1,2026-12-06,https://glp1prices.co/providers/tmates
+semaglutide,1,Eden,eden,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/eden
+semaglutide,1,FitPeo,fitpeo,$99/mo,106.07,same,3,2026-12-06,https://glp1prices.co/providers/fitpeo
+semaglutide,1,Lttl,lttl,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/lttl
+semaglutide,1,Astra Health,astra-health,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/astra-health
+semaglutide,1,Center for Medical Weight Loss (CMWL),center-for-medical-weight-loss,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/center-for-medical-weight-loss
+semaglutide,1,Dose,dose-health,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/dose-health
+semaglutide,1,FlatRx,flatrx,$99/mo,106.07,same,1,2026-12-08,https://glp1prices.co/providers/flatrx
+semaglutide,1.7,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,1.7,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,1.7,DoctorAdam,doctoradam,from $49/mo,52.5,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,1.7,Collective,collective,$59/mo + $199/yr membership,80.98,same,1,2026-12-06,https://glp1prices.co/providers/collective
+semaglutide,1.7,Embody,embody,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/embody
+semaglutide,1.7,Avono Health,avono-health,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/avono-health
+semaglutide,1.7,TeleClinic,teleclinic,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/teleclinic
+semaglutide,1.7,Vaylen Health,vaylen,$83/mo,88.93,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+semaglutide,1.7,Mondae,mondae,$87/mo,93.21,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+semaglutide,1.7,Arbor,arbor,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+semaglutide,1.7,MaxLife,maxlife,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+semaglutide,1.7,Mint Med,mint-med,$89/mo,95.36,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+semaglutide,1.7,Revel RX,revel-rx,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/revel-rx
+semaglutide,1.7,Science & Co,science-and-co,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/science-and-co
+semaglutide,1.7,Yucca Health,yucca-health,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/yucca-health
+semaglutide,1.7,Halwel,halwel,$91/mo,97.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+semaglutide,1.7,Clover Meds,clover-meds,$98/mo,105,same,1,2026-12-06,https://glp1prices.co/providers/clover-meds
+semaglutide,1.7,TMates,tmates,$98/mo,105,same,1,2026-12-06,https://glp1prices.co/providers/tmates
+semaglutide,1.7,Eden,eden,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/eden
+semaglutide,1.7,FitPeo,fitpeo,$99/mo,106.07,same,3,2026-12-06,https://glp1prices.co/providers/fitpeo
+semaglutide,1.7,Lttl,lttl,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/lttl
+semaglutide,1.7,Astra Health,astra-health,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/astra-health
+semaglutide,1.7,Center for Medical Weight Loss (CMWL),center-for-medical-weight-loss,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/center-for-medical-weight-loss
+semaglutide,1.7,Dose,dose-health,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/dose-health
+semaglutide,1.7,FlatRx,flatrx,$99/mo,106.07,same,1,2026-12-08,https://glp1prices.co/providers/flatrx
+semaglutide,2,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,2,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,2,DoctorAdam,doctoradam,from $49/mo,52.5,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,2,Collective,collective,$59/mo + $199/yr membership,80.98,same,1,2026-12-06,https://glp1prices.co/providers/collective
+semaglutide,2,Embody,embody,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/embody
+semaglutide,2,Avono Health,avono-health,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/avono-health
+semaglutide,2,TeleClinic,teleclinic,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/teleclinic
+semaglutide,2,Vaylen Health,vaylen,$83/mo,88.93,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+semaglutide,2,Mondae,mondae,$87/mo,93.21,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+semaglutide,2,Arbor,arbor,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+semaglutide,2,MaxLife,maxlife,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+semaglutide,2,Mint Med,mint-med,$89/mo,95.36,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+semaglutide,2,Revel RX,revel-rx,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/revel-rx
+semaglutide,2,Science & Co,science-and-co,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/science-and-co
+semaglutide,2,Yucca Health,yucca-health,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/yucca-health
+semaglutide,2,Halwel,halwel,$91/mo,97.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+semaglutide,2,Clover Meds,clover-meds,$98/mo,105,same,1,2026-12-06,https://glp1prices.co/providers/clover-meds
+semaglutide,2,TMates,tmates,$98/mo,105,same,1,2026-12-06,https://glp1prices.co/providers/tmates
+semaglutide,2,Eden,eden,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/eden
+semaglutide,2,FitPeo,fitpeo,$99/mo,106.07,same,3,2026-12-06,https://glp1prices.co/providers/fitpeo
+semaglutide,2,Lttl,lttl,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/lttl
+semaglutide,2,Astra Health,astra-health,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/astra-health
+semaglutide,2,Center for Medical Weight Loss (CMWL),center-for-medical-weight-loss,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/center-for-medical-weight-loss
+semaglutide,2,Dose,dose-health,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/dose-health
+semaglutide,2,FlatRx,flatrx,$99/mo,106.07,same,1,2026-12-08,https://glp1prices.co/providers/flatrx
+semaglutide,2.4,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,2.4,DoctorAdam,doctoradam,from $49/mo,49,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,2.4,Collective,collective,$59/mo + $199/yr membership,80.98,same,1,2026-12-06,https://glp1prices.co/providers/collective
+semaglutide,2.4,Embody,embody,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/embody
+semaglutide,2.4,Avono Health,avono-health,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/avono-health
+semaglutide,2.4,TeleClinic,teleclinic,$79/mo,84.64,same,1,2026-12-06,https://glp1prices.co/providers/teleclinic
+semaglutide,2.4,Vaylen Health,vaylen,$83/mo,88.93,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+semaglutide,2.4,Mondae,mondae,$87/mo,93.21,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+semaglutide,2.4,Arbor,arbor,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+semaglutide,2.4,MaxLife,maxlife,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+semaglutide,2.4,Mint Med,mint-med,$89/mo,95.36,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+semaglutide,2.4,Revel RX,revel-rx,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/revel-rx
+semaglutide,2.4,Science & Co,science-and-co,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/science-and-co
+semaglutide,2.4,Yucca Health,yucca-health,$89/mo,95.36,same,1,2026-12-06,https://glp1prices.co/providers/yucca-health
+semaglutide,2.4,Halwel,halwel,$91/mo,97.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+semaglutide,2.4,Clover Meds,clover-meds,$98/mo,105,same,1,2026-12-06,https://glp1prices.co/providers/clover-meds
+semaglutide,2.4,TMates,tmates,$98/mo,105,same,1,2026-12-06,https://glp1prices.co/providers/tmates
+semaglutide,2.4,Eden,eden,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/eden
+semaglutide,2.4,FitPeo,fitpeo,$99/mo,106.07,same,3,2026-12-06,https://glp1prices.co/providers/fitpeo
+semaglutide,2.4,Lttl,lttl,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/lttl
+semaglutide,2.4,Astra Health,astra-health,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/astra-health
+semaglutide,2.4,Center for Medical Weight Loss (CMWL),center-for-medical-weight-loss,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/center-for-medical-weight-loss
+semaglutide,2.4,Dose,dose-health,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/dose-health
+semaglutide,2.4,FlatRx,flatrx,$99/mo,106.07,same,1,2026-12-08,https://glp1prices.co/providers/flatrx
+semaglutide,2.4,PEPLUX,peplux,$99/mo,106.07,same,1,2026-12-06,https://glp1prices.co/providers/peplux

@@ -1,0 +1,49 @@
+brand,active_ingredient,provider,provider_slug,stated_price,cost_per_30_days_usd,est_12mo_usd,verified_on,glp1prices_url
+Zepbound,tirzepatide,Amazon Pharmacy,amazon-pharmacy,$299/28 days,320,3844,2026-12-06,https://glp1prices.co/brands/zepbound
+Zepbound,tirzepatide,eDrugstore,edrugstore,from $299/mo,320,3844,2026-12-06,https://glp1prices.co/brands/zepbound
+Zepbound,tirzepatide,Heally,heally,from $299/mo,320,3844,2026-12-06,https://glp1prices.co/brands/zepbound
+Zepbound,tirzepatide,Klinic,klinic,from $299/mo,320,3844,2026-12-06,https://glp1prices.co/brands/zepbound
+Zepbound,tirzepatide,LillyDirect (Eli Lilly),lillydirect,$299-$449/28 days,320,3844,2026-12-06,https://glp1prices.co/brands/zepbound
+Zepbound,tirzepatide,LillyDirect (Eli Lilly),lillydirect,$299/28 days,320,3844,2026-12-02,https://glp1prices.co/brands/zepbound
+Zepbound,tirzepatide,RxSaver,rxsaver,~$299 per pen,320,3844,2026-12-06,https://glp1prices.co/brands/zepbound
+Zepbound,tirzepatide,TrumpRx,trumprx,$299/28 days,320,3844,2026-12-06,https://glp1prices.co/brands/zepbound
+Zepbound,tirzepatide,PlushCare,plushcare,from $319/mo,342,4101,2026-12-06,https://glp1prices.co/brands/zepbound
+Zepbound,tirzepatide,Imbue Health,imbue-health,from $328/mo,351,4217,2026-12-06,https://glp1prices.co/brands/zepbound
+Zepbound,tirzepatide,Body Good Studio,body-good-studio,from $348/mo,373,4474,2026-12-06,https://glp1prices.co/brands/zepbound
+Zepbound,tirzepatide,Lemonaid Health,lemonaid,$348/mo,373,4474,2026-12-06,https://glp1prices.co/brands/zepbound
+Mounjaro,tirzepatide,Amazon Pharmacy,amazon-pharmacy,$499/28 days,535,6416,2026-12-06,https://glp1prices.co/brands/mounjaro
+Mounjaro,tirzepatide,LillyDirect (Eli Lilly),lillydirect,from $499/28 days,535,6416,2026-12-06,https://glp1prices.co/brands/mounjaro
+Mounjaro,tirzepatide,SingleCare,singlecare,$874.25 per 4 pens,937,11240,2026-12-06,https://glp1prices.co/brands/mounjaro
+Mounjaro,tirzepatide,WellRx,wellrx,"$1,068.83 per 4 pens",1145,13742,2026-12-06,https://glp1prices.co/brands/mounjaro
+Mounjaro,tirzepatide,GoodRx,goodrx,"$1,087.82 per 4 pens",1166,13986,2026-12-06,https://glp1prices.co/brands/mounjaro
+Mounjaro,tirzepatide,RxSaver,rxsaver,"$1,089.59 per 4 pens",1167,14009,2026-12-02,https://glp1prices.co/brands/mounjaro
+Mounjaro,tirzepatide,Pallas Health,pallas-health,"$1,099/4 weeks",1178,14130,2026-12-11,https://glp1prices.co/brands/mounjaro
+Mounjaro,tirzepatide,WePeptideRx,wepeptiderx,$1210/28 days,1296,15557,2026-12-06,https://glp1prices.co/brands/mounjaro
+Mounjaro,tirzepatide,Honeybee Health,honeybee-health,"~$1,349 per 4 pens",1445,17344,2026-12-06,https://glp1prices.co/brands/mounjaro
+Mounjaro,tirzepatide,Claya,claya,"from $1,399/mo",1499,17987,2026-12-06,https://glp1prices.co/brands/mounjaro
+Mounjaro,tirzepatide,Telehealth FX,telehealth-fx,"$1,399/mo",1499,17987,2026-12-06,https://glp1prices.co/brands/mounjaro
+Mounjaro,tirzepatide,Whole Health Rx by Vitamin Shoppe,vitaminshoppe,"$1,399/mo",1499,17987,2026-12-06,https://glp1prices.co/brands/mounjaro
+Wegovy,semaglutide,Amazon Pharmacy,amazon-pharmacy,$149/30 days,149,1788,2026-12-06,https://glp1prices.co/brands/wegovy
+Wegovy,semaglutide,GoodRx,goodrx,$149-$299/mo,149,1788,2026-12-02,https://glp1prices.co/brands/wegovy
+Wegovy,semaglutide,NovoCare (Novo Nordisk),novocare,from $149/mo,149,1788,2026-12-02,https://glp1prices.co/brands/wegovy
+Wegovy,semaglutide,Costco Pharmacy,costco,$149/mo,160,1916,2026-12-06,https://glp1prices.co/brands/wegovy
+Wegovy,semaglutide,Heally,heally,from $149/mo,160,1916,2026-12-06,https://glp1prices.co/brands/wegovy
+Wegovy,semaglutide,Imbue Health,imbue-health,from $178/mo,191,2289,2026-12-06,https://glp1prices.co/brands/wegovy
+Wegovy,semaglutide,Body Good Studio,body-good-studio,from $198/mo,212,2546,2026-12-06,https://glp1prices.co/brands/wegovy
+Wegovy,semaglutide,Amazon Pharmacy,amazon-pharmacy,$199/28 days,213,2559,2026-12-06,https://glp1prices.co/brands/wegovy
+Wegovy,semaglutide,Forva Health,forva-health,from $218/mo,234,2803,2026-12-06,https://glp1prices.co/brands/wegovy
+Wegovy,semaglutide,WeightWatchers,weightwatchers,from $223/mo,239,2867,2026-11-30,https://glp1prices.co/brands/wegovy
+Wegovy,semaglutide,Ivim Health,ivim-health,$223.99/mo,240,2880,2026-12-06,https://glp1prices.co/brands/wegovy
+Wegovy,semaglutide,Mochi Health,mochi,from $228/mo,244,2931,2026-12-06,https://glp1prices.co/brands/wegovy
+Ozempic,semaglutide,GoodRx,goodrx,$149-$299/mo,149,1788,2026-12-06,https://glp1prices.co/brands/ozempic
+Ozempic,semaglutide,NovoCare (Novo Nordisk),novocare,$149/30 days,149,1788,2026-12-06,https://glp1prices.co/brands/ozempic
+Ozempic,semaglutide,Amazon Pharmacy,amazon-pharmacy,$199/28 days,213,2559,2026-12-06,https://glp1prices.co/brands/ozempic
+Ozempic,semaglutide,Costco Pharmacy,costco,$199/mo,213,2559,2026-12-06,https://glp1prices.co/brands/ozempic
+Ozempic,semaglutide,Costco Pharmacy,costco,$349/mo,374,4487,2026-12-06,https://glp1prices.co/brands/ozempic
+Ozempic,semaglutide,NovoCare (Novo Nordisk),novocare,$349/mo,374,4487,2026-12-06,https://glp1prices.co/brands/ozempic
+Ozempic,semaglutide,WePeptideRx,wepeptiderx,$389/28 days,417,5001,2026-12-06,https://glp1prices.co/brands/ozempic
+Ozempic,semaglutide,Pallas Health,pallas-health,$649/4 weeks,695,8344,2026-12-11,https://glp1prices.co/brands/ozempic
+Ozempic,semaglutide,Fitness RX,fitness-rx,from $719/mo,770,9244,2026-12-06,https://glp1prices.co/brands/ozempic
+Ozempic,semaglutide,Revive Meds,revive-meds,"$1,059/mo",1135,13616,2026-12-06,https://glp1prices.co/brands/ozempic
+Ozempic,semaglutide,Wellya,wellya,"$1,149/mo",1149,13788,2026-12-06,https://glp1prices.co/brands/ozempic
+Ozempic,semaglutide,NoBsRx,nobsrx,"$1,199/mo",1285,15416,2026-12-06,https://glp1prices.co/brands/ozempic

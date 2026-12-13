@@ -1,0 +1,251 @@
+medication,provider,provider_slug,product,stated_price,plan,fee,est_12mo_total_usd,verified_on,glp1prices_url
+semaglutide,DoctorAdam,doctoradam,Compounded semaglutide sublingual drops,from $49/mo,,,596,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,DoctorAdam,doctoradam,Compounded semaglutide tablets,from $49/mo,,,596,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,DoctorAdam,doctoradam,Compounded semaglutide,from $49/mo,,,639,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,Aspire Health,aspire-health,Compounded semaglutide with B3,$129/10 weeks,,$49 care fee billed every 28 days,673,2026-12-06,https://glp1prices.co/providers/aspire-health
+semaglutide,JoinSkinny,joinskinny,Compounded semaglutide,from $69/mo,,,828,2026-12-06,https://glp1prices.co/providers/joinskinny
+semaglutide,Collective,collective,Compounded semaglutide,$59/mo + $199/yr membership,Month to month,$199 yearly membership billed after a 21-day trial,907,2026-12-06,https://glp1prices.co/providers/collective
+semaglutide,CoreAge Rx,coreage-rx,Compounded semaglutide,from $79/mo,12-month plan,,948,2026-11-30,https://glp1prices.co/providers/coreage-rx
+semaglutide,Embody,embody,Compounded semaglutide,$79/mo,Month to month,,948,2026-12-06,https://glp1prices.co/providers/embody
+semaglutide,Avono Health,avono-health,Compounded semaglutide,$79/mo,Month to month,,948,2026-12-06,https://glp1prices.co/providers/avono-health
+semaglutide,TeleClinic,teleclinic,Compounded semaglutide,$79/mo,Month to month,,948,2026-12-06,https://glp1prices.co/providers/teleclinic
+semaglutide,SuperHealthy Rx,superhealthy-rx,Compounded semaglutide,from $79/mo,,,948,2026-12-06,https://glp1prices.co/providers/superhealthy-rx
+semaglutide,BiltRx,biltrx,Compounded semaglutide,from $82/mo,,"$50 consult covering up to 3 months, plus $30 shipping each order",984,2026-11-30,https://glp1prices.co/providers/biltrx
+tirzepatide,WeightRx,weightrx,Compounded tirzepatide,$83/mo,12-month plan,,996,2026-12-06,https://glp1prices.co/providers/weightrx
+semaglutide,Vaylen Health,vaylen,Compounded semaglutide,$83/mo,12-month plan,,996,2026-12-06,https://glp1prices.co/providers/vaylen
+semaglutide,FMmeds,fmmeds,Compounded semaglutide with B12,from $83/mo,,,996,2026-12-06,https://glp1prices.co/providers/fmmeds
+semaglutide,Limitless Health,limitless-health,Compounded semaglutide with glycine,$84/mo,3-month plan,,1008,2026-12-06,https://glp1prices.co/providers/limitless-health
+semaglutide,Sunlight,sunlight,Compounded semaglutide,$78/mo,Month to month,,1017,2026-12-06,https://glp1prices.co/providers/sunlight
+tirzepatide,DoctorAdam,doctoradam,Compounded tirzepatide tablets,from $84/mo,,,1022,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,Collective,collective,Compounded tirzepatide,$69/mo + $199/yr membership,Month to month,$199 yearly membership billed after a 21-day trial,1027,2026-12-06,https://glp1prices.co/providers/collective
+semaglutide,Southern Vitality and Weight Loss,southern-vitality,Compounded semaglutide,from $79/4 weeks,12-month plan,,1030,2026-12-06,https://glp1prices.co/providers/southern-vitality
+semaglutide,Mondae,mondae,Compounded semaglutide,$87/mo,Month to month,,1044,2026-12-06,https://glp1prices.co/providers/mondae
+semaglutide,Luma Health (mylumahealth.com),luma-health-international,Compounded semaglutide,$87/mo,Month to month,,1044,2026-12-06,https://glp1prices.co/providers/luma-health-international
+tirzepatide,Nu Image Medical,nu-image-medical,Compounded tirzepatide injections,from $89/mo,6-month plan,,1068,2026-12-06,https://glp1prices.co/providers/nu-image-medical
+tirzepatide,Nu Image Medical,nu-image-medical,Compounded tirzepatide rapid-dissolve tablets,from $89/mo,5-month plan,,1068,2026-12-06,https://glp1prices.co/providers/nu-image-medical
+semaglutide,Arbor,arbor,Compounded semaglutide,$89/mo,Month to month,,1068,2026-12-06,https://glp1prices.co/providers/arbor
+semaglutide,MaxLife,maxlife,Compounded semaglutide,$89/mo,Month to month,,1068,2026-12-06,https://glp1prices.co/providers/maxlife
+semaglutide,Nu Image Medical,nu-image-medical,Compounded semaglutide injections,from $89/mo,6-month plan,,1068,2026-12-06,https://glp1prices.co/providers/nu-image-medical
+semaglutide,Nu Image Medical,nu-image-medical,Compounded semaglutide rapid-dissolve tablets,from $89/mo,5-month plan,,1068,2026-12-06,https://glp1prices.co/providers/nu-image-medical
+semaglutide,Mint Med,mint-med,Compounded semaglutide,$89/mo,Month to month,,1068,2026-12-12,https://glp1prices.co/providers/mint-med
+semaglutide,Revel RX,revel-rx,Compounded semaglutide,$89/mo,Month to month,,1068,2026-12-06,https://glp1prices.co/providers/revel-rx
+semaglutide,Science & Co,science-and-co,Compounded semaglutide,$89/mo,Month to month,,1068,2026-12-06,https://glp1prices.co/providers/science-and-co
+semaglutide,Trava Health,trava-health,Compounded semaglutide,from $89/mo,3-month plan,,1068,2026-12-06,https://glp1prices.co/providers/trava-health
+semaglutide,Yucca Health,yucca-health,Compounded semaglutide,$89/mo,Month to month,,1068,2026-12-06,https://glp1prices.co/providers/yucca-health
+semaglutide,Telezen MD,telezen-md,Compounded semaglutide,from $89/mo,,,1068,2026-12-06,https://glp1prices.co/providers/telezen-md
+semaglutide,Ascend Vitality,ascend-vitality,Compounded semaglutide,from $89/mo,,,1068,2026-12-06,https://glp1prices.co/providers/ascend-vitality
+semaglutide,PepScribe,pepscribe,Compounded oral semaglutide tablets,from $89/mo,,,1068,2026-12-06,https://glp1prices.co/providers/pepscribe
+semaglutide,Halwel,halwel,Compounded semaglutide,$91/mo,12-month plan,,1092,2026-12-06,https://glp1prices.co/providers/halwel
+tirzepatide,DoctorAdam,doctoradam,Compounded tirzepatide,from $84/mo,,,1095,2026-12-09,https://glp1prices.co/providers/doctoradam
+semaglutide,boostAGErx,boostagerx,Compounded semaglutide,from $95/mo,3-month plan,,1140,2026-12-06,https://glp1prices.co/providers/boostagerx
+semaglutide,Clover Meds,clover-meds,Compounded semaglutide,$98/mo,Month to month,,1176,2026-12-06,https://glp1prices.co/providers/clover-meds
+semaglutide,TMates,tmates,Compounded semaglutide,$98/mo,Month to month,,1176,2026-12-06,https://glp1prices.co/providers/tmates
+semaglutide,Eden,eden,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/eden
+semaglutide,FitPeo,fitpeo,Compounded semaglutide,$99/mo,3-month plan,,1188,2026-12-06,https://glp1prices.co/providers/fitpeo
+semaglutide,Lttl,lttl,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/lttl
+semaglutide,LumiMeds,lumimeds,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-09,https://glp1prices.co/providers/lumimeds
+semaglutide,SnagRx,snagrx,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/snagrx
+semaglutide,10Rx,10rx,Compounded semaglutide,$99/mo,3-month plan,,1188,2026-11-30,https://glp1prices.co/providers/10rx
+semaglutide,Astra Health,astra-health,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/astra-health
+semaglutide,Center for Medical Weight Loss (CMWL),center-for-medical-weight-loss,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/center-for-medical-weight-loss
+semaglutide,Dose,dose-health,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/dose-health
+semaglutide,Fifty 410,fifty-410,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-10,https://glp1prices.co/providers/fifty-410
+semaglutide,FlatRx,flatrx,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-08,https://glp1prices.co/providers/flatrx
+semaglutide,HealthHub,healthhub,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/healthhub
+semaglutide,Immortals,immortals,Compounded semaglutide,from $99/mo,3-month plan,,1188,2026-12-06,https://glp1prices.co/providers/immortals
+semaglutide,Jive Health,jive-health,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/jive-health
+semaglutide,Liv Body,liv-body,Compounded semaglutide,from $99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/liv-body
+semaglutide,PEPLUX,peplux,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/peplux
+semaglutide,Pharmazee,pharmazee,Compounded semaglutide,from $99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/pharmazee
+semaglutide,PreventiveMD,preventivemd,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/preventivemd
+semaglutide,Transparent Meds,transparent-meds,Compounded semaglutide,$99/mo,Month to month,,1188,2026-12-06,https://glp1prices.co/providers/transparent-meds
+semaglutide,Vaylen Health,vaylen,Compounded semaglutide dissolvable tablets,$99/mo,12-month plan,,1188,2026-12-06,https://glp1prices.co/providers/vaylen
+semaglutide,Candor Rx,candor-rx,Compounded semaglutide,from $99/mo,,,1188,2026-12-06,https://glp1prices.co/providers/candor-rx
+semaglutide,HemyRx,hemyrx,Compounded semaglutide,from $99/mo,,a one-time $99 initial video visit,1188,2026-12-06,https://glp1prices.co/providers/hemyrx
+semaglutide,Livea,livea,Compounded semaglutide,from $99/mo,,,1188,2026-12-06,https://glp1prices.co/providers/livea
+tirzepatide,Luma Health (mylumahealth.com),luma-health-international,Compounded oral tirzepatide tablets,$100/mo,,,1200,2026-12-06,https://glp1prices.co/providers/luma-health-international
+semaglutide,Factor Health MD,factor-health-md,Compounded semaglutide,$99.99/mo,Month to month,,1200,2026-12-06,https://glp1prices.co/providers/factor-health-md
+semaglutide,Rylo Health,rylo-health,Compounded semaglutide,$100/mo,3-month plan,,1200,2026-12-06,https://glp1prices.co/providers/rylo-health
+semaglutide,NewSelf,newself,Compounded semaglutide,from $99.97/mo,,,1200,2026-12-06,https://glp1prices.co/providers/newself
+semaglutide,EverSlim,everslim,Compounded semaglutide,from $100/mo,,,1200,2026-12-06,https://glp1prices.co/providers/everslim
+semaglutide,Luma Health (mylumahealth.com),luma-health-international,Compounded semaglutide tablets,$100/mo,,,1200,2026-12-06,https://glp1prices.co/providers/luma-health-international
+semaglutide,Oak Longevity,oak,Compounded semaglutide,from $101/mo,12-month plan,,1212,2026-12-09,https://glp1prices.co/providers/oak
+semaglutide,Biotech Lifestyle,biotech-lifestyle,Compounded semaglutide with B12,$103/mo,Month to month,,1236,2026-12-06,https://glp1prices.co/providers/biotech-lifestyle
+semaglutide,Pepti,pepti,Compounded semaglutide,$99/28 days,Month to month,,1291,2026-12-06,https://glp1prices.co/providers/pepti
+semaglutide,Rejuve Meds,rejuve-meds,Compounded semaglutide,$99/mo,Month to month,,1291,2026-12-06,https://glp1prices.co/providers/rejuve-meds
+semaglutide,SexyMD,sexymd,Compounded semaglutide,$99/mo,Month to month,,1291,2026-12-06,https://glp1prices.co/providers/sexymd
+semaglutide,Optima Tyler,optima-tyler,Compounded semaglutide,$249/10 weeks,,,1298,2026-12-06,https://glp1prices.co/providers/optima-tyler
+semaglutide,NexLife,nexlife,Compounded semaglutide,$109/mo,Month to month,,1308,2026-12-06,https://glp1prices.co/providers/nexlife
+semaglutide,OurView Health,ourview-health,Compounded semaglutide,$109/mo,Month to month,,1308,2026-12-06,https://glp1prices.co/providers/ourview-health
+semaglutide,Vita Bella Health,vita-bella,Compounded semaglutide with B-6,from $109/mo,3-month plan,$129 monthly membership plus $99 initial consult,1308,2026-12-06,https://glp1prices.co/providers/vita-bella
+semaglutide,Pillar Health,pillar-health,Compounded semaglutide,$109.99/mo,Month to month,,1320,2026-12-06,https://glp1prices.co/providers/pillar-health
+semaglutide,BestDaysRx,bestdaysrx,Compounded semaglutide,from $109/mo,Month to month,,1326,2026-12-06,https://glp1prices.co/providers/bestdaysrx
+semaglutide,JustAnswer Weight Loss,justanswer-weight-loss,Compounded semaglutide,$112.49/mo,,,1350,2026-12-06,https://glp1prices.co/providers/justanswer-weight-loss
+tirzepatide,HemyRx,hemyrx,Compounded tirzepatide,from $115/mo,,a one-time $99 initial video visit,1380,2026-12-06,https://glp1prices.co/providers/hemyrx
+semaglutide,Lumen Meds,lumen-meds,Compounded semaglutide,$114.99/mo,Month to month,,1380,2026-12-03,https://glp1prices.co/providers/lumen-meds
+semaglutide,YOURx Health,yourx-health,Compounded semaglutide with B12,from $115/mo,,,1380,2026-12-06,https://glp1prices.co/providers/yourx-health
+semaglutide,Nucific,nucific,Compounded semaglutide,from $117/mo,,,1404,2026-12-06,https://glp1prices.co/providers/nucific
+tirzepatide,FlatRx,flatrx,Compounded tirzepatide,$118/mo,Month to month,,1416,2026-12-08,https://glp1prices.co/providers/flatrx
+semaglutide,StackLab,stacklab,Compounded semaglutide,$109/mo,Month to month,,1421,2026-12-06,https://glp1prices.co/providers/stacklab
+tirzepatide,Arbor,arbor,Compounded tirzepatide,$119/mo,Month to month,,1428,2026-12-06,https://glp1prices.co/providers/arbor
+tirzepatide,Halwel,halwel,Compounded tirzepatide,$119/mo,12-month plan,,1428,2026-12-06,https://glp1prices.co/providers/halwel
+tirzepatide,Mint Med,mint-med,Compounded tirzepatide,$119/mo,Month to month,,1428,2026-12-12,https://glp1prices.co/providers/mint-med
+tirzepatide,PEPLUX,peplux,Compounded tirzepatide,$119/mo,Month to month,,1428,2026-12-06,https://glp1prices.co/providers/peplux
+tirzepatide,Pomegranate Health,pomegranate-health,Compounded tirzepatide,$119/mo,Month to month,,1428,2026-12-02,https://glp1prices.co/providers/pomegranate-health
+tirzepatide,Ascend Vitality,ascend-vitality,Compounded tirzepatide,from $119/mo,,,1428,2026-12-06,https://glp1prices.co/providers/ascend-vitality
+tirzepatide,JoinSkinny,joinskinny,Compounded tirzepatide,from $119/mo,,,1428,2026-12-06,https://glp1prices.co/providers/joinskinny
+semaglutide,bmiMD,bmimd,Compounded semaglutide,$119/mo,Month to month,,1428,2026-12-06,https://glp1prices.co/providers/bmimd
+semaglutide,Corsica Health,corsica-health,Compounded semaglutide,$119/mo,Month to month,,1428,2026-12-10,https://glp1prices.co/providers/corsica-health
+semaglutide,Healthon,healthon,Compounded semaglutide,from $119/mo,Month to month,,1428,2026-12-12,https://glp1prices.co/providers/healthon
+semaglutide,Pomegranate Health,pomegranate-health,Compounded semaglutide,$119/mo,Month to month,,1428,2026-12-02,https://glp1prices.co/providers/pomegranate-health
+semaglutide,Tomorrow,tomorrow,Compounded semaglutide sublingual drops,$119/mo,Month to month,,1428,2026-12-10,https://glp1prices.co/providers/tomorrow
+semaglutide,YOURx Health,yourx-health,Compounded semaglutide RDT tablets,from $119/mo,,,1428,2026-12-06,https://glp1prices.co/providers/yourx-health
+tirzepatide,MaxLife,maxlife,Compounded tirzepatide,$120/mo,Month to month,,1440,2026-12-06,https://glp1prices.co/providers/maxlife
+semaglutide,Fresh Day Meds,fresh-day,Compounded semaglutide,$120/mo,Month to month,,1440,2026-12-06,https://glp1prices.co/providers/fresh-day
+semaglutide,VEVArx,vevarx,Compounded semaglutide,$120/mo,Month to month,,1440,2026-12-06,https://glp1prices.co/providers/vevarx
+tirzepatide,Limitless Health,limitless-health,Compounded tirzepatide with glycine,$123/mo,3-month plan,,1476,2026-12-06,https://glp1prices.co/providers/limitless-health
+semaglutide,SkinnyRx,skinnyrx,Compounded semaglutide injection,from $123/mo,,,1476,2026-12-06,https://glp1prices.co/providers/skinnyrx
+semaglutide,SkinnyRx,skinnyrx,Compounded semaglutide tablets,from $123/mo,,,1476,2026-12-06,https://glp1prices.co/providers/skinnyrx
+tirzepatide,Vaylen Health,vaylen,Compounded tirzepatide,$124/mo,12-month plan,,1488,2026-12-06,https://glp1prices.co/providers/vaylen
+tirzepatide,Fresh Day Meds,fresh-day,Compounded tirzepatide,$125/mo,Month to month,,1500,2026-12-06,https://glp1prices.co/providers/fresh-day
+tirzepatide,YOURx Health,yourx-health,Compounded tirzepatide with B12,from $125/mo,,,1500,2026-12-06,https://glp1prices.co/providers/yourx-health
+tirzepatide,Mondae,mondae,Compounded tirzepatide,$126/mo,Month to month,,1512,2026-12-06,https://glp1prices.co/providers/mondae
+tirzepatide,Luma Health (mylumahealth.com),luma-health-international,Compounded tirzepatide,$126/mo,Month to month,,1512,2026-12-06,https://glp1prices.co/providers/luma-health-international
+semaglutide,HealthiCare,healthicare,Compounded semaglutide,$126/mo,Month to month,,1512,2026-12-06,https://glp1prices.co/providers/healthicare
+semaglutide,StackMD,stackmd,Compounded semaglutide oral tablets (with B6),from $125/mo,,,1521,2026-12-06,https://glp1prices.co/providers/stackmd
+tirzepatide,Biotech Lifestyle,biotech-lifestyle,Compounded tirzepatide with B12,$128/mo,Month to month,,1536,2026-12-06,https://glp1prices.co/providers/biotech-lifestyle
+tirzepatide,CoreAge Rx,coreage-rx,Compounded tirzepatide,from $129/mo,12-month plan,,1548,2026-12-02,https://glp1prices.co/providers/coreage-rx
+tirzepatide,Eden,eden,Compounded tirzepatide,$129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/eden
+tirzepatide,Embody,embody,Compounded tirzepatide,$129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/embody
+tirzepatide,FitPeo,fitpeo,Compounded tirzepatide,$129/mo,3-month plan,,1548,2026-12-06,https://glp1prices.co/providers/fitpeo
+tirzepatide,Corsica Health,corsica-health,Compounded tirzepatide,$129/mo,Month to month,,1548,2026-12-10,https://glp1prices.co/providers/corsica-health
+tirzepatide,NexLife,nexlife,Compounded tirzepatide,$129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/nexlife
+tirzepatide,OurView Health,ourview-health,Compounded tirzepatide,$129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/ourview-health
+tirzepatide,Science & Co,science-and-co,Compounded tirzepatide,$129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/science-and-co
+tirzepatide,PepScribe,pepscribe,Compounded oral tirzepatide tablets,from $129/mo,,,1548,2026-12-06,https://glp1prices.co/providers/pepscribe
+tirzepatide,SuperHealthy Rx,superhealthy-rx,Compounded tirzepatide,from $129/mo,,,1548,2026-12-06,https://glp1prices.co/providers/superhealthy-rx
+tirzepatide,YOURx Health,yourx-health,Compounded tirzepatide RDT tablets,from $129/mo,,,1548,2026-12-06,https://glp1prices.co/providers/yourx-health
+semaglutide,Gala Health,gala-health,Compounded semaglutide,from $129/mo,12-month plan,,1548,2026-12-06,https://glp1prices.co/providers/gala-health
+semaglutide,Alternate Health Club,alternate-health-club,Compounded semaglutide with B12,from $129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/alternate-health-club
+semaglutide,Bioverse,bioverse,Compounded semaglutide,$129/mo,6-month plan,,1548,2026-12-06,https://glp1prices.co/providers/bioverse
+semaglutide,Brightmeds,brightmeds,Compounded semaglutide with B6,$129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/brightmeds
+semaglutide,Ironvale,ironvalerx,Compounded semaglutide with nausea support,from $129/mo,12-month plan,,1548,2026-12-06,https://glp1prices.co/providers/ironvalerx
+semaglutide,Liberty,liberty,Compounded semaglutide,$129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/liberty
+semaglutide,Maro,maro,Compounded semaglutide,$129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/maro
+semaglutide,MDRX Labs,mdrx-labs,Compounded semaglutide,$129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/mdrx-labs
+semaglutide,Novi,novi,Compounded semaglutide,$129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/novi
+semaglutide,Ondra Health,ondra-health,Compounded semaglutide with B12,$129/mo,Month to month,,1548,2026-12-06,https://glp1prices.co/providers/ondra-health
+semaglutide,Recovery Delivered,recovery-delivered,Compounded semaglutide,$129/mo,Month to month,,1548,2026-12-10,https://glp1prices.co/providers/recovery-delivered
+semaglutide,Row Telehealth,row-telehealth,Compounded semaglutide,$129/mo,Month to month,,1548,2026-12-08,https://glp1prices.co/providers/row-telehealth
+semaglutide,Metaboost Rx,metaboost-rx,Compounded semaglutide,from $129/mo,,,1548,2026-12-06,https://glp1prices.co/providers/metaboost-rx
+semaglutide,StackMD,stackmd,Compounded semaglutide with B12,from $119/4 weeks,Month to month,,1551,2026-12-06,https://glp1prices.co/providers/stackmd
+semaglutide,Happy Care Meds,happy-care-meds,Compounded semaglutide,$119/28 days,Month to month,,1551,2026-12-11,https://glp1prices.co/providers/happy-care-meds
+tirzepatide,BiltRx,biltrx,Compounded tirzepatide,from $130/mo,,"$50 consult covering up to 3 months, plus $30 shipping each order",1560,2026-11-30,https://glp1prices.co/providers/biltrx
+tirzepatide,Southern Vitality and Weight Loss,southern-vitality,Compounded tirzepatide,from $120/4 weeks,12-month plan,,1564,2026-12-06,https://glp1prices.co/providers/southern-vitality
+semaglutide,NuuVim,nuuvim,Compounded oral semaglutide,$133/mo,3-month plan,,1596,2026-12-06,https://glp1prices.co/providers/nuuvim
+semaglutide,NuuVim,nuuvim,Compounded semaglutide,$133/mo,3-month plan,,1596,2026-12-06,https://glp1prices.co/providers/nuuvim
+semaglutide,Temi,temi,Compounded semaglutide tablets,from $132/30 days,Month to month,$39 prescription fee added on each compounded order,1606,2026-12-10,https://glp1prices.co/providers/temi
+semaglutide,CAPO Health,capo-health,Compounded semaglutide,$135/mo,Month to month,,1620,2026-12-06,https://glp1prices.co/providers/capo-health
+semaglutide,Forever Health Rx,forever-health-rx,Compounded semaglutide,$135/mo,Month to month,,1620,2026-12-06,https://glp1prices.co/providers/forever-health-rx
+semaglutide,Gentle Health,gentle-health,Compounded semaglutide,$135/mo,2-month plan,,1620,2026-12-06,https://glp1prices.co/providers/gentle-health
+semaglutide,Somi Health,somi-health,Compounded semaglutide,from $135/mo,3-month plan,,1620,2026-12-06,https://glp1prices.co/providers/somi-health
+semaglutide,You4You Health,you4youhealth,Compounded semaglutide,$135/mo,Month to month,,1620,2026-12-06,https://glp1prices.co/providers/you4youhealth
+semaglutide,Citizen Meds,citizen-meds,Compounded semaglutide,$125 for 4 weekly injections,Month to month,,1629,2026-12-06,https://glp1prices.co/providers/citizen-meds
+semaglutide,Vitastir,vitastir,Compounded semaglutide with B12,$125/4 weeks,Month to month,,1629,2026-12-06,https://glp1prices.co/providers/vitastir
+tirzepatide,EverSlim,everslim,Compounded tirzepatide,from $136/mo,,,1632,2026-12-06,https://glp1prices.co/providers/everslim
+tirzepatide,bmiMD,bmimd,Compounded tirzepatide,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/bmimd
+tirzepatide,Auren Rx,auren-rx,Compounded tirzepatide with glycine or B12,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/auren-rx
+tirzepatide,Avono Health,avono-health,Compounded tirzepatide,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/avono-health
+tirzepatide,Dose,dose-health,Compounded tirzepatide,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/dose-health
+tirzepatide,Fifty 410,fifty-410,Compounded tirzepatide,$139/mo,Month to month,,1668,2026-12-10,https://glp1prices.co/providers/fifty-410
+tirzepatide,Jive Health,jive-health,Compounded tirzepatide,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/jive-health
+tirzepatide,PreventiveMD,preventivemd,Compounded tirzepatide,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/preventivemd
+tirzepatide,Yucca Health,yucca-health,Compounded tirzepatide,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/yucca-health
+tirzepatide,Nucific,nucific,Compounded tirzepatide,from $139/mo,,,1668,2026-12-06,https://glp1prices.co/providers/nucific
+semaglutide,HealthRX,healthrx,Compounded semaglutide,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/healthrx
+semaglutide,Auren Rx,auren-rx,Compounded semaglutide with glycine or B12,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/auren-rx
+semaglutide,Cielo,cielo,Compounded semaglutide,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/cielo
+semaglutide,Coivas,coivas,Compounded semaglutide,$139/mo,3-month plan,,1668,2026-12-06,https://glp1prices.co/providers/coivas
+semaglutide,Kaireon Health,kaireon-health,Compounded semaglutide,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/kaireon-health
+semaglutide,Mazrek Health,mazrek-health,Compounded semaglutide,$139/mo,Month to month,,1668,2026-12-02,https://glp1prices.co/providers/mazrek-health
+semaglutide,Mochi Health,mochi,Compounded semaglutide,$139/mo,Month to month,,1668,2026-12-01,https://glp1prices.co/providers/mochi
+semaglutide,MyFastRx,myfastrx,Compounded semaglutide,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/myfastrx
+semaglutide,Ozari Health,ozari,Compounded semaglutide with B12,$139/mo,Month to month,,1668,2026-12-08,https://glp1prices.co/providers/ozari
+semaglutide,Rewinding RX,rewinding-rx,Compounded semaglutide,$139/mo,Month to month,,1668,2026-12-06,https://glp1prices.co/providers/rewinding-rx
+semaglutide,Row Telehealth,row-telehealth,Compounded semaglutide dissolving tablets (ODT),$139/mo,Month to month,,1668,2026-12-08,https://glp1prices.co/providers/row-telehealth
+semaglutide,Alinwell,alinwell,Compounded semaglutide,from $139/mo,,,1668,2026-12-06,https://glp1prices.co/providers/alinwell
+semaglutide,Meant,meant,Compounded semaglutide,from $139/mo,,,1668,2026-12-02,https://glp1prices.co/providers/meant
+semaglutide,Shapely,shapely,Compounded semaglutide,$139/mo,Month to month,separate membership needed to order medication,1668,2026-12-06,https://glp1prices.co/providers/shapely
+semaglutide,Vitavin Health,vitavin-health,Compounded semaglutide,from $139/mo,,,1668,2026-12-06,https://glp1prices.co/providers/vitavin-health
+semaglutide,Tablet Health,tablet-health,Compounded semaglutide,$139.99/mo,Month to month,,1680,2026-12-06,https://glp1prices.co/providers/tablet-health
+semaglutide,PrescribedRX,prescribedrx,Compounded semaglutide,$140/mo,3-month plan,,1680,2026-12-06,https://glp1prices.co/providers/prescribedrx
+semaglutide,NuviaRx,nuviarx,Compounded semaglutide,from $140/mo,12-month plan,,1680,2026-12-06,https://glp1prices.co/providers/nuviarx
+tirzepatide,SexyMD,sexymd,Compounded tirzepatide,$129/mo,Month to month,,1682,2026-12-06,https://glp1prices.co/providers/sexymd
+semaglutide,Leland Health,leland-health,Compounded semaglutide,$129/4 weeks,Month to month,,1682,2026-12-06,https://glp1prices.co/providers/leland-health
+semaglutide,MultiMedRx,multimedrx,Compounded semaglutide,$129/4 weeks,,,1682,2026-12-06,https://glp1prices.co/providers/multimedrx
+semaglutide,StaveMD,stavemd,Compounded semaglutide,$129/4 weeks,Month to month,,1682,2026-12-06,https://glp1prices.co/providers/stavemd
+semaglutide,KindleeRx,kindleerx,Compounded semaglutide,$139/mo,Month to month,,1691,2026-12-11,https://glp1prices.co/providers/kindleerx
+semaglutide,Mochi Health,mochi,Compounded semaglutide pill,from $141/mo,Month to month,,1692,2026-12-02,https://glp1prices.co/providers/mochi
+semaglutide,Rixa Health,rixa-health,Compounded semaglutide/B12 oral dissolving tablets,$140/mo,Month to month,,1703,2026-12-06,https://glp1prices.co/providers/rixa-health
+tirzepatide,HealthiCare,healthicare,Compounded tirzepatide,$144/mo,Month to month,,1728,2026-12-06,https://glp1prices.co/providers/healthicare
+tirzepatide,NewSelf,newself,Compounded tirzepatide,from $144.49/mo,,,1734,2026-12-06,https://glp1prices.co/providers/newself
+semaglutide,Brello Health,brello,Compounded semaglutide with B6,$133/mo average,3-month plan,,1734,2026-12-06,https://glp1prices.co/providers/brello
+tirzepatide,FMmeds,fmmeds,Compounded tirzepatide with B12,from $145/mo,,,1740,2026-12-06,https://glp1prices.co/providers/fmmeds
+semaglutide,50 Stars Health,50-stars-health,Compounded semaglutide,$146/mo,Month to month,,1752,2026-12-06,https://glp1prices.co/providers/50-stars-health
+tirzepatide,BestDaysRx,bestdaysrx,Compounded tirzepatide with B12,from $145/mo,Month to month,,1764,2026-12-06,https://glp1prices.co/providers/bestdaysrx
+tirzepatide,Trava Health,trava-health,Compounded tirzepatide,from $147/mo,3-month plan,,1764,2026-12-06,https://glp1prices.co/providers/trava-health
+semaglutide,LifeRx.md,liferx,Compounded semaglutide,$147/mo,Month to month,,1764,2026-12-06,https://glp1prices.co/providers/liferx
+tirzepatide,SkinnyRx,skinnyrx,Compounded tirzepatide injection,$148/mo,Month to month,,1776,2026-12-02,https://glp1prices.co/providers/skinnyrx
+tirzepatide,SkinnyRx,skinnyrx,Compounded tirzepatide tablets,$148/mo,Month to month,,1776,2026-12-06,https://glp1prices.co/providers/skinnyrx
+tirzepatide,Lttl,lttl,Compounded tirzepatide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/lttl
+tirzepatide,SnagRx,snagrx,Compounded tirzepatide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/snagrx
+tirzepatide,10Rx,10rx,Compounded tirzepatide,$149/mo,3-month plan,,1788,2026-11-30,https://glp1prices.co/providers/10rx
+tirzepatide,Brightmeds,brightmeds,Compounded tirzepatide with B6,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/brightmeds
+tirzepatide,Center for Medical Weight Loss (CMWL),center-for-medical-weight-loss,Compounded tirzepatide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/center-for-medical-weight-loss
+tirzepatide,Clover Meds,clover-meds,Compounded tirzepatide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/clover-meds
+tirzepatide,Dope Doctors,dope-doctors,"Compounded tirzepatide (sold as ""GLP-1/GIP"") dissolvable tablets",$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/dope-doctors
+tirzepatide,Kova,kova,Compounded tirzepatide,$149/mo,3-month plan,,1788,2026-12-06,https://glp1prices.co/providers/kova
+tirzepatide,Liv Body,liv-body,Compounded tirzepatide,from $149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/liv-body
+tirzepatide,Pharmazee,pharmazee,Compounded tirzepatide,from $149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/pharmazee
+tirzepatide,TeleClinic,teleclinic,Compounded tirzepatide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/teleclinic
+tirzepatide,Candor Rx,candor-rx,Compounded tirzepatide,from $149/mo,,,1788,2026-12-06,https://glp1prices.co/providers/candor-rx
+tirzepatide,FitMetabolic,fitmetabolic,Compounded tirzepatide injection,from $149/mo,,,1788,2026-12-06,https://glp1prices.co/providers/fitmetabolic
+tirzepatide,Iron Rx,iron-med-rx,Compounded tirzepatide injections,from $149/mo,,,1788,2026-12-06,https://glp1prices.co/providers/iron-med-rx
+tirzepatide,Metaboost Rx,metaboost-rx,Compounded tirzepatide,from $149/mo,,,1788,2026-12-06,https://glp1prices.co/providers/metaboost-rx
+tirzepatide,Vela Rx,getvelarx,Compounded tirzepatide,from $149/mo,,,1788,2026-12-06,https://glp1prices.co/providers/getvelarx
+tirzepatide,Vitavin Health,vitavin-health,Compounded tirzepatide,from $149/mo,,,1788,2026-12-06,https://glp1prices.co/providers/vitavin-health
+semaglutide,ElliotMeds,elliotmeds,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/elliotmeds
+semaglutide,Healthy Living Clinic,healthy-living-clinic,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/healthy-living-clinic
+semaglutide,Join Luma,join-luma,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-12,https://glp1prices.co/providers/join-luma
+semaglutide,PlexusDx,plexusdx,Compounded semaglutide daily dissolving tablets,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/plexusdx
+semaglutide,PlexusDx,plexusdx,Compounded semaglutide injection,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/plexusdx
+semaglutide,Strut Health,strut-health,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/strut-health
+semaglutide,TelePep,telepep,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/telepep
+semaglutide,Argo,argorx,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/argorx
+semaglutide,Bliv,bliv,Compounded semaglutide,from $149/mo,Month to month,$25 visit fee in the first-order example,1788,2026-12-02,https://glp1prices.co/providers/bliv
+semaglutide,Fridays,fridays,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-09,https://glp1prices.co/providers/fridays
+semaglutide,HealthHub,healthhub,Compounded sublingual semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/healthhub
+semaglutide,Heros Health,heros-health,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/heros-health
+semaglutide,Idgie Health,idgie-health,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/idgie-health
+semaglutide,LeanDose,leandose,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-08,https://glp1prices.co/providers/leandose
+semaglutide,MedBerri,medberri,Compounded semaglutide,$149/mo,3-month plan,,1788,2026-12-06,https://glp1prices.co/providers/medberri
+semaglutide,My IV Doctors,myivdoctors,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/myivdoctors
+semaglutide,NoBsRx,nobsrx,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/nobsrx
+semaglutide,Ondra Health,ondra-health,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/ondra-health
+semaglutide,OrderlyMeds,orderlymeds,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/orderlymeds
+semaglutide,Padgett Medical Center,padgett-medical,Compounded semaglutide,from $149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/padgett-medical
+semaglutide,Remedy Well,remedy-well,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/remedy-well
+semaglutide,Renlo Health,renlo-health,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/renlo-health
+semaglutide,Rift,joinrift,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/joinrift
+semaglutide,Riovie,riovie,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/riovie
+semaglutide,TestDepot,testdepot,Compounded semaglutide with vitamin B6,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/testdepot
+semaglutide,Tomorrow,tomorrow,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-10,https://glp1prices.co/providers/tomorrow
+semaglutide,TRT Kingdom,trt-kingdom,Compounded semaglutide,$149/mo,4-month plan,,1788,2026-12-06,https://glp1prices.co/providers/trt-kingdom
+semaglutide,VitaFusions IV,vitafusions-iv,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/vitafusions-iv
+semaglutide,VitalCore Health,vitalcore-health,Compounded semaglutide with B12,$149/mo,3-month plan,,1788,2026-12-11,https://glp1prices.co/providers/vitalcore-health
+semaglutide,Youth&Soul,youth-and-soul,Compounded semaglutide,$149/mo,Month to month,,1788,2026-12-06,https://glp1prices.co/providers/youth-and-soul
+semaglutide,Ascend Vitality,ascend-vitality,Compounded semaglutide tablets,from $149/mo,,,1788,2026-12-06,https://glp1prices.co/providers/ascend-vitality
+semaglutide,FitMetabolic,fitmetabolic,Compounded semaglutide injection,from $149/mo,,,1788,2026-12-06,https://glp1prices.co/providers/fitmetabolic
+semaglutide,Iron Rx,iron-med-rx,Compounded semaglutide injections,from $149/mo,,,1788,2026-12-06,https://glp1prices.co/providers/iron-med-rx
+semaglutide,LVNG RX,lvng-rx,Compounded semaglutide,from $149/mo,,,1788,2026-12-06,https://glp1prices.co/providers/lvng-rx
+semaglutide,Society,society-of-you,Compounded semaglutide,from $149/mo,,,1788,2026-12-06,https://glp1prices.co/providers/society-of-you

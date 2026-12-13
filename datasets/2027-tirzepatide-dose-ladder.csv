@@ -1,0 +1,151 @@
+medication,dose_mg_weekly,provider,provider_slug,stated_price,cost_per_30_days_usd,pricing_model,term_months,verified_on,glp1prices_url
+tirzepatide,2.5,DoctorAdam,doctoradam,from $84/mo,84,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,2.5,WeightRx,weightrx,$83/mo,88.93,advertised,12,2026-12-06,https://glp1prices.co/providers/weightrx
+tirzepatide,2.5,DoctorAdam,doctoradam,from $84/mo,90,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,2.5,Collective,collective,$69/mo + $199/yr membership,91.7,same,1,2026-12-06,https://glp1prices.co/providers/collective
+tirzepatide,2.5,Nu Image Medical,nu-image-medical,from $89/mo,95.36,advertised,6,2026-12-06,https://glp1prices.co/providers/nu-image-medical
+tirzepatide,2.5,Nu Image Medical,nu-image-medical,from $89/mo,95.36,advertised,5,2026-12-06,https://glp1prices.co/providers/nu-image-medical
+tirzepatide,2.5,FlatRx,flatrx,$118/mo,126.43,same,1,2026-12-08,https://glp1prices.co/providers/flatrx
+tirzepatide,2.5,Arbor,arbor,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+tirzepatide,2.5,Halwel,halwel,$119/mo,127.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+tirzepatide,2.5,Mint Med,mint-med,$119/mo,127.5,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+tirzepatide,2.5,PEPLUX,peplux,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/peplux
+tirzepatide,2.5,Pomegranate Health,pomegranate-health,$119/mo,127.5,advertised,1,2026-12-02,https://glp1prices.co/providers/pomegranate-health
+tirzepatide,2.5,MaxLife,maxlife,$120/mo,128.57,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+tirzepatide,2.5,Southern Vitality and Weight Loss,southern-vitality,from $120/4 weeks,128.57,advertised,12,2026-12-06,https://glp1prices.co/providers/southern-vitality
+tirzepatide,2.5,Limitless Health,limitless-health,$123/mo,131.79,advertised,3,2026-12-06,https://glp1prices.co/providers/limitless-health
+tirzepatide,2.5,Vaylen Health,vaylen,$124/mo,132.86,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+tirzepatide,2.5,Fresh Day Meds,fresh-day,$125/mo,133.93,same,1,2026-12-06,https://glp1prices.co/providers/fresh-day
+tirzepatide,2.5,Mondae,mondae,$126/mo,135,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+tirzepatide,2.5,Luma Health (mylumahealth.com),luma-health-international,$126/mo,135,advertised,1,2026-12-06,https://glp1prices.co/providers/luma-health-international
+tirzepatide,2.5,Biotech Lifestyle,biotech-lifestyle,$128/mo,137.14,ladder,1,2026-12-06,https://glp1prices.co/providers/biotech-lifestyle
+tirzepatide,2.5,CoreAge Rx,coreage-rx,from $129/mo,138.21,same,12,2026-12-02,https://glp1prices.co/providers/coreage-rx
+tirzepatide,2.5,Eden,eden,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/eden
+tirzepatide,2.5,Embody,embody,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/embody
+tirzepatide,2.5,FitPeo,fitpeo,$129/mo,138.21,same,3,2026-12-06,https://glp1prices.co/providers/fitpeo
+tirzepatide,2.5,Corsica Health,corsica-health,$129/mo,138.21,advertised,1,2026-12-10,https://glp1prices.co/providers/corsica-health
+tirzepatide,5,DoctorAdam,doctoradam,from $84/mo,84,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,5,DoctorAdam,doctoradam,from $84/mo,90,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,5,Collective,collective,$69/mo + $199/yr membership,91.7,same,1,2026-12-06,https://glp1prices.co/providers/collective
+tirzepatide,5,FlatRx,flatrx,$118/mo,126.43,same,1,2026-12-08,https://glp1prices.co/providers/flatrx
+tirzepatide,5,Arbor,arbor,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+tirzepatide,5,Halwel,halwel,$119/mo,127.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+tirzepatide,5,Mint Med,mint-med,$119/mo,127.5,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+tirzepatide,5,PEPLUX,peplux,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/peplux
+tirzepatide,5,MaxLife,maxlife,$120/mo,128.57,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+tirzepatide,5,Vaylen Health,vaylen,$124/mo,132.86,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+tirzepatide,5,Fresh Day Meds,fresh-day,$125/mo,133.93,same,1,2026-12-06,https://glp1prices.co/providers/fresh-day
+tirzepatide,5,Mondae,mondae,$126/mo,135,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+tirzepatide,5,CoreAge Rx,coreage-rx,from $129/mo,138.21,same,12,2026-12-02,https://glp1prices.co/providers/coreage-rx
+tirzepatide,5,Eden,eden,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/eden
+tirzepatide,5,Embody,embody,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/embody
+tirzepatide,5,FitPeo,fitpeo,$129/mo,138.21,same,3,2026-12-06,https://glp1prices.co/providers/fitpeo
+tirzepatide,5,NexLife,nexlife,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/nexlife
+tirzepatide,5,OurView Health,ourview-health,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/ourview-health
+tirzepatide,5,Science & Co,science-and-co,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/science-and-co
+tirzepatide,5,bmiMD,bmimd,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/bmimd
+tirzepatide,5,Auren Rx,auren-rx,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/auren-rx
+tirzepatide,5,Avono Health,avono-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/avono-health
+tirzepatide,5,Dose,dose-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/dose-health
+tirzepatide,5,Rejuve Meds,rejuve-meds,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/rejuve-meds
+tirzepatide,5,Yucca Health,yucca-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/yucca-health
+tirzepatide,7.5,DoctorAdam,doctoradam,from $84/mo,84,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,7.5,DoctorAdam,doctoradam,from $84/mo,90,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,7.5,Collective,collective,$69/mo + $199/yr membership,91.7,same,1,2026-12-06,https://glp1prices.co/providers/collective
+tirzepatide,7.5,FlatRx,flatrx,$118/mo,126.43,same,1,2026-12-08,https://glp1prices.co/providers/flatrx
+tirzepatide,7.5,Arbor,arbor,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+tirzepatide,7.5,Halwel,halwel,$119/mo,127.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+tirzepatide,7.5,Mint Med,mint-med,$119/mo,127.5,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+tirzepatide,7.5,PEPLUX,peplux,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/peplux
+tirzepatide,7.5,MaxLife,maxlife,$120/mo,128.57,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+tirzepatide,7.5,Vaylen Health,vaylen,$124/mo,132.86,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+tirzepatide,7.5,Fresh Day Meds,fresh-day,$125/mo,133.93,same,1,2026-12-06,https://glp1prices.co/providers/fresh-day
+tirzepatide,7.5,Mondae,mondae,$126/mo,135,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+tirzepatide,7.5,CoreAge Rx,coreage-rx,from $129/mo,138.21,same,12,2026-12-02,https://glp1prices.co/providers/coreage-rx
+tirzepatide,7.5,Eden,eden,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/eden
+tirzepatide,7.5,Embody,embody,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/embody
+tirzepatide,7.5,FitPeo,fitpeo,$129/mo,138.21,same,3,2026-12-06,https://glp1prices.co/providers/fitpeo
+tirzepatide,7.5,NexLife,nexlife,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/nexlife
+tirzepatide,7.5,OurView Health,ourview-health,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/ourview-health
+tirzepatide,7.5,Science & Co,science-and-co,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/science-and-co
+tirzepatide,7.5,bmiMD,bmimd,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/bmimd
+tirzepatide,7.5,Auren Rx,auren-rx,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/auren-rx
+tirzepatide,7.5,Avono Health,avono-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/avono-health
+tirzepatide,7.5,Dose,dose-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/dose-health
+tirzepatide,7.5,Rejuve Meds,rejuve-meds,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/rejuve-meds
+tirzepatide,7.5,Yucca Health,yucca-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/yucca-health
+tirzepatide,10,DoctorAdam,doctoradam,from $84/mo,84,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,10,DoctorAdam,doctoradam,from $84/mo,90,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,10,Collective,collective,$69/mo + $199/yr membership,91.7,same,1,2026-12-06,https://glp1prices.co/providers/collective
+tirzepatide,10,FlatRx,flatrx,$118/mo,126.43,same,1,2026-12-08,https://glp1prices.co/providers/flatrx
+tirzepatide,10,Arbor,arbor,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+tirzepatide,10,Halwel,halwel,$119/mo,127.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+tirzepatide,10,Mint Med,mint-med,$119/mo,127.5,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+tirzepatide,10,PEPLUX,peplux,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/peplux
+tirzepatide,10,MaxLife,maxlife,$120/mo,128.57,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+tirzepatide,10,Vaylen Health,vaylen,$124/mo,132.86,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+tirzepatide,10,Fresh Day Meds,fresh-day,$125/mo,133.93,same,1,2026-12-06,https://glp1prices.co/providers/fresh-day
+tirzepatide,10,Mondae,mondae,$126/mo,135,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+tirzepatide,10,CoreAge Rx,coreage-rx,from $129/mo,138.21,same,12,2026-12-02,https://glp1prices.co/providers/coreage-rx
+tirzepatide,10,Eden,eden,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/eden
+tirzepatide,10,Embody,embody,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/embody
+tirzepatide,10,FitPeo,fitpeo,$129/mo,138.21,same,3,2026-12-06,https://glp1prices.co/providers/fitpeo
+tirzepatide,10,NexLife,nexlife,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/nexlife
+tirzepatide,10,OurView Health,ourview-health,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/ourview-health
+tirzepatide,10,Science & Co,science-and-co,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/science-and-co
+tirzepatide,10,bmiMD,bmimd,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/bmimd
+tirzepatide,10,Auren Rx,auren-rx,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/auren-rx
+tirzepatide,10,Avono Health,avono-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/avono-health
+tirzepatide,10,Dose,dose-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/dose-health
+tirzepatide,10,Rejuve Meds,rejuve-meds,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/rejuve-meds
+tirzepatide,10,Yucca Health,yucca-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/yucca-health
+tirzepatide,12.5,DoctorAdam,doctoradam,from $84/mo,84,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,12.5,DoctorAdam,doctoradam,from $84/mo,90,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,12.5,Collective,collective,$69/mo + $199/yr membership,91.7,same,1,2026-12-06,https://glp1prices.co/providers/collective
+tirzepatide,12.5,FlatRx,flatrx,$118/mo,126.43,same,1,2026-12-08,https://glp1prices.co/providers/flatrx
+tirzepatide,12.5,Arbor,arbor,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+tirzepatide,12.5,Halwel,halwel,$119/mo,127.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+tirzepatide,12.5,Mint Med,mint-med,$119/mo,127.5,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+tirzepatide,12.5,PEPLUX,peplux,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/peplux
+tirzepatide,12.5,MaxLife,maxlife,$120/mo,128.57,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+tirzepatide,12.5,Vaylen Health,vaylen,$124/mo,132.86,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+tirzepatide,12.5,Fresh Day Meds,fresh-day,$125/mo,133.93,same,1,2026-12-06,https://glp1prices.co/providers/fresh-day
+tirzepatide,12.5,Mondae,mondae,$126/mo,135,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+tirzepatide,12.5,CoreAge Rx,coreage-rx,from $129/mo,138.21,same,12,2026-12-02,https://glp1prices.co/providers/coreage-rx
+tirzepatide,12.5,Eden,eden,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/eden
+tirzepatide,12.5,Embody,embody,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/embody
+tirzepatide,12.5,FitPeo,fitpeo,$129/mo,138.21,same,3,2026-12-06,https://glp1prices.co/providers/fitpeo
+tirzepatide,12.5,NexLife,nexlife,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/nexlife
+tirzepatide,12.5,OurView Health,ourview-health,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/ourview-health
+tirzepatide,12.5,Science & Co,science-and-co,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/science-and-co
+tirzepatide,12.5,bmiMD,bmimd,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/bmimd
+tirzepatide,12.5,Auren Rx,auren-rx,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/auren-rx
+tirzepatide,12.5,Avono Health,avono-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/avono-health
+tirzepatide,12.5,Dose,dose-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/dose-health
+tirzepatide,12.5,Rejuve Meds,rejuve-meds,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/rejuve-meds
+tirzepatide,12.5,Yucca Health,yucca-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/yucca-health
+tirzepatide,15,DoctorAdam,doctoradam,from $84/mo,84,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,15,DoctorAdam,doctoradam,from $84/mo,90,same,,2026-12-09,https://glp1prices.co/providers/doctoradam
+tirzepatide,15,Collective,collective,$69/mo + $199/yr membership,91.7,same,1,2026-12-06,https://glp1prices.co/providers/collective
+tirzepatide,15,FlatRx,flatrx,$118/mo,126.43,same,1,2026-12-08,https://glp1prices.co/providers/flatrx
+tirzepatide,15,Arbor,arbor,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/arbor
+tirzepatide,15,Halwel,halwel,$119/mo,127.5,same,12,2026-12-06,https://glp1prices.co/providers/halwel
+tirzepatide,15,Mint Med,mint-med,$119/mo,127.5,same,1,2026-12-12,https://glp1prices.co/providers/mint-med
+tirzepatide,15,PEPLUX,peplux,$119/mo,127.5,same,1,2026-12-06,https://glp1prices.co/providers/peplux
+tirzepatide,15,MaxLife,maxlife,$120/mo,128.57,same,1,2026-12-06,https://glp1prices.co/providers/maxlife
+tirzepatide,15,Vaylen Health,vaylen,$124/mo,132.86,same,12,2026-12-06,https://glp1prices.co/providers/vaylen
+tirzepatide,15,Fresh Day Meds,fresh-day,$125/mo,133.93,same,1,2026-12-06,https://glp1prices.co/providers/fresh-day
+tirzepatide,15,Mondae,mondae,$126/mo,135,same,1,2026-12-06,https://glp1prices.co/providers/mondae
+tirzepatide,15,CoreAge Rx,coreage-rx,from $129/mo,138.21,same,12,2026-12-02,https://glp1prices.co/providers/coreage-rx
+tirzepatide,15,Eden,eden,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/eden
+tirzepatide,15,Embody,embody,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/embody
+tirzepatide,15,FitPeo,fitpeo,$129/mo,138.21,same,3,2026-12-06,https://glp1prices.co/providers/fitpeo
+tirzepatide,15,NexLife,nexlife,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/nexlife
+tirzepatide,15,OurView Health,ourview-health,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/ourview-health
+tirzepatide,15,Science & Co,science-and-co,$129/mo,138.21,same,1,2026-12-06,https://glp1prices.co/providers/science-and-co
+tirzepatide,15,bmiMD,bmimd,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/bmimd
+tirzepatide,15,Auren Rx,auren-rx,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/auren-rx
+tirzepatide,15,Avono Health,avono-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/avono-health
+tirzepatide,15,Dose,dose-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/dose-health
+tirzepatide,15,Rejuve Meds,rejuve-meds,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/rejuve-meds
+tirzepatide,15,Yucca Health,yucca-health,$139/mo,148.93,same,1,2026-12-06,https://glp1prices.co/providers/yucca-health

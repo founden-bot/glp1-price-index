@@ -1,0 +1,11 @@
+state_code,state_name,verified_clinics,lowest_tirz_provider,lowest_tirz_30d_usd,lowest_sema_provider,lowest_sema_30d_usd,state_hub_url,tirz_state_url,sema_state_url
+CA,California,242,DoctorAdam,84,DoctorAdam,49,https://glp1prices.co/prices/states/california,https://glp1prices.co/prices/compounded/tirzepatide/california,https://glp1prices.co/prices/compounded/semaglutide/california
+TX,Texas,261,DoctorAdam,84,DoctorAdam,49,https://glp1prices.co/prices/states/texas,https://glp1prices.co/prices/compounded/tirzepatide/texas,https://glp1prices.co/prices/compounded/semaglutide/texas
+FL,Florida,269,DoctorAdam,84,DoctorAdam,49,https://glp1prices.co/prices/states/florida,https://glp1prices.co/prices/compounded/tirzepatide/florida,https://glp1prices.co/prices/compounded/semaglutide/florida
+NY,New York,254,DoctorAdam,84,DoctorAdam,49,https://glp1prices.co/prices/states/new-york,https://glp1prices.co/prices/compounded/tirzepatide/new-york,https://glp1prices.co/prices/compounded/semaglutide/new-york
+PA,Pennsylvania,254,DoctorAdam,84,DoctorAdam,49,https://glp1prices.co/prices/states/pennsylvania,https://glp1prices.co/prices/compounded/tirzepatide/pennsylvania,https://glp1prices.co/prices/compounded/semaglutide/pennsylvania
+IL,Illinois,256,DoctorAdam,84,DoctorAdam,49,https://glp1prices.co/prices/states/illinois,https://glp1prices.co/prices/compounded/tirzepatide/illinois,https://glp1prices.co/prices/compounded/semaglutide/illinois
+OH,Ohio,252,DoctorAdam,84,DoctorAdam,49,https://glp1prices.co/prices/states/ohio,https://glp1prices.co/prices/compounded/tirzepatide/ohio,https://glp1prices.co/prices/compounded/semaglutide/ohio
+GA,Georgia,255,DoctorAdam,84,DoctorAdam,49,https://glp1prices.co/prices/states/georgia,https://glp1prices.co/prices/compounded/tirzepatide/georgia,https://glp1prices.co/prices/compounded/semaglutide/georgia
+NC,North Carolina,250,DoctorAdam,84,DoctorAdam,49,https://glp1prices.co/prices/states/north-carolina,https://glp1prices.co/prices/compounded/tirzepatide/north-carolina,https://glp1prices.co/prices/compounded/semaglutide/north-carolina
+MI,Michigan,253,DoctorAdam,84,DoctorAdam,49,https://glp1prices.co/prices/states/michigan,https://glp1prices.co/prices/compounded/tirzepatide/michigan,https://glp1prices.co/prices/compounded/semaglutide/michigan
