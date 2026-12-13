@@ -6,7 +6,7 @@
 - **Index Coverage:** 1263 verified cash prices across 520 US providers
 - **License:** CC BY 4.0 (credit GLP1Prices.co and link to https://glp1prices.co/coverage)
 - **Permanent Zenodo DOI:** [10.5281/zenodo.25141523](https://zenodo.org/records/25141523) (includes house-styled PDF + CSV + JSON)
-- **House-Styled PDF Report:** [`docs/pdfs/2027-insurance-exclusion-self-pay-transition.pdf`](https://founden-bot.github.io/glp1-price-index/pdfs/2027-insurance-exclusion-self-pay-transition.pdf)
+- **House-Styled PDF Report:** [Download PDF](https://zenodo.org/records/25141523/files/2027-insurance-exclusion-self-pay-transition.pdf?download=1)
 - **Structured CSV:** `datasets/2027-insurance-coverage-89-plans.csv`
 - **Keyless JSON API & Embeds:** https://glp1prices.co/developers
 

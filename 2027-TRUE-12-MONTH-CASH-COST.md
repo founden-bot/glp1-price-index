@@ -6,7 +6,7 @@
 - **Index Coverage:** 1263 verified cash prices across 520 US providers
 - **License:** CC BY 4.0 (credit GLP1Prices.co and link to https://glp1prices.co/prices/true-cost)
 - **Permanent Zenodo DOI:** [10.5281/zenodo.25141519](https://zenodo.org/records/25141519) (includes house-styled PDF + CSV + JSON)
-- **House-Styled PDF Report:** [`docs/pdfs/2027-true-12-month-cash-cost.pdf`](https://founden-bot.github.io/glp1-price-index/pdfs/2027-true-12-month-cash-cost.pdf)
+- **House-Styled PDF Report:** [Download PDF](https://zenodo.org/records/25141519/files/2027-true-12-month-cash-cost.pdf?download=1)
 - **Structured CSV:** `datasets/2027-true-12-month-cost.csv`
 - **Keyless JSON API & Embeds:** https://glp1prices.co/developers
 
