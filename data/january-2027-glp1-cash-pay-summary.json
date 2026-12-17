@@ -1,0 +1,526 @@
+{
+  "edition": "2027-01-preview",
+  "auditedOn": "2026-12-17",
+  "source": "https://glp1prices.co/prices/deals",
+  "license": "CC BY 4.0",
+  "coverage": {
+    "providers": 525,
+    "prices": 1284,
+    "lastRead": "2026-12-17"
+  },
+  "benchmarks": {
+    "compoundedTirzepatideMedianUsd": 229,
+    "compoundedTirzepatideLowest": {
+      "provider": "WeightRx",
+      "price": "$83 a month"
+    },
+    "compoundedSemaglutideMedianUsd": 175,
+    "compoundedSemaglutideLowest": {
+      "provider": "Gala Health",
+      "price": "from $69 a month"
+    },
+    "wegovyLowest": {
+      "provider": "Amazon Pharmacy",
+      "price": "$149 every 30 days"
+    },
+    "zepboundLowest": {
+      "provider": "Amazon Pharmacy",
+      "price": "$299 every 28 days"
+    }
+  },
+  "verifiedCodesCount": 7,
+  "activeSalesCount": 8,
+  "firstOrderOffersCount": 26,
+  "quickComparison": [
+    {
+      "provider": "Collective",
+      "code": null,
+      "introOffer": "Membership free for the first 21 days",
+      "regularOngoing": "$59 a month + $199 yearly membership",
+      "endsOn": null,
+      "page": "https://glp1prices.co/providers/collective/promo-code"
+    },
+    {
+      "provider": "CoreAge Rx",
+      "code": null,
+      "introOffer": "Christmas sale to December 25: six months for...",
+      "regularOngoing": "From $79 a month",
+      "endsOn": "2026-12-25",
+      "page": "https://glp1prices.co/providers/coreage-rx/promo-code"
+    },
+    {
+      "provider": "Wellmedr",
+      "code": null,
+      "introOffer": "New Year holiday sale: plans from $35 a month...",
+      "regularOngoing": "$199 every 4 weeks",
+      "endsOn": null,
+      "page": "https://glp1prices.co/providers/wellmedr/promo-code"
+    },
+    {
+      "provider": "Embody",
+      "code": null,
+      "introOffer": "Black Friday sale: $200 off at once",
+      "regularOngoing": "$79 a month",
+      "endsOn": null,
+      "page": "https://glp1prices.co/providers/embody/promo-code"
+    },
+    {
+      "provider": "Ro",
+      "code": null,
+      "introOffer": "A first month of its membership for $39",
+      "regularOngoing": "From $298 a month",
+      "endsOn": null,
+      "page": "https://glp1prices.co/providers/ro/promo-code"
+    },
+    {
+      "provider": "Vital Step",
+      "code": "glpcompare50",
+      "introOffer": "$50 off a first 6- or 12-month semaglutide or...",
+      "regularOngoing": "$296 a month",
+      "endsOn": null,
+      "page": "https://glp1prices.co/providers/vital-step/promo-code"
+    },
+    {
+      "provider": "Telezen MD",
+      "code": "WELCOME100",
+      "introOffer": "$100 off a first order",
+      "regularOngoing": "From $89 a month",
+      "endsOn": null,
+      "page": "https://glp1prices.co/providers/telezen-md/promo-code"
+    },
+    {
+      "provider": "You + Me",
+      "code": null,
+      "introOffer": "Limited-time promo pricing: semaglutide from...",
+      "regularOngoing": "$249 a month",
+      "endsOn": null,
+      "page": "https://glp1prices.co/providers/you-and-me/promo-code"
+    },
+    {
+      "provider": "MEDVi",
+      "code": "NEWCUS140",
+      "introOffer": "A first month of tirzepatide for $199 ($100...",
+      "regularOngoing": "$299 a month",
+      "endsOn": null,
+      "page": "https://glp1prices.co/providers/medvi/promo-code"
+    },
+    {
+      "provider": "Elevated Health",
+      "code": null,
+      "introOffer": "$100 off the first month: semaglutide $196",
+      "regularOngoing": "$296 a month",
+      "endsOn": null,
+      "page": "https://glp1prices.co/providers/elevated-health/promo-code"
+    }
+  ],
+  "deals": [
+    {
+      "provider": "T·TIME",
+      "kind": "first-order",
+      "code": "GLP1PRICES",
+      "offer": "12% off a new customer's first eligible order with code GLP1PRICES (renewals are at the regular price)",
+      "regularPrice": "$297 for a 90-day supply",
+      "cost30dUsd": 99,
+      "endsOn": null,
+      "verifiedOn": "2026-12-15",
+      "sourceHost": "ttime.men",
+      "page": "https://glp1prices.co/providers/t-time/promo-code"
+    },
+    {
+      "provider": "PlexusDx",
+      "kind": "first-order",
+      "code": "GETSTARTED",
+      "offer": "10% off a first order with code GETSTARTED",
+      "regularPrice": "$149 a month",
+      "cost30dUsd": 160,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "plexusdx.com",
+      "page": "https://glp1prices.co/providers/plexusdx/promo-code"
+    },
+    {
+      "provider": "Tides Health",
+      "kind": "first-order",
+      "code": "GLP1PRICES",
+      "offer": "$100 off a new customer's first GLP-1 order on any plan length with code GLP1PRICES (renewals are at the regular price)",
+      "regularPrice": "$199 every 4 weeks",
+      "cost30dUsd": 213,
+      "endsOn": "2027-12-31",
+      "verifiedOn": "2026-12-16",
+      "sourceHost": "tides-health.com",
+      "page": "https://glp1prices.co/providers/tides-health/promo-code"
+    },
+    {
+      "provider": "Vital Step",
+      "kind": "first-order",
+      "code": "glpcompare50",
+      "offer": "$50 off a first 6- or 12-month semaglutide or tirzepatide plan with code glpcompare50 (auto-applied through our link; excludes 1- and 3-month plans)",
+      "regularPrice": "$296 a month",
+      "cost30dUsd": 317,
+      "endsOn": null,
+      "verifiedOn": "2026-12-09",
+      "sourceHost": "vitalstep.com",
+      "page": "https://glp1prices.co/providers/vital-step/promo-code"
+    },
+    {
+      "provider": "MEDVi",
+      "kind": "first-order",
+      "code": "NEWCUS140",
+      "offer": "a first month of tirzepatide for $199 with code NEWCUS140 ($100 off), then $299 a month",
+      "regularPrice": "$299 a month",
+      "cost30dUsd": 320,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "glp1.medvi.org",
+      "page": "https://glp1prices.co/providers/medvi/promo-code"
+    },
+    {
+      "provider": "Reboost",
+      "kind": "first-order",
+      "code": "SUPER50",
+      "offer": "$50 off a weight-loss order with code SUPER50 through March 2, 2027",
+      "regularPrice": "from $99 a month",
+      "cost30dUsd": null,
+      "endsOn": "2027-03-02",
+      "verifiedOn": "2026-12-16",
+      "sourceHost": "reboost.com",
+      "page": "https://glp1prices.co/providers/reboost/promo-code"
+    },
+    {
+      "provider": "Telezen MD",
+      "kind": "first-order",
+      "code": "WELCOME100",
+      "offer": "$100 off a first order with code WELCOME100",
+      "regularPrice": "from $89 a month",
+      "cost30dUsd": null,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "telezenmd.com",
+      "page": "https://glp1prices.co/providers/telezen-md/promo-code"
+    },
+    {
+      "provider": "CoreAge Rx",
+      "kind": "seasonal",
+      "code": null,
+      "offer": "Christmas sale to December 25: six months for the price of three, tirzepatide $747 or semaglutide $417, at every dose",
+      "regularPrice": "from $79 a month",
+      "cost30dUsd": 85,
+      "endsOn": "2026-12-25",
+      "verifiedOn": "2026-12-14",
+      "sourceHost": "try.coreagerx.com",
+      "page": "https://glp1prices.co/providers/coreage-rx/promo-code"
+    },
+    {
+      "provider": "Embody",
+      "kind": "seasonal",
+      "code": null,
+      "offer": "Black Friday sale: $200 off at once, applied on its site without a code",
+      "regularPrice": "$79 a month",
+      "cost30dUsd": 85,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "joinem.co",
+      "page": "https://glp1prices.co/providers/embody/promo-code"
+    },
+    {
+      "provider": "SnagRx",
+      "kind": "seasonal",
+      "code": null,
+      "offer": "Winter sale: semaglutide from $69 and tirzepatide from $119, applied on its site",
+      "regularPrice": "$99 a month",
+      "cost30dUsd": 106,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "snagrx.com",
+      "page": "https://glp1prices.co/providers/snagrx/promo-code"
+    },
+    {
+      "provider": "SkinnyRx",
+      "kind": "seasonal",
+      "code": null,
+      "offer": "holiday price: $123 a month at every dose, which it says it keeps for good",
+      "regularPrice": "$148 a month",
+      "cost30dUsd": 159,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "skinnyrx.com",
+      "page": "https://glp1prices.co/providers/skinnyrx/promo-code"
+    },
+    {
+      "provider": "Wellmedr",
+      "kind": "seasonal",
+      "code": null,
+      "offer": "New Year holiday sale: plans from $35 a month for semaglutide and $65 for tirzepatide, discount applied",
+      "regularPrice": "$199 every 4 weeks",
+      "cost30dUsd": 213,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "wellmedr.com",
+      "page": "https://glp1prices.co/providers/wellmedr/promo-code"
+    },
+    {
+      "provider": "You + Me",
+      "kind": "seasonal",
+      "code": null,
+      "offer": "limited-time promo pricing: semaglutide from $99 a month to start (regularly $129) and tirzepatide from $159 (regularly $189)",
+      "regularPrice": "$249 a month",
+      "cost30dUsd": 267,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "youmemd.com",
+      "page": "https://glp1prices.co/providers/you-and-me/promo-code"
+    },
+    {
+      "provider": "Direct Meds",
+      "kind": "seasonal",
+      "code": null,
+      "offer": "Holiday sale: $49 a month at every dose, applied on its site",
+      "regularPrice": "$297 a month",
+      "cost30dUsd": 318,
+      "endsOn": null,
+      "verifiedOn": "2026-12-15",
+      "sourceHost": "directmeds.com",
+      "page": "https://glp1prices.co/providers/direct-meds/promo-code"
+    },
+    {
+      "provider": "WeightCare",
+      "kind": "seasonal",
+      "code": null,
+      "offer": "$300 off eligible plans for new customers, with no code",
+      "regularPrice": "$399 a month",
+      "cost30dUsd": 428,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "joinweightcare.com",
+      "page": "https://glp1prices.co/providers/weightcare/promo-code"
+    },
+    {
+      "provider": "Collective",
+      "kind": "first-order",
+      "code": null,
+      "offer": "membership free for the first 21 days, then $199 a year",
+      "regularPrice": "$59 a month + $199 yearly membership",
+      "cost30dUsd": 81,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "collective.org",
+      "page": "https://glp1prices.co/providers/collective/promo-code"
+    },
+    {
+      "provider": "bmiMD",
+      "kind": "first-order",
+      "code": null,
+      "offer": "new-member pricing: compounded tirzepatide from $139 a month and semaglutide from $99",
+      "regularPrice": "$119 a month",
+      "cost30dUsd": 128,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "bmimd.com",
+      "page": "https://glp1prices.co/providers/bmimd/promo-code"
+    },
+    {
+      "provider": "Forva Health",
+      "kind": "first-order",
+      "code": null,
+      "offer": "$25 off your first order, applied through our link to standard-dose compounded semaglutide or tirzepatide injections only",
+      "regularPrice": "$159 every 4 weeks",
+      "cost30dUsd": 170,
+      "endsOn": "2027-02-28",
+      "verifiedOn": "2026-12-15",
+      "sourceHost": "forvahealth.com",
+      "page": "https://glp1prices.co/providers/forva-health/promo-code"
+    },
+    {
+      "provider": "DudeMeds",
+      "kind": "first-order",
+      "code": null,
+      "offer": "a first 4 weeks for new patients, one-time: semaglutide $99, tirzepatide $149",
+      "regularPrice": "$392 every 56 days",
+      "cost30dUsd": 210,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "dudemeds.com",
+      "page": "https://glp1prices.co/providers/dudemeds/promo-code"
+    },
+    {
+      "provider": "Pallas Health",
+      "kind": "first-order",
+      "code": null,
+      "offer": "$50 off a first 12-week compounded GLP-1 plan, applied through our link without a code. Brand-name pens are excluded",
+      "regularPrice": "$199 every 28 days",
+      "cost30dUsd": 213,
+      "endsOn": null,
+      "verifiedOn": "2026-12-11",
+      "sourceHost": "pallashealth.co",
+      "page": "https://glp1prices.co/providers/pallas-health/promo-code"
+    },
+    {
+      "provider": "HeliMeds",
+      "kind": "first-order",
+      "code": null,
+      "offer": "$50 off a first order: the first 4 weeks of semaglutide $175 and of tirzepatide $235, then $225 and $285",
+      "regularPrice": "$225 every 4 weeks",
+      "cost30dUsd": 241,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "helimeds.com",
+      "page": "https://glp1prices.co/providers/helimeds/promo-code"
+    },
+    {
+      "provider": "Elara Health and Wellness",
+      "kind": "first-order",
+      "code": null,
+      "offer": "$50 off the first 4 weeks for new patients, with a code it emails after sign-up",
+      "regularPrice": "$249 every 4 weeks",
+      "cost30dUsd": 267,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "elarahealthandwellness.com",
+      "page": "https://glp1prices.co/providers/elara-health/promo-code"
+    },
+    {
+      "provider": "PeterMD",
+      "kind": "first-order",
+      "code": null,
+      "offer": "tirzepatide starting at $149 for the first month, then $249 a month billed quarterly",
+      "regularPrice": "$249 a month",
+      "cost30dUsd": 267,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "getpetermd.com",
+      "page": "https://glp1prices.co/providers/petermd/promo-code"
+    },
+    {
+      "provider": "HealSend",
+      "kind": "first-order",
+      "code": null,
+      "offer": "a first-month discount from $129 on its 3-month compounded GLP-1 plan",
+      "regularPrice": "$259 a month",
+      "cost30dUsd": 278,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "healsend.com",
+      "page": "https://glp1prices.co/providers/healsend/promo-code"
+    },
+    {
+      "provider": "Found",
+      "kind": "first-order",
+      "code": null,
+      "offer": "a one-time first-purchase discount of $120 to $240 off cash-pay compounded plans",
+      "regularPrice": "$269 every 28 days",
+      "cost30dUsd": 288,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "joinfound.com",
+      "page": "https://glp1prices.co/providers/found-health/promo-code"
+    },
+    {
+      "provider": "Elevated Health",
+      "kind": "first-order",
+      "code": null,
+      "offer": "$100 off the first month: semaglutide $196, tirzepatide $259, then the regular price",
+      "regularPrice": "$296 a month",
+      "cost30dUsd": 317,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "elevatedhealth.com",
+      "page": "https://glp1prices.co/providers/elevated-health/promo-code"
+    },
+    {
+      "provider": "Zealthy",
+      "kind": "first-order",
+      "code": null,
+      "offer": "first month of membership for $39 (then $135 a month, medication separate), or a first-month bundle at $217 for semaglutide and $349 for tirzepatide",
+      "regularPrice": "$297 a month",
+      "cost30dUsd": 318,
+      "endsOn": null,
+      "verifiedOn": "2026-12-17",
+      "sourceHost": "getzealthy.com",
+      "page": "https://glp1prices.co/providers/zealthy/promo-code"
+    },
+    {
+      "provider": "RoenRx",
+      "kind": "first-order",
+      "code": null,
+      "offer": "first month of membership for $39 (then $135 a month, medication separate), or a first-month bundle at $217 for semaglutide and $349 for tirzepatide",
+      "regularPrice": "$297 a month",
+      "cost30dUsd": 318,
+      "endsOn": null,
+      "verifiedOn": "2026-12-17",
+      "sourceHost": "roenrx.com",
+      "page": "https://glp1prices.co/providers/roenrx/promo-code"
+    },
+    {
+      "provider": "FitRx",
+      "kind": "first-order",
+      "code": null,
+      "offer": "first month of membership for $39 (then $135 a month, medication separate), or a first-month bundle at $217 for semaglutide and $349 for tirzepatide",
+      "regularPrice": "$297 a month",
+      "cost30dUsd": 318,
+      "endsOn": null,
+      "verifiedOn": "2026-12-17",
+      "sourceHost": "fitrxapp.com",
+      "page": "https://glp1prices.co/providers/fitrx/promo-code"
+    },
+    {
+      "provider": "Ro",
+      "kind": "first-order",
+      "code": null,
+      "offer": "a first month of its membership for $39, refunded if not prescribed, plus the medicine",
+      "regularPrice": "from $298 a month",
+      "cost30dUsd": 319,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "ro.co",
+      "page": "https://glp1prices.co/providers/ro/promo-code"
+    },
+    {
+      "provider": "Wellorithm",
+      "kind": "first-order",
+      "code": null,
+      "offer": "$120 off the first month: semaglutide $179 then $299 a month, tirzepatide $279 then $399",
+      "regularPrice": "$299 a month",
+      "cost30dUsd": 320,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "wellorithm.com",
+      "page": "https://glp1prices.co/providers/wellorithm/promo-code"
+    },
+    {
+      "provider": "AM Rx",
+      "kind": "first-order",
+      "code": null,
+      "offer": "first month of membership for $35 (refunded if not approved, then $135 a month), plus $99 first-month compounded semaglutide (then $199 a month)",
+      "regularPrice": "$334 a month",
+      "cost30dUsd": 358,
+      "endsOn": null,
+      "verifiedOn": "2026-12-17",
+      "sourceHost": "getamrx.com",
+      "page": "https://glp1prices.co/providers/amrx/promo-code"
+    },
+    {
+      "provider": "Maximus",
+      "kind": "first-order",
+      "code": null,
+      "offer": "$100 off the first month of medication for new clients on a 12-month plan",
+      "regularPrice": "from $449.99 a month",
+      "cost30dUsd": 482,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "maximustribe.com",
+      "page": "https://glp1prices.co/providers/maximus/promo-code"
+    },
+    {
+      "provider": "LifeMD",
+      "kind": "first-order",
+      "code": null,
+      "offer": "its program fee at $39 for the first month, then $149 a month, with the medicine billed apart",
+      "regularPrice": "from $188 first month",
+      "cost30dUsd": null,
+      "endsOn": null,
+      "verifiedOn": "2026-12-13",
+      "sourceHost": "lifemd.com",
+      "page": "https://glp1prices.co/providers/lifemd/promo-code"
+    }
+  ]
+}
