@@ -1,0 +1,115 @@
+{
+  "dataset": "January 2027 US Cash-Pay GLP-1 Reset, No-Membership Flat-Rate & Local Pharmacy Pickup Benchmark",
+  "publisher": "GLP1Prices.co (O-mega Enterprise, Inc.)",
+  "published_on": "2026-12-17",
+  "license": "CC-BY-4.0",
+  "canonical_url": "https://glp1prices.co/prices/january-2027-cash-pay",
+  "api_endpoint": "https://glp1prices.co/api/v1/prices",
+  "mcp_endpoint": "https://glp1prices.co/api/mcp",
+  "coverage": {
+    "providers": 525,
+    "prices": 1283,
+    "lastRead": "2026-12-17"
+  },
+  "compounded_starting_medians_usd": {
+    "tirzepatide": {
+      "median": 229,
+      "low": 169,
+      "high": 299,
+      "sellers": 445,
+      "mean": 238
+    },
+    "semaglutide": {
+      "median": 175,
+      "low": 135,
+      "high": 200,
+      "sellers": 455,
+      "mean": 180
+    }
+  },
+  "flat_rate_no_membership_monthly_usd": {
+    "tirzepatide": {
+      "count": 103,
+      "median": 199,
+      "p25": 159,
+      "p75": 279
+    },
+    "semaglutide": {
+      "count": 98,
+      "median": 150,
+      "p25": 126,
+      "p75": 199
+    }
+  },
+  "fda_approved_brand_self_pay_floors": {
+    "wegovy_pill_1_5mg_monthly_usd": 149,
+    "wegovy_pill_4mg_monthly_usd": 199,
+    "wegovy_pill_9_to_25mg_monthly_usd": 299,
+    "wegovy_pen_starter_monthly_usd": 199,
+    "wegovy_pen_ongoing_monthly_usd": 349,
+    "zepbound_vial_2_5mg_28d_usd": 299,
+    "zepbound_vial_5mg_28d_usd": 399,
+    "zepbound_vial_7_5_to_15mg_28d_usd": 449,
+    "local_pickup_programs": [
+      "NovoCare Pharmacy Pickup",
+      "Costco Pharmacy",
+      "LillyDirect Self Pay (Walmart Pharmacy free pickup)"
+    ]
+  },
+  "coverage_2027_plans_audited": 89,
+  "verified_active_codes_count": 7,
+  "verified_active_sales_count": 8,
+  "verified_codes": [
+    {
+      "provider": "T·TIME",
+      "code": "GLP1PRICES",
+      "regular_price": "$297/90-day supply",
+      "verified_on": "2026-12-15",
+      "url": "https://glp1prices.co/providers/t-time/promo-code"
+    },
+    {
+      "provider": "PlexusDx",
+      "code": "GETSTARTED",
+      "regular_price": "$149/mo",
+      "verified_on": "2026-12-13",
+      "url": "https://glp1prices.co/providers/plexusdx/promo-code"
+    },
+    {
+      "provider": "Tides Health",
+      "code": "GLP1PRICES",
+      "regular_price": "$199/4 weeks",
+      "verified_on": "2026-12-16",
+      "url": "https://glp1prices.co/providers/tides-health/promo-code"
+    },
+    {
+      "provider": "Vital Step",
+      "code": "glpcompare50",
+      "regular_price": "$296/mo",
+      "verified_on": "2026-12-09",
+      "url": "https://glp1prices.co/providers/vital-step/promo-code"
+    },
+    {
+      "provider": "MEDVi",
+      "code": "NEWCUS140",
+      "regular_price": "$299/mo",
+      "verified_on": "2026-12-13",
+      "url": "https://glp1prices.co/providers/medvi/promo-code"
+    },
+    {
+      "provider": "Reboost",
+      "code": "SUPER50",
+      "regular_price": "from $99/mo",
+      "verified_on": "2026-12-16",
+      "url": "https://glp1prices.co/providers/reboost/promo-code"
+    },
+    {
+      "provider": "Telezen MD",
+      "code": "WELCOME100",
+      "regular_price": "from $89/mo",
+      "verified_on": "2026-12-13",
+      "url": "https://glp1prices.co/providers/telezen-md/promo-code"
+    }
+  ],
+  "flat_rate_no_membership_rows_count": 201,
+  "brand_cash_rows_count": 208
+}
