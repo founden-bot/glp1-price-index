@@ -24,6 +24,12 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **AI assistant files:** [`llms.txt`](https://glp1prices.co/llms.txt) and [`llms-full.txt`](https://glp1prices.co/llms-full.txt)
 
 
+## January 2027 Cash-Pay Prices & First-Month Discounts (Audited Dec 17, 2026)
+
+- **Full January 2027 Guide & Verified Promo Codes:** [JANUARY-2027-GLP1-PRICES-AND-DEALS.md](./JANUARY-2027-GLP1-PRICES-AND-DEALS.md) | [CSV](./data/january-2027-first-month-deals.csv) | [JSON](./data/january-2027-glp1-cash-pay-summary.json)
+- **Live Interactive Hubs:** [All GLP-1 Deals & Promo Codes](https://glp1prices.co/prices/deals) | [Verified Promo Codes (/codes)](https://glp1prices.co/codes) | [Tirzepatide Deals](https://glp1prices.co/prices/deals/tirzepatide) | [Semaglutide Deals](https://glp1prices.co/prices/deals/semaglutide)
+- **Brand-Name Local Pharmacy Pickup (Jan 2027):** [Wegovy NovoCare & Costco Pickup ($149-$349/mo)](https://glp1prices.co/brands/wegovy) | [Zepbound LillyDirect & Walmart Vials ($299-$449/28d)](https://glp1prices.co/brands/zepbound)
+
 ## 2027 US Cash-Pay GLP-1 Price & Membership-Fee Benchmark (CC BY 4.0)
 
 Machine-readable open dataset covering 877 verified US cash-pay provider rows across Compounded Tirzepatide (389 providers, from $89 a month, median $249), Compounded Semaglutide (395 providers, from $81 a month, median $192), Zepbound Vials & Pens (52 providers, from $320 a month), and Wegovy Cash-Pay (41 providers, from $149 a month), with recurring membership fees normalized per 30 days, flat-rate dose flags, cancel-anytime terms, HSA/FSA status, and verified public promo codes:
