@@ -15,7 +15,7 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **2027 Coverage Decisions (89 US Plans Audited) & Dec 31 FSA Deadline:** [glp1prices.co/coverage](https://glp1prices.co/coverage) and [glp1prices.co/prices/fsa-deadline-glp1](https://glp1prices.co/prices/fsa-deadline-glp1)
 - **All 50 US States + DC (51) Cash-Pay Hubs:** [glp1prices.co/prices/states](https://glp1prices.co/prices/states) (state-licensed clinic comparisons and 12-month cash totals across 36 high-population US states)
 - **Verified GLP-1 Promo Codes:** [glp1prices.co/codes](https://glp1prices.co/codes) (1-click verified clinic promo codes & automatic cash discounts beside regular ongoing prices)
-- **MCP server (v1.7.0):** `https://glp1prices.co/api/mcp` (remote, Streamable HTTP, no key; includes `calculate_glp1_switch_savings`, `check_glp1_eligibility_and_hsa`, `compare_glp1_prices`, `match_glp1_clinic_by_state`, and `estimate_12month_titration_cost`)
+- **MCP server (v1.11.0):** `https://glp1prices.co/api/mcp` (remote, Streamable HTTP, no key; includes `calculate_glp1_switch_savings`, `check_glp1_eligibility_and_hsa`, `compare_glp1_prices`, `match_glp1_clinic_by_state`, and `estimate_12month_titration_cost`)
 - **JSON API:** `https://glp1prices.co/api/v1/compare`, `https://glp1prices.co/api/v1/prices`, `https://glp1prices.co/api/v1/deals`, and `https://glp1prices.co/api/v1/hsa-fsa` ([OpenAPI](https://glp1prices.co/openapi.json), no key, CORS open)
 - **Price widget:** `https://glp1prices.co/embed/index` and one list per medicine ([all of them, with the code to paste](https://glp1prices.co/developers#widget))
 - **Canadian prices:** [glp1prices.co/canada](https://glp1prices.co/canada), in Canadian dollars, from Canadian online clinics (generic semaglutide, Ozempic®, Wegovy®, Mounjaro®, Zepbound®, Rybelsus®), by medicine and by province; as JSON at `https://glp1prices.co/api/v1/canada?medication=wegovy`
@@ -23,6 +23,16 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 - **Datasets:** December 2026 edition (1,243 prices from 517 providers): [`glp1prices-december-2026.csv`](glp1prices-december-2026.csv), [`glp1prices-december-2026-deals.json`](glp1prices-december-2026-deals.json) (29 active offers and verified promo codes), [`glp1prices-cash-pay-comparisons.json`](glp1prices-cash-pay-comparisons.json) (Wegovy pill and Zepbound vial first-fill vs ongoing totals), [`glp1prices-hsa-fsa-december-2026.csv`](glp1prices-hsa-fsa-december-2026.csv) (28 providers that say they take HSA or FSA money), and [glp1prices.co/reports/december-2026](https://glp1prices.co/reports/december-2026) and Zenodo [10.5281/zenodo.24843116](https://doi.org/10.5281/zenodo.24843116). November 2026 edition (1,224 prices from 510 providers): [`glp1prices-november-2026.csv`](glp1prices-november-2026.csv) and Zenodo [10.5281/zenodo.24523120](https://doi.org/10.5281/zenodo.24523120)
 - **AI assistant files:** [`llms.txt`](https://glp1prices.co/llms.txt) and [`llms-full.txt`](https://glp1prices.co/llms-full.txt)
 
+
+## December 19, 2026 Update: January 2027 Brand-Switch, No-Subscription & Canadian Index
+
+Audited **December 19, 2026** (**1,293 verified US prices across 528 providers** plus **7 Canadian online clinics**):
+
+- **Brand-Switch Multi-Month Cost Hub (26 Clinics):** [JANUARY-2027-BRAND-SWITCH-AND-NO-SUBSCRIPTION-BENCHMARK.md](./JANUARY-2027-BRAND-SWITCH-AND-NO-SUBSCRIPTION-BENCHMARK.md) · Live hub: [glp1prices.co/cheaper-than](https://glp1prices.co/cheaper-than) ([Hims](https://glp1prices.co/cheaper-than/hims), [Ro](https://glp1prices.co/cheaper-than/ro), [Mochi](https://glp1prices.co/cheaper-than/mochi), [Noom](https://glp1prices.co/cheaper-than/noom), [LifeMD](https://glp1prices.co/cheaper-than/lifemd))
+- **One-Time Orders With No Subscription (8 US Clinics):** [glp1prices.co/prices/no-subscription](https://glp1prices.co/prices/no-subscription) (Direct Meds from $79/$129, Happy Care Meds $139/28d, ElliotMeds $149/$189 + code `GLPCOMPARE`)
+- **Flat-Rate / Zero-Membership US Telehealth Leaders:** [Refills](https://glp1prices.co/providers/refills) ($99/$159), [altRx](https://glp1prices.co/providers/altrx) ($89/$149, 50 states + DC), [Healthy Living Clinic](https://glp1prices.co/providers/healthy-living-clinic) ($149 every 4 weeks on 3-mo tirzepatide), [Direct Meds](https://glp1prices.co/providers/direct-meds), [AgelessRx](https://glp1prices.co/providers/agelessrx), [Sesame Care](https://glp1prices.co/providers/sesame)
+- **Canadian GLP-1 Price Index & Open Dataset (CAD, CC BY 4.0):** [CANADA-GLP1-PRICES-2027.md](./CANADA-GLP1-PRICES-2027.md) · [CSV](./data/canada-glp1-prices.csv) · Live: [glp1prices.co/canada](https://glp1prices.co/canada) (`https://glp1prices.co/api/v1/canada?medication=ozempic&province=ON`)
+- **MCP Server upgraded to v1.11.0:** `https://glp1prices.co/api/mcp`
 
 ## January 2027 Cash-Pay Prices & First-Month Discounts (Audited Dec 17, 2026)
 
