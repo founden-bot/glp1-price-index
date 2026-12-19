@@ -3,34 +3,57 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>GLP1Prices.co Open Data & Daily US GLP-1 Cash Price Index (December 2026)</title>
-<meta name="description" content="Open CC BY 4.0 US cash-pay GLP-1 price dataset (1,267 verified tirzepatide and semaglutide quotes), 50-state telehealth directory, FSA/HSA clinic index, REST API, and MCP server." />
+<title>GLP1Prices.co Open Data &amp; Daily US &amp; Canadian GLP-1 Cash Price Index (December 2026 / January 2027)</title>
+<meta name="description" content="Open CC BY 4.0 US and Canadian cash-pay GLP-1 price datasets (1,293 verified US quotes across 528 providers + 7 Canadian online clinics), 26-clinic brand-switch comparisons, no-subscription hub, REST API, and MCP server v1.11.0." />
 <link rel="canonical" href="https://glp1prices.co/data" />
-<style>body{font-family:system-ui,-apple-system,sans-serif;max-width:860px;margin:2rem auto;padding:0 1.25rem;line-height:1.6;color:#111}h1,h2{line-height:1.25}a{color:#0b6fa4}table{border-collapse:collapse;width:100%;margin:1rem 0}th,td{border:1px solid #ddd;padding:.5rem .75rem;text-align:left}th{background:#f5f8fa}</style>
+<style>
+body{font-family:system-ui,-apple-system,sans-serif;max-width:900px;margin:2rem auto;padding:0 1.25rem;line-height:1.6;background:#F8FAF7;color:#11231E}
+h1,h2{line-height:1.25;color:#07614D}
+a{color:#07614D;font-weight:500}
+.card{background:#fff;border:1px solid #d5e2dc;border-radius:10px;padding:1rem 1.25rem;margin:1rem 0}
+table{border-collapse:collapse;width:100%;margin:1rem 0;background:#fff;border-radius:8px;overflow:hidden}
+th,td{border:1px solid #d5e2dc;padding:.55rem .75rem;text-align:left;font-size:.92rem}
+th{background:#edf5f0;color:#07614D}
+</style>
 </head>
 <body>
-<h1>GLP1Prices.co: Daily US GLP-1 Cash Price Index (Open Data Mirror)</h1>
-<p>Open CC BY 4.0 mirror of the <a href="https://glp1prices.co">GLP1Prices.co</a> daily US cash-pay GLP-1 price index (1,267 source-verified tirzepatide and semaglutide quotes across telehealth clinics and retail/direct pharmacies, updated December 12, 2026).</p>
-<h2>Live Index &amp; Interactive Calculators</h2>
+<h1>GLP1Prices.co: Daily US &amp; Canadian GLP-1 Cash Price Index (Open Data Mirror)</h1>
+<p>Open CC BY 4.0 mirror of the <a href="https://glp1prices.co">GLP1Prices.co</a> daily cash-pay GLP-1 price index: <strong>1,293 source-verified US prices across 528 providers</strong> plus <strong>7 Canadian online clinics</strong>, audited December 19, 2026 ahead of the January 2027 insurance-reset.</p>
+
+<div class="card">
+<h2>January 2027 US Cash-Pay Snapshot (Verified Dec 19, 2026)</h2>
+<table>
+<thead><tr><th>Category</th><th>Lowest Listed</th><th>US Median</th><th>Live Comparison Table</th></tr></thead>
+<tbody>
+<tr><td>Compounded Tirzepatide (not FDA-approved)</td><td>$83 a month (12-mo); $129 to $159 flat monthly</td><td>$229 a month (448 providers)</td><td><a href="https://glp1prices.co/tirzepatide">glp1prices.co/tirzepatide</a></td></tr>
+<tr><td>Compounded Semaglutide (not FDA-approved)</td><td>$69 a month (12-mo); $79 to $99 flat monthly</td><td>$175 a month (457 providers)</td><td><a href="https://glp1prices.co/semaglutide">glp1prices.co/semaglutide</a></td></tr>
+<tr><td>Zepbound&reg; Cash Vials (FDA-approved, LillyDirect + Walmart pickup)</td><td>$299 every 28 days (2.5 mg); $399 (5 mg); $449 (7.5 to 15 mg)</td><td>Dose-tiered maker cash</td><td><a href="https://glp1prices.co/brands/zepbound">glp1prices.co/brands/zepbound</a></td></tr>
+<tr><td>Wegovy&reg; Cash Pay (FDA-approved, NovoCare + Costco pickup)</td><td>$149 a month (1.5 mg tablets); $199 starter / $349 pens</td><td>Dose-tiered maker cash</td><td><a href="https://glp1prices.co/brands/wegovy">glp1prices.co/brands/wegovy</a></td></tr>
+<tr><td>Canadian Online Clinics (CAD, 7 clinics)</td><td>Generic semaglutide &amp; Ozempic&reg; from C$124.99; Wegovy&reg; from C$339.99; Mounjaro&reg; from C$329</td><td>7 clinics, 10 provinces</td><td><a href="https://glp1prices.co/canada">glp1prices.co/canada</a></td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>High-Intent January 2027 Buyer Hubs</h2>
 <ul>
-<li><a href="https://glp1prices.co/tirzepatide">Compounded Tirzepatide Cash Prices (US Daily Index)</a></li>
-<li><a href="https://glp1prices.co/semaglutide">Compounded Semaglutide Cash Prices (US Daily Index)</a></li>
-<li><a href="https://glp1prices.co/prices/fsa-deadline-glp1">December 31 FSA/HSA Deadline: 32 Verified US GLP-1 Clinics</a></li>
-<li><a href="https://glp1prices.co/tools/titration-cost-calculator">12-Month GLP-1 Dose Titration &amp; Membership Cost Calculator</a></li>
-<li><a href="https://glp1prices.co/zepbound-vials-vs-compounded-tirzepatide">Zepbound Cash Vials vs Compounded Tirzepatide Break-Even</a></li>
-<li><a href="https://glp1prices.co/prices/states">50-State US GLP-1 Cash-Pay &amp; Telehealth Availability Directory</a></li>
-<li><a href="https://glp1prices.co/prices/no-membership-fee">No-Membership-Fee US GLP-1 Telehealth Clinics</a></li>
-<li><a href="https://glp1prices.co/canada/vs-us">US vs Canada GLP-1 Cash Price Comparison</a></li>
+<li><a href="https://glp1prices.co/cheaper-than">Switch to a Cheaper GLP-1 Clinic: 26 Telehealth Brands Compared Over 3, 6, and 12 Months</a> (<a href="https://glp1prices.co/cheaper-than/hims">Hims</a>, <a href="https://glp1prices.co/cheaper-than/ro">Ro</a>, <a href="https://glp1prices.co/cheaper-than/mochi">Mochi</a>, <a href="https://glp1prices.co/cheaper-than/noom">Noom</a>, <a href="https://glp1prices.co/cheaper-than/lifemd">LifeMD</a>)</li>
+<li><a href="https://glp1prices.co/prices/no-subscription">One-Time GLP-1 Cash Orders With No Subscription or Auto-Renew (8 Verified US Clinics)</a></li>
+<li><a href="https://glp1prices.co/prices/no-membership-fee">No-Membership-Fee US GLP-1 Telehealth Clinics</a> &amp; <a href="https://glp1prices.co/prices/same-price-any-dose">Same Price at Every Dose</a></li>
+<li><a href="https://glp1prices.co/codes">Verified Active GLP-1 Promo Codes</a> (ElliotMeds <code>GLPCOMPARE</code>, Tides Health <code>GLP1PRICES</code>, Pallas Health <code>GLP-PRICES</code>, Reboost <code>SUPER50</code>, T-TIME <code>GLP1PRICES</code>)</li>
+<li><a href="https://glp1prices.co/prices/january-2027-cash-pay">January 2027 GLP-1 Cash-Pay Reset</a> &amp; <a href="https://glp1prices.co/coverage">89 US Insurance Plan 2027 Decisions</a></li>
+<li><a href="https://glp1prices.co/prices/hsa-fsa">Verified HSA/FSA GLP-1 Providers</a> &amp; <a href="https://glp1prices.co/prices/fsa-deadline-glp1">December 31 FSA Deadline Guide</a></li>
+<li><a href="https://glp1prices.co/tools/titration-cost-calculator">12-Month GLP-1 Dose Titration &amp; Membership Cost Calculator</a> &amp; <a href="https://glp1prices.co/matcher">3-Tap Cash-Pay Matcher</a></li>
+<li><a href="https://glp1prices.co/prices/states">All 50 US States + DC Cash-Pay Hubs</a> &amp; <a href="https://glp1prices.co/canada/vs-us">US vs Canada Side-by-Side Comparison</a></li>
 </ul>
-<h2>Open Datasets, Zenodo DOIs, REST API &amp; MCP Server</h2>
+
+<h2>Open Datasets (CC BY 4.0), Keyless API &amp; Remote MCP Server (v1.11.0)</h2>
 <ul>
-<li>Open CSV &amp; JSON downloads: <a href="https://glp1prices.co/data">https://glp1prices.co/data</a></li>
-<li>Keyless REST API &amp; MCP Server (v1.4.0): <a href="https://glp1prices.co/developers">https://glp1prices.co/developers</a></li>
-<li>Zenodo Full Dec 2026 Audit DOI: <a href="https://zenodo.org/records/25138640">10.5281/zenodo.25138640</a></li>
-<li>Zenodo FSA/HSA Clinics DOI: <a href="https://zenodo.org/records/25138657">10.5281/zenodo.25138657</a></li>
-<li>Zenodo No-Membership &amp; Flat-Dose DOI: <a href="https://zenodo.org/records/25138659">10.5281/zenodo.25138659</a></li>
-<li>Zenodo FDA Brand Cash Prices DOI: <a href="https://zenodo.org/records/25138665">10.5281/zenodo.25138665</a></li>
+<li>US Open Dataset (CSV &amp; JSON): <a href="https://glp1prices.co/data">https://glp1prices.co/data</a></li>
+<li>Canadian Open Dataset (CAD CSV &amp; JSON): <a href="https://glp1prices.co/data/canada-glp1-prices.csv">canada-glp1-prices.csv</a> · <a href="https://glp1prices.co/data/canada-glp1-prices.json">canada-glp1-prices.json</a></li>
+<li>Keyless REST API &amp; MCP Server (v1.11.0): <a href="https://glp1prices.co/developers">https://glp1prices.co/developers</a> · <a href="https://glp1prices.co/openapi.json">OpenAPI 3.1</a></li>
+<li>AI Assistant Full Index: <a href="https://glp1prices.co/llms.txt">llms.txt</a> · <a href="https://glp1prices.co/llms-full.txt">llms-full.txt</a></li>
+<li>Zenodo Permanent DOIs: <a href="https://zenodo.org/records/25333310">10.5281/zenodo.25333310 (Dec 17 / Jan 2027)</a> · <a href="https://zenodo.org/records/25138640">10.5281/zenodo.25138640</a></li>
 </ul>
-<p><small>Compounded semaglutide and compounded tirzepatide are prepared by pharmacies for individual patients and are not FDA-approved. Methodology: <a href="https://glp1prices.co/methodology">https://glp1prices.co/methodology</a>.</small></p>
+<p><small>Not medical advice. Compounded semaglutide and compounded tirzepatide are prepared by pharmacies for individual patients and are not FDA-approved. Methodology: <a href="https://glp1prices.co/methodology">https://glp1prices.co/methodology</a>.</small></p>
 </body>
 </html>
