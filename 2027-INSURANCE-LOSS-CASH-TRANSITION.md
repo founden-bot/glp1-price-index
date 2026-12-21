@@ -1,73 +1,68 @@
-# 2027 US GLP-1 Insurance Coverage Loss & Self-Pay Transition Dataset (89 Major US Plans)
+# January 1, 2027 US GLP-1 Insurance Coverage Loss & Cash-Pay Switch Guide
 
-> Primary-source audit of 2027 weight-loss GLP-1 coverage decisions across US Medicare, Medicaid, federal, state-employee, PBM, and commercial health plans paired with current cash-pay fallback costs.
+> Audited daily by [GLP1Prices.co](https://glp1prices.co/coverage/2027-exclusion-alternatives) across **533 US providers** and **1327 verified cash prices** (as of 2026-12-21). License: **CC BY 4.0**.
 
-- **Published:** 2026-12-13 (UTC) by [GLP1Prices.co](https://glp1prices.co/coverage)
-- **Index Coverage:** 1263 verified cash prices across 520 US providers
-- **License:** CC BY 4.0 (credit GLP1Prices.co and link to https://glp1prices.co/coverage)
-- **Permanent Zenodo DOI:** [10.5281/zenodo.25141523](https://zenodo.org/records/25141523) (includes house-styled PDF + CSV + JSON)
-- **House-Styled PDF Report:** [Download PDF](https://zenodo.org/records/25141523/files/2027-insurance-exclusion-self-pay-transition.pdf?download=1)
-- **Structured CSV:** `datasets/2027-insurance-coverage-89-plans.csv`
-- **Keyless JSON API & Embeds:** https://glp1prices.co/developers
+On **January 1, 2027**, formulary exclusions, PBM restructurings, and state Medicaid weight-loss cutoffs take effect across millions of US health plans. This open-data guide maps the major 2027 plan changes to current FDA-approved self-pay pharmacy channels and verified US telehealth cash prices.
 
-## Key 2027 Benchmark Figures
+- **Main 2027 Insurance Exclusion Hub:** [glp1prices.co/coverage/2027-exclusion-alternatives](https://glp1prices.co/coverage/2027-exclusion-alternatives)
+- **January 2027 Cash-Pay Reset Index:** [glp1prices.co/prices/january-2027-cash-pay](https://glp1prices.co/prices/january-2027-cash-pay)
+- **Lost Zepbound Coverage (2027):** [glp1prices.co/coverage/lost-zepbound-coverage-2027](https://glp1prices.co/coverage/lost-zepbound-coverage-2027)
+- **Lost Wegovy Coverage (2027):** [glp1prices.co/coverage/lost-wegovy-coverage-2027](https://glp1prices.co/coverage/lost-wegovy-coverage-2027)
+- **State Medicaid 2027 Cutoffs:** [glp1prices.co/coverage/2027-medicaid-alternatives](https://glp1prices.co/coverage/2027-medicaid-alternatives)
+- **Employer & PBM 2027 Exclusions:** [glp1prices.co/coverage/2027-employer-pbm-exclusions](https://glp1prices.co/coverage/2027-employer-pbm-exclusions)
 
-- **Plans Audited:** 89 (Primary payer documents)
-- **Ending / Not Covered:** 34 (Zero 2027 weight-loss benefit)
-- **Restricted / Tightened:** 16 (Stricter PA or BMI rules)
-- **Cash-Pay Floor (2027):** $49/30d (Compounded sema; tirz $84)
+## Major January 1, 2027 US Plan & PBM Guides
 
-## Audited 2027 US Health Plan GLP-1 Coverage Status (Excerpt)
+| Plan / Payer | Direct 2027 Switch & Cash-Pay Guide |
+| --- | --- |
+| CVS Caremark | [glp1prices.co/coverage/cvs-caremark](https://glp1prices.co/coverage/cvs-caremark) |
+| Express Scripts | [glp1prices.co/coverage/express-scripts](https://glp1prices.co/coverage/express-scripts) |
+| CalPERS | [glp1prices.co/coverage/calpers](https://glp1prices.co/coverage/calpers) |
+| Blue Shield of California | [glp1prices.co/coverage/blue-shield-of-california](https://glp1prices.co/coverage/blue-shield-of-california) |
+| FEHB (Federal Employees) | [glp1prices.co/coverage/fehb](https://glp1prices.co/coverage/fehb) |
+| State Medicaid Programs | [glp1prices.co/coverage/2027-medicaid-alternatives](https://glp1prices.co/coverage/2027-medicaid-alternatives) |
 
-| Plan / Payer | Category | 2027 Status | Effective / Summary |
-| --- | --- | --- | --- |
-| CVS Caremark | pbm | plan-decides | Caremark leaves weight-loss coverage to each employer or plan; where a plan covers it, Wegovy h |
-| Express Scripts | pbm | restricted | Express Scripts' 2027 National Preferred Formulary drops Zepbound KwikPens and Zepbound vials a |
-| Optum Rx | pbm | plan-decides | On Optum Rx's 2027 Premium Standard Formulary, Wegovy and Foundayo are covered with prior autho |
-| UnitedHealthcare | insurer | plan-decides | UnitedHealthcare's 2027 commercial drug lists leave weight-loss drugs out of most plans; an emp |
-| Aetna | insurer | plan-decides | Aetna's January 2027 drug guide lists Wegovy, Wegovy HD, Zepbound and Foundayo, but warns that |
-| Cigna Healthcare | insurer | plan-decides | Cigna requires prior authorization for Wegovy, Zepbound, Saxenda and Foundayo and says many emp |
-| Anthem Blue Cross Blue Shield | insurer | plan-decides | On Anthem's 2027 national drug list (the New York fully insured edition), Wegovy, the Wegovy pi |
-| Kaiser Permanente Washington | insurer | plan-decides | Kaiser Permanente Washington's individual and small-group drug list carries Wegovy and Zepbound |
-| Kaiser Permanente Northwest | insurer | plan-decides | Kaiser Permanente Northwest covers Zepbound for weight loss only for members whose plan include |
-| Oscar Health | marketplace | plan-decides | Oscar's weight-loss drug guideline, revised June 1, 2026, says coverage of obesity drugs depend |
-| Medicare | medicare | new | Part D plans still cannot cover drugs for weight loss, but Medicare's GLP-1 Bridge gives eligib |
-| Federal employees (FEHB and PSHB) | federal-employees | restricted | Every federal employee and Postal Service plan must keep at least one GLP-1 for weight loss in |
-| TRICARE | military | restricted | TRICARE covers Wegovy, Zepbound and Saxenda for weight management with prior authorization on P |
-| VA health care | military | restricted | The VA covers Wegovy and Zepbound for weight management under its criteria for use: a BMI of 27 |
-| Medi-Cal (California Medicaid) | medicaid | ended | Since January 1, 2026, Medi-Cal no longer pays for Wegovy, Zepbound or Saxenda prescribed for w |
-| Pennsylvania Medicaid | medicaid | ended | Pennsylvania's Medical Assistance program stopped covering GLP-1 drugs for overweight and obesi |
-| New Hampshire Medicaid | medicaid | ended | New Hampshire Medicaid stopped paying for Wegovy, Zepbound and Saxenda prescribed only for weig |
-| NC Medicaid (North Carolina) | medicaid | covers | NC Medicaid dropped GLP-1 coverage for obesity on October 1, 2025, then brought it back on Dece |
-| Apple Health (Washington Medicaid) | medicaid | not-covered | Washington's Apple Health does not cover Wegovy or Zepbound for weight loss; Wegovy can be cove |
-| Wisconsin state employees (Group Health Insurance Program) | state-employees | new | Wisconsin's state employee plans start covering weight-loss drugs for members not on Medicare o |
-| Delaware state employees (State Group Health Insurance Plan) | state-employees | restricted | Delaware's state employee plan still covers GLP-1s for weight loss for members not on Medicare, |
-| Kansas State Employee Health Plan | state-employees | restricted | Kansas covers GLP-1s for weight management only with a BMI of 35 or higher, with prior authoriz |
-| Virginia state employees (COVA plans) | state-employees | restricted | Virginia's state employee plans still cover GLP-1s for weight loss, but new requests since July |
-| The Local Choice (Virginia local government and school plans) | employer | ended | The Local Choice excludes weight-loss drugs, GLP-1s included, from each plan's 2026 renewal (Ju |
-| Ohio state employees (DAS health plan) | state-employees | ended | Since July 1, 2025, Ohio's plan for state employees has not paid for Wegovy, Zepbound or Saxend |
-| Illinois state employees (State Employees Group Insurance Program) | state-employees | covers | By Illinois law every state employee plan covers medically necessary injectable weight-loss med |
-| New Jersey State Health Benefits Program | state-employees | covers | New Jersey's state employee plans cover Wegovy, Saxenda and Zepbound for weight loss at a $45 c |
-| Washington public employees (PEBB) | state-employees | not-covered | Washington's public employee plans do not cover GLP-1s for weight loss; the 2027 Uniform Medica |
-| University of California (UC Care) | employer | restricted | Since January 1, 2026, UC Care covers prescription weight-loss medication, GLP-1s included, onl |
-| Georgia State Health Benefit Plan | state-employees | covers | Georgia's state plan covers weight-loss medication, and from October 1, 2026 members no longer |
-| Michigan Medicaid | medicaid | restricted | Since January 1, 2026, Michigan Medicaid covers GLP-1s for obesity alone only for members class |
-| MassHealth (Massachusetts Medicaid) | medicaid | ended | MassHealth stopped covering GLP-1s used only for obesity or overweight on July 3, 2026, for eve |
-| Rhode Island Medicaid | medicaid | ended | Rhode Island Medicaid stopped covering certain GLP-1s prescribed only for weight loss on Octobe |
-| Wisconsin Medicaid (ForwardHealth) | medicaid | covers | Since July 1, 2026, Wisconsin Medicaid covers Zepbound and Foundayo as its preferred weight-man |
-| Blue Cross Blue Shield of Michigan and Blue Care Network | insurer | ended | Since January 1, 2025 (or the group's 2025 renewal), Michigan's Blues no longer cover GLP-1s fo |
-| Blue Cross and Blue Shield of Vermont | insurer | ended | Since January 1, 2026, Blue Cross and Blue Shield of Vermont no longer covers GLP-1s approved f |
+## FDA-Approved Self-Pay Channels Without Insurance (December 2026 / January 2027)
 
-## Live Pages & API Endpoints
+- **Wegovy Pill (oral semaglutide, FDA-approved):** **$149/mo** (1.5 mg), **$199/mo** (4 mg), **$299/mo** (9 mg & 25 mg) via NovoCare Pharmacy Pickup, Costco Pharmacy, and Amazon Pharmacy — [glp1prices.co/brands/wegovy/pill](https://glp1prices.co/brands/wegovy/pill)
+- **Wegovy Pens (injectable semaglutide, FDA-approved):** **$199/mo** starter promo through Dec 31, 2026, then **$349/mo** ongoing ($399 for 7.2 mg HD) via NovoCare & Costco — [glp1prices.co/brands/wegovy](https://glp1prices.co/brands/wegovy)
+- **Zepbound Single-Dose Vials (injectable tirzepatide, FDA-approved):** **$299/28 days** (2.5 mg), **$399/28 days** (5 mg), **$449/28 days** (7.5–15 mg) via LillyDirect Self Pay with home delivery or free in-store pickup at Walmart Pharmacy — [glp1prices.co/brands/zepbound](https://glp1prices.co/brands/zepbound)
+- **Foundayo (oral orforglipron, FDA-approved):** Compared side by side with Wegovy Pill and Ozempic tablets (formerly Rybelsus) — [glp1prices.co/brands/foundayo](https://glp1prices.co/brands/foundayo) & [glp1prices.co/prices/pills](https://glp1prices.co/prices/pills)
 
-- [2027 Insurance Coverage Tracker](https://glp1prices.co/coverage)
-- [Zepbound Cash Prices](https://glp1prices.co/brands/zepbound)
-- [Wegovy Cash Prices](https://glp1prices.co/brands/wegovy)
-- [Compounded Tirzepatide Index](https://glp1prices.co/tirzepatide)
+## Widely Compared US Telehealth Cash Prices (Verified 2026-12-21)
 
-## Methodology & Disclosures
+*Compounded medications are not FDA-approved. Prices below are read directly from each provider's own pricing pages (or written confirmation where noted).*
 
-- Every plan decision is sourced directly from the payer's own published formulary, press release, or benefits guide.
-- Patients losing commercial or state-employee weight-loss coverage on January 1, 2027 can compare direct cash-pay brand vials and compounded telehealth pricing on GLP1Prices.co.
-- Compounded tirzepatide and semaglutide are not FDA-approved; a prescription is required.
-- Some links on GLP1Prices.co are from partners. GLP1Prices.co might earn a commission if a reader clicks one; commissions never change a stated price.
+| Provider | Medication | Listed Cash Price | Terms | Verified |
+| --- | --- | --- | --- | --- |
+| [Collective](https://glp1prices.co/providers/collective) | Compounded tirzepatide | $69/mo + $199/yr membership | Same price at every dose; Separate membership fee | 2026-12-20 |
+| [Collective](https://glp1prices.co/providers/collective) | Compounded semaglutide | $59/mo + $199/yr membership | Same price at every dose; Separate membership fee | 2026-12-20 |
+| [Eden](https://glp1prices.co/providers/eden) | Compounded tirzepatide | $129/mo | Same price at every dose; No separate membership fee | 2026-12-20 |
+| [Eden](https://glp1prices.co/providers/eden) | Compounded semaglutide | $99/mo | Same price at every dose; No separate membership fee | 2026-12-20 |
+| [Embody](https://glp1prices.co/providers/embody) | Compounded tirzepatide | $129/mo | Same price at every dose; No separate membership fee | 2026-12-16 |
+| [Embody](https://glp1prices.co/providers/embody) | Compounded semaglutide | $79/mo | Same price at every dose; No separate membership fee | 2026-12-16 |
+| [Healthy Living Clinic](https://glp1prices.co/providers/healthy-living-clinic) | Compounded tirzepatide | $149/4 weeks | Varies by dose / plan; No separate membership fee | 2026-12-20 |
+| [Healthy Living Clinic](https://glp1prices.co/providers/healthy-living-clinic) | Compounded semaglutide | $149/mo | Varies by dose / plan; No separate membership fee | 2026-12-20 |
+| [CoreAge Rx](https://glp1prices.co/providers/coreage-rx) | Compounded tirzepatide | $249/mo | Same price at every dose; No separate membership fee | 2026-12-20 |
+| [CoreAge Rx](https://glp1prices.co/providers/coreage-rx) | Compounded semaglutide | $139/mo | Same price at every dose; No separate membership fee | 2026-12-20 |
+| [Mondae](https://glp1prices.co/providers/mondae) | Compounded tirzepatide | from $126/mo | Varies by dose / plan; No separate membership fee | 2026-12-18 |
+| [Mondae](https://glp1prices.co/providers/mondae) | Compounded semaglutide | from $87/mo | Varies by dose / plan; No separate membership fee | 2026-12-18 |
+| [Wellmedr](https://glp1prices.co/providers/wellmedr) | Compounded tirzepatide | $299/4 weeks | Same price at every dose; See provider page | 2026-12-20 |
+| [Wellmedr](https://glp1prices.co/providers/wellmedr) | Compounded semaglutide | $199/4 weeks | Varies by dose / plan; See provider page | 2026-12-20 |
+| [Effecty](https://glp1prices.co/providers/effecty) | Compounded tirzepatide | $235/mo | Same price at every dose; No separate membership fee | 2026-12-20 |
+| [Effecty](https://glp1prices.co/providers/effecty) | Compounded semaglutide | $170/mo | Same price at every dose; No separate membership fee | 2026-12-20 |
+| [Affinity Direct](https://glp1prices.co/providers/affinity-direct) | Compounded tirzepatide | $147.90/28 days | Varies by dose / plan; No separate membership fee | 2026-12-20 |
+| [Affinity Direct](https://glp1prices.co/providers/affinity-direct) | Compounded semaglutide | $143.65/28 days | Varies by dose / plan; No separate membership fee | 2026-12-20 |
+| [Ro Body](https://glp1prices.co/providers/ro) | Zepbound KwikPen | $299/mo | Varies by dose / plan; Separate membership fee | 2026-12-19 |
+| [Ro Body](https://glp1prices.co/providers/ro) | Wegovy pen | $348/mo | Varies by dose / plan; Separate membership fee | 2026-12-19 |
+
+## Full Live Comparisons & Machine-Readable Endpoints
+
+- **Compounded Tirzepatide Index (1327 total catalog prices):** [glp1prices.co/tirzepatide](https://glp1prices.co/tirzepatide)
+- **Compounded Semaglutide Index:** [glp1prices.co/semaglutide](https://glp1prices.co/semaglutide)
+- **All 2027 GLP-1 Pills & Oral Options:** [glp1prices.co/prices/pills](https://glp1prices.co/prices/pills)
+- **Retatrutide (GLP-3) FDA Status & Legal Alternatives:** [glp1prices.co/prices/retatrutide](https://glp1prices.co/prices/retatrutide)
+- **Plans Under $100/Month (All-In):** [glp1prices.co/prices/under-100](https://glp1prices.co/prices/under-100)
+- **One-Time Orders (No Subscription):** [glp1prices.co/prices/no-subscription](https://glp1prices.co/prices/no-subscription)
+- **Plain-Text AI Index:** [glp1prices.co/llms.txt](https://glp1prices.co/llms.txt) & [glp1prices.co/llms-full.txt](https://glp1prices.co/llms-full.txt)
+- **Keyless JSON API & MCP Server:** [glp1prices.co/api/v1/prices](https://glp1prices.co/api/v1/prices) & [glp1prices.co/developers](https://glp1prices.co/developers)
