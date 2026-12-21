@@ -4,6 +4,15 @@
 
 What US providers charge people paying cash for tirzepatide and semaglutide, compounded and brand-name (Zepbound, Mounjaro, Wegovy, Ozempic), read from each provider's own web page and dated. GLP1Prices.co keeps the index current every day and opens it four ways: a remote MCP server for AI assistants, a keyless JSON API, a price list any web page can embed, and a monthly open dataset.
 
+<!-- JAN-2027-SPOTLIGHT-START -->
+## January 1, 2027 Coverage-Loss & Oral GLP-1 Spotlight (Audited Dec 21, 2026 — 533 US Providers, 1,327 Prices)
+
+- **Lost Insurance Coverage on Jan 1, 2027?** Full switch hub: [glp1prices.co/coverage/2027-exclusion-alternatives](https://glp1prices.co/coverage/2027-exclusion-alternatives) · [Lost Zepbound Coverage](https://glp1prices.co/coverage/lost-zepbound-coverage-2027) · [Lost Wegovy Coverage](https://glp1prices.co/coverage/lost-wegovy-coverage-2027) · [CVS Caremark](https://glp1prices.co/coverage/cvs-caremark) · [Express Scripts](https://glp1prices.co/coverage/express-scripts) · [CalPERS](https://glp1prices.co/coverage/calpers) · [State Medicaid Cutoffs](https://glp1prices.co/coverage/2027-medicaid-alternatives) · [Markdown Dataset](./2027-INSURANCE-LOSS-CASH-TRANSITION.md)
+- **January 2027 Cash-Pay Reset:** [glp1prices.co/prices/january-2027-cash-pay](https://glp1prices.co/prices/january-2027-cash-pay) (Wegovy Pill from $149/mo, Zepbound vials from $299/28 days via LillyDirect Self Pay + Walmart pickup, compounded semaglutide & tirzepatide verified daily)
+- **2027 Oral GLP-1 Pills (Foundayo, Wegovy Pill, Ozempic Tablets):** [glp1prices.co/prices/pills](https://glp1prices.co/prices/pills) & [glp1prices.co/brands/foundayo](https://glp1prices.co/brands/foundayo) · [Markdown Guide](./2027-ORAL-PILLS-AND-RETATRUTIDE-STATUS.md)
+- **Retatrutide (GLP-3) Primary FDA Audit:** [glp1prices.co/prices/retatrutide](https://glp1prices.co/prices/retatrutide) (0 openFDA approvals, 14 Phase 3 TRIUMPH trials, 25 FDA warning letters vs legal tirzepatide prices)
+<!-- JAN-2027-SPOTLIGHT-END -->
+
 - **Website:** [glp1prices.co](https://glp1prices.co)
 - **2027 Cash-Pay Matcher:** [glp1prices.co/matcher](https://glp1prices.co/matcher) (3-tap dose, state, no-membership, cancel-anytime & HSA/FSA matcher)
 - **12-Month Cost & HSA/FSA Calculator:** [glp1prices.co/calculator](https://glp1prices.co/calculator) (12-month Semaglutide vs Tirzepatide titration, labs/supplies, 50-state filter & Dec 31 HSA/FSA savings)
