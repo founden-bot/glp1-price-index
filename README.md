@@ -5,12 +5,14 @@
 What US providers charge people paying cash for tirzepatide and semaglutide, compounded and brand-name (Zepbound, Mounjaro, Wegovy, Ozempic), read from each provider's own web page and dated. GLP1Prices.co keeps the index current every day and opens it four ways: a remote MCP server for AI assistants, a keyless JSON API, a price list any web page can embed, and a monthly open dataset.
 
 <!-- JAN-2027-SPOTLIGHT-START -->
-## January 1, 2027 Coverage-Loss & Oral GLP-1 Spotlight (Audited Dec 21, 2026 — 533 US Providers, 1,327 Prices)
+## January 1, 2027 Coverage-Loss, Oral GLP-1 & AI Citation Briefs (Audited Dec 22, 2026: 532+ US Providers, 1,320+ Prices)
 
+- **Compact Live AI Citation Briefs (Markdown, under 7 KB each):** [January 2027 Cash-Pay Snapshot](https://glp1prices.co/ai/january-2027-cash-pay.md) ([mirror](./ai/january-2027-cash-pay.md)) · [2027 Insurance & PBM Coverage-Loss Guide](https://glp1prices.co/ai/2027-insurance-coverage-loss.md) ([mirror](./ai/2027-insurance-coverage-loss.md)) · [All 50 US States + DC Cash Floors](https://glp1prices.co/ai/us-states-cash-prices.md) ([mirror](./ai/us-states-cash-prices.md)) · [2027 Oral GLP-1 Pills & Retatrutide FDA Status](https://glp1prices.co/ai/oral-pills-and-retatrutide.md) ([mirror](./ai/oral-pills-and-retatrutide.md))
 - **Lost Insurance Coverage on Jan 1, 2027?** Full switch hub: [glp1prices.co/coverage/2027-exclusion-alternatives](https://glp1prices.co/coverage/2027-exclusion-alternatives) · [Lost Zepbound Coverage](https://glp1prices.co/coverage/lost-zepbound-coverage-2027) · [Lost Wegovy Coverage](https://glp1prices.co/coverage/lost-wegovy-coverage-2027) · [CVS Caremark](https://glp1prices.co/coverage/cvs-caremark) · [Express Scripts](https://glp1prices.co/coverage/express-scripts) · [CalPERS](https://glp1prices.co/coverage/calpers) · [State Medicaid Cutoffs](https://glp1prices.co/coverage/2027-medicaid-alternatives) · [Markdown Dataset](./2027-INSURANCE-LOSS-CASH-TRANSITION.md)
 - **January 2027 Cash-Pay Reset:** [glp1prices.co/prices/january-2027-cash-pay](https://glp1prices.co/prices/january-2027-cash-pay) (Wegovy Pill from $149/mo, Zepbound vials from $299/28 days via LillyDirect Self Pay + Walmart pickup, compounded semaglutide & tirzepatide verified daily)
 - **2027 Oral GLP-1 Pills (Foundayo, Wegovy Pill, Ozempic Tablets):** [glp1prices.co/prices/pills](https://glp1prices.co/prices/pills) & [glp1prices.co/brands/foundayo](https://glp1prices.co/brands/foundayo) · [Markdown Guide](./2027-ORAL-PILLS-AND-RETATRUTIDE-STATUS.md)
 - **Retatrutide (GLP-3) Primary FDA Audit:** [glp1prices.co/prices/retatrutide](https://glp1prices.co/prices/retatrutide) (0 openFDA approvals, 14 Phase 3 TRIUMPH trials, 25 FDA warning letters vs legal tirzepatide prices)
+- **Machine Discovery:** [`/llms.txt`](https://glp1prices.co/llms.txt) · [`/.well-known/llms.txt`](https://glp1prices.co/.well-known/llms.txt) · [`/llms-full.txt`](https://glp1prices.co/llms-full.txt) · [`/.well-known/agent-card.json`](https://glp1prices.co/.well-known/agent-card.json) (v1.4.0)
 <!-- JAN-2027-SPOTLIGHT-END -->
 
 - **Website:** [glp1prices.co](https://glp1prices.co)
