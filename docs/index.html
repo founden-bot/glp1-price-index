@@ -3,57 +3,623 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>GLP1Prices.co Open Data &amp; Daily US &amp; Canadian GLP-1 Cash Price Index (December 2026 / January 2027)</title>
-<meta name="description" content="Open CC BY 4.0 US and Canadian cash-pay GLP-1 price datasets (1,293 verified US quotes across 528 providers + 7 Canadian online clinics), 26-clinic brand-switch comparisons, no-subscription hub, REST API, and MCP server v1.11.0." />
-<link rel="canonical" href="https://glp1prices.co/data" />
+<title>US GLP-1 Price Index, December 2026: 532 Providers' Cash Prices (Open Data)</title>
+<meta name="description" content="Open data: what tirzepatide, semaglutide, Zepbound, Wegovy and Foundayo cost without insurance at 532 US providers, each price read on the provider's own page." />
+<link rel="canonical" href="https://founden-bot.github.io/glp1-price-index/" />
+<meta property="og:title" content="US GLP-1 Price Index, December 2026: 532 Providers' Cash Prices (Open Data)" />
+<meta property="og:description" content="Open data: what tirzepatide, semaglutide, Zepbound, Wegovy and Foundayo cost without insurance at 532 US providers, each price read on the provider's own page." />
+<meta property="og:url" content="https://founden-bot.github.io/glp1-price-index/" />
+<meta property="og:type" content="article" />
+<meta property="article:modified_time" content="2026-12-22" />
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"US GLP-1 cash price index, December 2026","description":"Cash prices of tirzepatide, semaglutide and orforglipron at 532 US providers and pharmacies, each read on the provider's own page and dated.","url":"https://founden-bot.github.io/glp1-price-index/","isBasedOn":"https://glp1prices.co/data","dateModified":"2026-12-22","isAccessibleForFree":true,"license":"https://creativecommons.org/licenses/by/4.0/","creator":{"@type":"Organization","name":"GLP1Prices.co","url":"https://glp1prices.co"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://raw.githubusercontent.com/founden-bot/glp1-price-index/main/data/2027-us-glp1-cash-pay-benchmark.csv"},{"@type":"DataDownload","encodingFormat":"application/json","contentUrl":"https://raw.githubusercontent.com/founden-bot/glp1-price-index/main/data/2027-us-glp1-cash-pay-benchmark.json"}]}</script>
 <style>
-body{font-family:system-ui,-apple-system,sans-serif;max-width:900px;margin:2rem auto;padding:0 1.25rem;line-height:1.6;background:#F8FAF7;color:#11231E}
-h1,h2{line-height:1.25;color:#07614D}
-a{color:#07614D;font-weight:500}
-.card{background:#fff;border:1px solid #d5e2dc;border-radius:10px;padding:1rem 1.25rem;margin:1rem 0}
-table{border-collapse:collapse;width:100%;margin:1rem 0;background:#fff;border-radius:8px;overflow:hidden}
-th,td{border:1px solid #d5e2dc;padding:.55rem .75rem;text-align:left;font-size:.92rem}
-th{background:#edf5f0;color:#07614D}
+body{font-family:system-ui,-apple-system,"Segoe UI",sans-serif;max-width:860px;margin:0 auto;padding:1.5rem 1rem 3rem;line-height:1.55;background:#fff;color:#171a19}
+h1{font-size:1.7rem;line-height:1.2;margin:.4rem 0 .6rem}h2{font-size:1.2rem;margin:2.2rem 0 .5rem}
+a{color:#07614D}nav{display:flex;flex-wrap:wrap;gap:.35rem .9rem;font-size:.93rem;padding-bottom:.8rem;border-bottom:1px solid #e3e6e5}
+nav [aria-current]{font-weight:600;color:#171a19;text-decoration:none}
+table{border-collapse:collapse;width:100%;font-size:.92rem;margin:.6rem 0}
+th,td{border-bottom:1px solid #e3e6e5;padding:.42rem .5rem .42rem 0;text-align:left;vertical-align:top;overflow-wrap:anywhere}
+th{font-weight:600}.note{color:#565d5a;font-size:.9rem}ul.cols{columns:3 13rem;padding-left:1.1rem;font-size:.92rem}ul.cols li{break-inside:avoid}
 </style>
 </head>
 <body>
-<h1>GLP1Prices.co: Daily US &amp; Canadian GLP-1 Cash Price Index (Open Data Mirror)</h1>
-<p>Open CC BY 4.0 mirror of the <a href="https://glp1prices.co">GLP1Prices.co</a> daily cash-pay GLP-1 price index: <strong>1,293 source-verified US prices across 528 providers</strong> plus <strong>7 Canadian online clinics</strong>, audited December 19, 2026 ahead of the January 2027 insurance-reset.</p>
-
-<div class="card">
-<h2>January 2027 US Cash-Pay Snapshot (Verified Dec 19, 2026)</h2>
-<table>
-<thead><tr><th>Category</th><th>Lowest Listed</th><th>US Median</th><th>Live Comparison Table</th></tr></thead>
-<tbody>
-<tr><td>Compounded Tirzepatide (not FDA-approved)</td><td>$83 a month (12-mo); $129 to $159 flat monthly</td><td>$229 a month (448 providers)</td><td><a href="https://glp1prices.co/tirzepatide">glp1prices.co/tirzepatide</a></td></tr>
-<tr><td>Compounded Semaglutide (not FDA-approved)</td><td>$69 a month (12-mo); $79 to $99 flat monthly</td><td>$175 a month (457 providers)</td><td><a href="https://glp1prices.co/semaglutide">glp1prices.co/semaglutide</a></td></tr>
-<tr><td>Zepbound&reg; Cash Vials (FDA-approved, LillyDirect + Walmart pickup)</td><td>$299 every 28 days (2.5 mg); $399 (5 mg); $449 (7.5 to 15 mg)</td><td>Dose-tiered maker cash</td><td><a href="https://glp1prices.co/brands/zepbound">glp1prices.co/brands/zepbound</a></td></tr>
-<tr><td>Wegovy&reg; Cash Pay (FDA-approved, NovoCare + Costco pickup)</td><td>$149 a month (1.5 mg tablets); $199 starter / $349 pens</td><td>Dose-tiered maker cash</td><td><a href="https://glp1prices.co/brands/wegovy">glp1prices.co/brands/wegovy</a></td></tr>
-<tr><td>Canadian Online Clinics (CAD, 7 clinics)</td><td>Generic semaglutide &amp; Ozempic&reg; from C$124.99; Wegovy&reg; from C$339.99; Mounjaro&reg; from C$329</td><td>7 clinics, 10 provinces</td><td><a href="https://glp1prices.co/canada">glp1prices.co/canada</a></td></tr>
-</tbody>
-</table>
-</div>
-
-<h2>High-Intent January 2027 Buyer Hubs</h2>
+<nav><a href="https://founden-bot.github.io/glp1-price-index/" aria-current="page">Overview</a><a href="https://founden-bot.github.io/glp1-price-index/tirzepatide.html">Tirzepatide</a><a href="https://founden-bot.github.io/glp1-price-index/semaglutide.html">Semaglutide</a><a href="https://founden-bot.github.io/glp1-price-index/brands.html">Brand names</a><a href="https://founden-bot.github.io/glp1-price-index/states.html">By state</a></nav>
+<h1>What GLP-1 medicines cost in the US without insurance, December 2026</h1>
+<p>The open price index of <a href="https://glp1prices.co/">GLP1Prices.co</a>: 1,326 current cash prices at 532 US providers and pharmacies.</p>
+<h2>Compounded tirzepatide</h2>
+<p>The lowest price with no plan to commit to and no fee beside it is <strong>$118 a month</strong> at <a href="https://glp1prices.co/providers/flatrx">FlatRx</a>, read December 14, 2026. On any plan it is $83 a month at <a href="https://glp1prices.co/providers/weightrx">WeightRx</a> (12-month plan). A month usually costs about $229: the middle of what 451 US providers ask at the starting dose, half of them between $169 and $299.</p>
+<p><a href="https://glp1prices.co/tirzepatide">Tirzepatide prices today</a> · <a href="https://glp1prices.co/cheapest/tirzepatide">Cheapest tirzepatide without insurance</a> · <a href="https://founden-bot.github.io/glp1-price-index/tirzepatide.html">Price list, 401 providers</a></p>
+<h2>Compounded semaglutide</h2>
+<p>The lowest price with no plan to commit to and no fee beside it is <strong>$77 every 4 weeks</strong> at <a href="https://glp1prices.co/providers/abundrx">AbundRX</a>, read December 21, 2026. On any plan it is from $69 a month at <a href="https://glp1prices.co/providers/gala-health">Gala Health</a> (12-month plan). A month usually costs about $175: the middle of what 461 US providers ask at the starting dose, half of them between $132 and $199.</p>
+<p><a href="https://glp1prices.co/semaglutide">Semaglutide prices today</a> · <a href="https://glp1prices.co/cheapest/semaglutide">Cheapest semaglutide without insurance</a> · <a href="https://founden-bot.github.io/glp1-price-index/semaglutide.html">Price list, 407 providers</a></p>
+<h2>Brand names</h2>
+<table><thead><tr><th>Brand</th><th>Lowest cash price</th><th>Read</th></tr></thead><tbody>
+<tr><td><a href="https://glp1prices.co/brands/zepbound">Zepbound</a></td><td>$299 every 28 days at <a href="https://glp1prices.co/providers/amazon-pharmacy">Amazon Pharmacy</a></td><td>Dec 22</td></tr>
+<tr><td><a href="https://glp1prices.co/brands/wegovy">Wegovy</a></td><td>$149 every 30 days at <a href="https://glp1prices.co/providers/amazon-pharmacy">Amazon Pharmacy</a></td><td>Dec 22</td></tr>
+<tr><td><a href="https://glp1prices.co/brands/foundayo">Foundayo</a></td><td>$149-$299 a month at <a href="https://glp1prices.co/providers/lillydirect">LillyDirect (Eli Lilly)</a></td><td>Dec 21</td></tr>
+<tr><td><a href="https://glp1prices.co/brands/mounjaro">Mounjaro</a></td><td>$499 every 28 days at <a href="https://glp1prices.co/providers/amazon-pharmacy">Amazon Pharmacy</a></td><td>Dec 22</td></tr>
+<tr><td><a href="https://glp1prices.co/brands/ozempic">Ozempic</a></td><td>$149-$299 a month at <a href="https://glp1prices.co/providers/goodrx">GoodRx</a></td><td>Dec 22</td></tr>
+</tbody></table>
+<h2>Answers people look for</h2>
 <ul>
-<li><a href="https://glp1prices.co/cheaper-than">Switch to a Cheaper GLP-1 Clinic: 26 Telehealth Brands Compared Over 3, 6, and 12 Months</a> (<a href="https://glp1prices.co/cheaper-than/hims">Hims</a>, <a href="https://glp1prices.co/cheaper-than/ro">Ro</a>, <a href="https://glp1prices.co/cheaper-than/mochi">Mochi</a>, <a href="https://glp1prices.co/cheaper-than/noom">Noom</a>, <a href="https://glp1prices.co/cheaper-than/lifemd">LifeMD</a>)</li>
-<li><a href="https://glp1prices.co/prices/no-subscription">One-Time GLP-1 Cash Orders With No Subscription or Auto-Renew (8 Verified US Clinics)</a></li>
-<li><a href="https://glp1prices.co/prices/no-membership-fee">No-Membership-Fee US GLP-1 Telehealth Clinics</a> &amp; <a href="https://glp1prices.co/prices/same-price-any-dose">Same Price at Every Dose</a></li>
-<li><a href="https://glp1prices.co/codes">Verified Active GLP-1 Promo Codes</a> (ElliotMeds <code>GLPCOMPARE</code>, Tides Health <code>GLP1PRICES</code>, Pallas Health <code>GLP-PRICES</code>, Reboost <code>SUPER50</code>, T-TIME <code>GLP1PRICES</code>)</li>
-<li><a href="https://glp1prices.co/prices/january-2027-cash-pay">January 2027 GLP-1 Cash-Pay Reset</a> &amp; <a href="https://glp1prices.co/coverage">89 US Insurance Plan 2027 Decisions</a></li>
-<li><a href="https://glp1prices.co/prices/hsa-fsa">Verified HSA/FSA GLP-1 Providers</a> &amp; <a href="https://glp1prices.co/prices/fsa-deadline-glp1">December 31 FSA Deadline Guide</a></li>
-<li><a href="https://glp1prices.co/tools/titration-cost-calculator">12-Month GLP-1 Dose Titration &amp; Membership Cost Calculator</a> &amp; <a href="https://glp1prices.co/matcher">3-Tap Cash-Pay Matcher</a></li>
-<li><a href="https://glp1prices.co/prices/states">All 50 US States + DC Cash-Pay Hubs</a> &amp; <a href="https://glp1prices.co/canada/vs-us">US vs Canada Side-by-Side Comparison</a></li>
+<li><a href="https://glp1prices.co/prices">Every GLP-1 cash price by medicine and dose</a></li>
+<li><a href="https://glp1prices.co/cheapest/glp-1">The cheapest GLP-1 without insurance</a></li>
+<li><a href="https://glp1prices.co/prices/under-100">GLP-1 under $100 a month, membership counted in</a></li>
+<li><a href="https://glp1prices.co/prices/no-membership-fee">No membership fee</a>, <a href="https://glp1prices.co/prices/same-price-any-dose">same price at every dose</a> and <a href="https://glp1prices.co/prices/no-subscription">no subscription</a></li>
+<li><a href="https://glp1prices.co/prices/true-cost">What a full year costs once the dose goes up</a></li>
+<li><a href="https://glp1prices.co/prices/deals">Current sales on providers' own sites</a> and <a href="https://glp1prices.co/prices/hsa-fsa">who takes HSA and FSA cards</a></li>
+<li><a href="https://glp1prices.co/prices/january-2027-cash-pay">Paying cash from January 2027</a> and <a href="https://glp1prices.co/coverage">2027 insurance coverage, plan by plan</a></li>
+<li><a href="https://glp1prices.co/prices/pills">GLP-1 pills</a> and <a href="https://glp1prices.co/prices/retatrutide">where retatrutide stands with the FDA</a></li>
+<li><a href="https://glp1prices.co/cheaper-than/hims">Cheaper than Hims</a>, <a href="https://glp1prices.co/cheaper-than/ro">cheaper than Ro</a> and <a href="https://glp1prices.co/cheaper-than/mochi">cheaper than Mochi</a></li>
+<li><a href="https://glp1prices.co/providers/embody/legit">Embody reviews and complaints</a>, <a href="https://glp1prices.co/providers/altrx">altRx prices</a>, <a href="https://glp1prices.co/providers/direct-meds">Direct Meds prices</a> and <a href="https://glp1prices.co/providers">all providers compared</a></li>
 </ul>
-
-<h2>Open Datasets (CC BY 4.0), Keyless API &amp; Remote MCP Server (v1.11.0)</h2>
-<ul>
-<li>US Open Dataset (CSV &amp; JSON): <a href="https://glp1prices.co/data">https://glp1prices.co/data</a></li>
-<li>Canadian Open Dataset (CAD CSV &amp; JSON): <a href="https://glp1prices.co/data/canada-glp1-prices.csv">canada-glp1-prices.csv</a> · <a href="https://glp1prices.co/data/canada-glp1-prices.json">canada-glp1-prices.json</a></li>
-<li>Keyless REST API &amp; MCP Server (v1.11.0): <a href="https://glp1prices.co/developers">https://glp1prices.co/developers</a> · <a href="https://glp1prices.co/openapi.json">OpenAPI 3.1</a></li>
-<li>AI Assistant Full Index: <a href="https://glp1prices.co/llms.txt">llms.txt</a> · <a href="https://glp1prices.co/llms-full.txt">llms-full.txt</a></li>
-<li>Zenodo Permanent DOIs: <a href="https://zenodo.org/records/25333310">10.5281/zenodo.25333310 (Dec 17 / Jan 2027)</a> · <a href="https://zenodo.org/records/25138640">10.5281/zenodo.25138640</a></li>
+<h2>Lowest month to month tirzepatide</h2>
+<table><thead><tr><th>Provider</th><th>Month to month, no fee</th><th>Read</th></tr></thead><tbody>
+<tr><td><a href="https://glp1prices.co/providers/flatrx">FlatRx</a></td><td>$118 a month</td><td>Dec 14</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/arbor">Arbor</a></td><td>$119 a month</td><td>Dec 20</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/lumimeds">LumiMeds</a></td><td>$119 a month</td><td>Dec 16</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/mint-med">Mint Med</a></td><td>$119 a month</td><td>Dec 15</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/peplux">PEPLUX</a></td><td>$119 a month</td><td>Dec 22</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/pomegranate-health">Pomegranate Health</a></td><td>$119 a month</td><td>Dec 14</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/maxlife">MaxLife</a></td><td>$120 a month</td><td>Dec 20</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/fresh-day">Fresh Day Meds</a></td><td>$125 a month</td><td>Dec 20</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/mondae">Mondae</a></td><td>from $126 a month</td><td>Dec 18</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/biotech-lifestyle">Biotech Lifestyle</a></td><td>$128 a month</td><td>Dec 20</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/direct-meds">Direct Meds</a></td><td>$129 a month</td><td>Dec 18</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/eden">Eden</a></td><td>$129 a month</td><td>Dec 20</td></tr>
+</tbody></table>
+<h2>Lowest month to month semaglutide</h2>
+<table><thead><tr><th>Provider</th><th>Month to month, no fee</th><th>Read</th></tr></thead><tbody>
+<tr><td><a href="https://glp1prices.co/providers/abundrx">AbundRX</a></td><td>$77 every 4 weeks</td><td>Dec 21</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/sunlight">Sunlight</a></td><td>$78 a month</td><td>Dec 17</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/direct-meds">Direct Meds</a></td><td>$79 a month</td><td>Dec 18</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/embody">Embody</a></td><td>$79 a month</td><td>Dec 16</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/avono-health">Avono Health</a></td><td>$79 a month</td><td>Dec 20</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/teleclinic">TeleClinic</a></td><td>$79 a month</td><td>Dec 20</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/mondae">Mondae</a></td><td>from $87 a month</td><td>Dec 18</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/altrx">altRx</a></td><td>$89 a month</td><td>Dec 19</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/arbor">Arbor</a></td><td>$89 a month</td><td>Dec 20</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/maxlife">MaxLife</a></td><td>$89 a month</td><td>Dec 20</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/capo-health">CAPO Health</a></td><td>$89 a month</td><td>Dec 20</td></tr>
+<tr><td><a href="https://glp1prices.co/providers/mint-med">Mint Med</a></td><td>$89 a month</td><td>Dec 15</td></tr>
+</tbody></table>
+<p><a href="https://founden-bot.github.io/glp1-price-index/states.html">Prices in every state</a> · <a href="https://founden-bot.github.io/glp1-price-index/2027-new-year-benchmark.html">The 2027 benchmark reports (PDF)</a></p>
+<h2>All 531 providers</h2>
+<ul class="cols">
+<li><a href="https://glp1prices.co/providers/10rx">10Rx</a></li>
+<li><a href="https://glp1prices.co/providers/112-west-medspa">112 West Medical Aesthetics and Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/360rxclinic">360RxClinic</a></li>
+<li><a href="https://glp1prices.co/providers/50-stars-health">50 Stars Health</a></li>
+<li><a href="https://glp1prices.co/providers/aayu-well">Aayu Well</a></li>
+<li><a href="https://glp1prices.co/providers/abundrx">AbundRX</a></li>
+<li><a href="https://glp1prices.co/providers/actin">Actin</a></li>
+<li><a href="https://glp1prices.co/providers/affinity-direct">Affinity Direct</a></li>
+<li><a href="https://glp1prices.co/providers/agelessrx">AgelessRx</a></li>
+<li><a href="https://glp1prices.co/providers/agile-telehealth">Agile Telehealth</a></li>
+<li><a href="https://glp1prices.co/providers/ahbarx">AHBARx</a></li>
+<li><a href="https://glp1prices.co/providers/alan-meds">Alan Meds (Alan Health)</a></li>
+<li><a href="https://glp1prices.co/providers/alinwell">Alinwell</a></li>
+<li><a href="https://glp1prices.co/providers/alloy">Alloy</a></li>
+<li><a href="https://glp1prices.co/providers/alternate-health-club">Alternate Health Club</a></li>
+<li><a href="https://glp1prices.co/providers/altrx">altRx</a></li>
+<li><a href="https://glp1prices.co/providers/alyverx">AlyveRx</a></li>
+<li><a href="https://glp1prices.co/providers/amrx">AM Rx</a></li>
+<li><a href="https://glp1prices.co/providers/amazon-pharmacy">Amazon Pharmacy</a></li>
+<li><a href="https://glp1prices.co/providers/amble">Amble</a></li>
+<li><a href="https://glp1prices.co/providers/andrew-meds">Andrew Meds</a></li>
+<li><a href="https://glp1prices.co/providers/apex-md">Apex MD</a></li>
+<li><a href="https://glp1prices.co/providers/arbor">Arbor</a></li>
+<li><a href="https://glp1prices.co/providers/arc-1">Arc-1</a></li>
+<li><a href="https://glp1prices.co/providers/argorx">Argo</a></li>
+<li><a href="https://glp1prices.co/providers/ark-health">Ark Health</a></li>
+<li><a href="https://glp1prices.co/providers/arsynl-rx">ARSYNL Rx</a></li>
+<li><a href="https://glp1prices.co/providers/ascend-vitality">Ascend Vitality</a></li>
+<li><a href="https://glp1prices.co/providers/aspire-health">Aspire Health</a></li>
+<li><a href="https://glp1prices.co/providers/astra-health">Astra Health</a></li>
+<li><a href="https://glp1prices.co/providers/auren-rx">Auren Rx</a></li>
+<li><a href="https://glp1prices.co/providers/avara-rx">Avara Rx</a></li>
+<li><a href="https://glp1prices.co/providers/avono-health">Avono Health</a></li>
+<li><a href="https://glp1prices.co/providers/basal-health">Basal Health</a></li>
+<li><a href="https://glp1prices.co/providers/beema-health">Beema Health</a></li>
+<li><a href="https://glp1prices.co/providers/belle">Belle</a></li>
+<li><a href="https://glp1prices.co/providers/bestdaysrx">BestDaysRx</a></li>
+<li><a href="https://glp1prices.co/providers/better-u-care">Better U</a></li>
+<li><a href="https://glp1prices.co/providers/big-easy-weight-loss">Big Easy Weight Loss</a></li>
+<li><a href="https://glp1prices.co/providers/biltrx">BiltRx</a></li>
+<li><a href="https://glp1prices.co/providers/bionomy-health">Bionomy Health</a></li>
+<li><a href="https://glp1prices.co/providers/biopivot">BioPivot</a></li>
+<li><a href="https://glp1prices.co/providers/biotech-lifestyle">Biotech Lifestyle</a></li>
+<li><a href="https://glp1prices.co/providers/bioverse">Bioverse</a></li>
+<li><a href="https://glp1prices.co/providers/bliv">Bliv</a></li>
+<li><a href="https://glp1prices.co/providers/bloommd">BloomMD</a></li>
+<li><a href="https://glp1prices.co/providers/blue-haven-rx">Blue Haven Rx</a></li>
+<li><a href="https://glp1prices.co/providers/blueridge-meds">BlueRidge Meds</a></li>
+<li><a href="https://glp1prices.co/providers/bmi-doctors">BMI Doctors</a></li>
+<li><a href="https://glp1prices.co/providers/bmimd">bmiMD</a></li>
+<li><a href="https://glp1prices.co/providers/boca-health">Boca Health</a></li>
+<li><a href="https://glp1prices.co/providers/bodi-envi">Bodi Envi</a></li>
+<li><a href="https://glp1prices.co/providers/body-good-studio">Body Good Studio</a></li>
+<li><a href="https://glp1prices.co/providers/bodybuilding-health">Bodybuilding Health+</a></li>
+<li><a href="https://glp1prices.co/providers/bon-health">Bon Health</a></li>
+<li><a href="https://glp1prices.co/providers/boostagerx">boostAGErx</a></li>
+<li><a href="https://glp1prices.co/providers/boston-medical-group">Boston Medical Group Telemedicine</a></li>
+<li><a href="https://glp1prices.co/providers/brello">Brello Health</a></li>
+<li><a href="https://glp1prices.co/providers/brightmeds">Brightmeds</a></li>
+<li><a href="https://glp1prices.co/providers/caliberrx">CaliberRx</a></li>
+<li><a href="https://glp1prices.co/providers/california-trim-clinic">California Trim Clinic</a></li>
+<li><a href="https://glp1prices.co/providers/callondoc">CallOnDoc</a></li>
+<li><a href="https://glp1prices.co/providers/candor-rx">Candor Rx</a></li>
+<li><a href="https://glp1prices.co/providers/capo-health">CAPO Health</a></li>
+<li><a href="https://glp1prices.co/providers/care-bare-rx">Care Bare Rx</a></li>
+<li><a href="https://glp1prices.co/providers/center-for-medical-weight-loss">Center for Medical Weight Loss (CMWL)</a></li>
+<li><a href="https://glp1prices.co/providers/choose-your-horizon">Choose Your Horizon</a></li>
+<li><a href="https://glp1prices.co/providers/cielo">Cielo</a></li>
+<li><a href="https://glp1prices.co/providers/citizen-meds">Citizen Meds</a></li>
+<li><a href="https://glp1prices.co/providers/claya">Claya</a></li>
+<li><a href="https://glp1prices.co/providers/clover-meds">Clover Meds</a></li>
+<li><a href="https://glp1prices.co/providers/clyr-health">CLYR Health</a></li>
+<li><a href="https://glp1prices.co/providers/coby-health">Coby Health</a></li>
+<li><a href="https://glp1prices.co/providers/coivas">Coivas</a></li>
+<li><a href="https://glp1prices.co/providers/collective">Collective</a></li>
+<li><a href="https://glp1prices.co/providers/concierge-md-la">Concierge MD LA</a></li>
+<li><a href="https://glp1prices.co/providers/cora-health">Cora Health</a></li>
+<li><a href="https://glp1prices.co/providers/coradoc">CoraDoc</a></li>
+<li><a href="https://glp1prices.co/providers/coreage-rx">CoreAge Rx</a></li>
+<li><a href="https://glp1prices.co/providers/corsica-health">Corsica Health</a></li>
+<li><a href="https://glp1prices.co/providers/cosmetica-medspa">Cosmetica Med Spa</a></li>
+<li><a href="https://glp1prices.co/providers/costco">Costco Pharmacy</a></li>
+<li><a href="https://glp1prices.co/providers/cuora-health">Cuora Health</a></li>
+<li><a href="https://glp1prices.co/providers/curex">Curex</a></li>
+<li><a href="https://glp1prices.co/providers/dadvantage">DadVantage Men's Health</a></li>
+<li><a href="https://glp1prices.co/providers/direct-meds">Direct Meds</a></li>
+<li><a href="https://glp1prices.co/providers/doctoradam">DoctorAdam</a></li>
+<li><a href="https://glp1prices.co/providers/dollar-dad-club">Dollar Dad Club</a></li>
+<li><a href="https://glp1prices.co/providers/dope-doctors">Dope Doctors</a></li>
+<li><a href="https://glp1prices.co/providers/dose-health">Dose</a></li>
+<li><a href="https://glp1prices.co/providers/drbrainrx">DrBrainRx</a></li>
+<li><a href="https://glp1prices.co/providers/dreamhug-medical">DreamHug Medical</a></li>
+<li><a href="https://glp1prices.co/providers/driphydration">Drip Hydration</a></li>
+<li><a href="https://glp1prices.co/providers/dudemeds">DudeMeds</a></li>
+<li><a href="https://glp1prices.co/providers/ecka-health">Ecka Health</a></li>
+<li><a href="https://glp1prices.co/providers/eden">Eden</a></li>
+<li><a href="https://glp1prices.co/providers/edessa">Edessa</a></li>
+<li><a href="https://glp1prices.co/providers/edgerx">EdgeRx</a></li>
+<li><a href="https://glp1prices.co/providers/edrugstore">eDrugstore</a></li>
+<li><a href="https://glp1prices.co/providers/effecty">Effecty</a></li>
+<li><a href="https://glp1prices.co/providers/elara-health">Elara Health and Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/elara-womens-wellness">Elara, women's wellness</a></li>
+<li><a href="https://glp1prices.co/providers/eleva">Eleva</a></li>
+<li><a href="https://glp1prices.co/providers/elevated-health">Elevated Health</a></li>
+<li><a href="https://glp1prices.co/providers/elitephysiqmd">ElitePhysiqMD</a></li>
+<li><a href="https://glp1prices.co/providers/elles">Elles</a></li>
+<li><a href="https://glp1prices.co/providers/elliotmeds">ElliotMeds</a></li>
+<li><a href="https://glp1prices.co/providers/eloria">Eloria</a></li>
+<li><a href="https://glp1prices.co/providers/embody">Embody</a></li>
+<li><a href="https://glp1prices.co/providers/emerge-weight-loss">Emerge Weight Loss</a></li>
+<li><a href="https://glp1prices.co/providers/eos-health">EOS Health</a></li>
+<li><a href="https://glp1prices.co/providers/eterna-health">Eterna Health</a></li>
+<li><a href="https://glp1prices.co/providers/everprime">EverPrime</a></li>
+<li><a href="https://glp1prices.co/providers/everslim">EverSlim</a></li>
+<li><a href="https://glp1prices.co/providers/factor-health-md">Factor Health MD</a></li>
+<li><a href="https://glp1prices.co/providers/fancy-meds">Fancy Meds</a></li>
+<li><a href="https://glp1prices.co/providers/fidelity-medical-clinic">Fidelity Medical Clinic</a></li>
+<li><a href="https://glp1prices.co/providers/fierce-health">Fierce Health</a></li>
+<li><a href="https://glp1prices.co/providers/fifty-410">Fifty 410</a></li>
+<li><a href="https://glp1prices.co/providers/fig-health">Fig Health</a></li>
+<li><a href="https://glp1prices.co/providers/findmydirectdoctor">FindMyDirectDoctor</a></li>
+<li><a href="https://glp1prices.co/providers/fitflow">FitFlow</a></li>
+<li><a href="https://glp1prices.co/providers/fitish">Fitish RX</a></li>
+<li><a href="https://glp1prices.co/providers/fitmetabolic">FitMetabolic</a></li>
+<li><a href="https://glp1prices.co/providers/fitness-rx">Fitness RX</a></li>
+<li><a href="https://glp1prices.co/providers/fitpeo">FitPeo</a></li>
+<li><a href="https://glp1prices.co/providers/fitrx">FitRx</a></li>
+<li><a href="https://glp1prices.co/providers/flatrx">FlatRx</a></li>
+<li><a href="https://glp1prices.co/providers/fletcher-family-medical">Fletcher Family Medical Center</a></li>
+<li><a href="https://glp1prices.co/providers/fmmeds">FMmeds</a></li>
+<li><a href="https://glp1prices.co/providers/forever-health-rx">Forever Health Rx</a></li>
+<li><a href="https://glp1prices.co/providers/formblends">FormBlends</a></li>
+<li><a href="https://glp1prices.co/providers/forva-health">Forva Health</a></li>
+<li><a href="https://glp1prices.co/providers/found-health">Found</a></li>
+<li><a href="https://glp1prices.co/providers/found-youth">Found Youth</a></li>
+<li><a href="https://glp1prices.co/providers/freeley">Freeley</a></li>
+<li><a href="https://glp1prices.co/providers/fresh-day">Fresh Day Meds</a></li>
+<li><a href="https://glp1prices.co/providers/freya-meds">Freya Meds</a></li>
+<li><a href="https://glp1prices.co/providers/fridays">Fridays</a></li>
+<li><a href="https://glp1prices.co/providers/fullscopemd">FullScopeMD</a></li>
+<li><a href="https://glp1prices.co/providers/fwd">FWD Care</a></li>
+<li><a href="https://glp1prices.co/providers/fyrbody">FYRE Body</a></li>
+<li><a href="https://glp1prices.co/providers/gala-health">Gala Health</a></li>
+<li><a href="https://glp1prices.co/providers/gaya-wellness">Gaya Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/genesis-health">Genesis Health</a></li>
+<li><a href="https://glp1prices.co/providers/genesis-lifestyle">Genesis Lifestyle</a></li>
+<li><a href="https://glp1prices.co/providers/gentle-health">Gentle Health</a></li>
+<li><a href="https://glp1prices.co/providers/get-thin-md">Get Thin MD</a></li>
+<li><a href="https://glp1prices.co/providers/getrelief-rx">GetRelief Rx</a></li>
+<li><a href="https://glp1prices.co/providers/gimme-care">Gimme Care</a></li>
+<li><a href="https://glp1prices.co/providers/go-vida-plena">Go Vida Plena</a></li>
+<li><a href="https://glp1prices.co/providers/goal-md">GOAL.MD</a></li>
+<li><a href="https://glp1prices.co/providers/gobymeds">GobyMeds</a></li>
+<li><a href="https://glp1prices.co/providers/good-girl-rx">Good Girl Rx</a></li>
+<li><a href="https://glp1prices.co/providers/good-life-meds">Good Life Meds</a></li>
+<li><a href="https://glp1prices.co/providers/goodlife-health">GoodLife Health</a></li>
+<li><a href="https://glp1prices.co/providers/goodrx">GoodRx</a></li>
+<li><a href="https://glp1prices.co/providers/goprolean">GoProLean</a></li>
+<li><a href="https://glp1prices.co/providers/green-cap-health">Green Cap Health</a></li>
+<li><a href="https://glp1prices.co/providers/guppy-meds">Guppy Meds</a></li>
+<li><a href="https://glp1prices.co/providers/halwel">Halwel</a></li>
+<li><a href="https://glp1prices.co/providers/happy-care-meds">Happy Care Meds</a></li>
+<li><a href="https://glp1prices.co/providers/harmony-wellness-clinic">Harmony Wellness Clinic</a></li>
+<li><a href="https://glp1prices.co/providers/healfast-rx">HealFast Rx</a></li>
+<li><a href="https://glp1prices.co/providers/healifynow">HealifyNow</a></li>
+<li><a href="https://glp1prices.co/providers/heally">Heally</a></li>
+<li><a href="https://glp1prices.co/providers/healsend">HealSend</a></li>
+<li><a href="https://glp1prices.co/providers/healthhub">HealthHub</a></li>
+<li><a href="https://glp1prices.co/providers/healthicare">HealthiCare</a></li>
+<li><a href="https://glp1prices.co/providers/healthon">Healthon</a></li>
+<li><a href="https://glp1prices.co/providers/healthrx">HealthRX</a></li>
+<li><a href="https://glp1prices.co/providers/healthsource-online">HealthSource Online</a></li>
+<li><a href="https://glp1prices.co/providers/healthy-living-clinic">Healthy Living Clinic</a></li>
+<li><a href="https://glp1prices.co/providers/helimeds">HeliMeds</a></li>
+<li><a href="https://glp1prices.co/providers/hello-wellness">HelloWellness</a></li>
+<li><a href="https://glp1prices.co/providers/hemyrx">HemyRx</a></li>
+<li><a href="https://glp1prices.co/providers/henrymeds">Henry Meds</a></li>
+<li><a href="https://glp1prices.co/providers/heros-health">Heros Health</a></li>
+<li><a href="https://glp1prices.co/providers/hims">Hims &amp; Hers</a></li>
+<li><a href="https://glp1prices.co/providers/honeybee-health">Honeybee Health</a></li>
+<li><a href="https://glp1prices.co/providers/hormone-fitness">Hormone Fitness</a></li>
+<li><a href="https://glp1prices.co/providers/huhealth">HuHealth</a></li>
+<li><a href="https://glp1prices.co/providers/iam-health">IAM Health</a></li>
+<li><a href="https://glp1prices.co/providers/ideal-protocol">Ideal Protocol</a></li>
+<li><a href="https://glp1prices.co/providers/idgie-health">Idgie Health</a></li>
+<li><a href="https://glp1prices.co/providers/imbue-health">Imbue Health</a></li>
+<li><a href="https://glp1prices.co/providers/immortals">Immortals</a></li>
+<li><a href="https://glp1prices.co/providers/independent-wellness">Independent Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/injectco">InjectCo</a></li>
+<li><a href="https://glp1prices.co/providers/invigor-medical">Invigor Medical</a></li>
+<li><a href="https://glp1prices.co/providers/ionicmd">IonicMD</a></li>
+<li><a href="https://glp1prices.co/providers/ionmd">IonMD</a></li>
+<li><a href="https://glp1prices.co/providers/iron-med-rx">Iron Rx</a></li>
+<li><a href="https://glp1prices.co/providers/ironvalerx">Ironvale</a></li>
+<li><a href="https://glp1prices.co/providers/ithrivemd">iThriveMD</a></li>
+<li><a href="https://glp1prices.co/providers/ivim-health">Ivim Health</a></li>
+<li><a href="https://glp1prices.co/providers/ivologist">Ivologist</a></li>
+<li><a href="https://glp1prices.co/providers/jently">Jently</a></li>
+<li><a href="https://glp1prices.co/providers/jive-health">Jive Health</a></li>
+<li><a href="https://glp1prices.co/providers/joi-blokes">Joi + Blokes</a></li>
+<li><a href="https://glp1prices.co/providers/join-josie">Join Josie</a></li>
+<li><a href="https://glp1prices.co/providers/join-luma">Join Luma</a></li>
+<li><a href="https://glp1prices.co/providers/joinskinny">JoinSkinny</a></li>
+<li><a href="https://glp1prices.co/providers/heyjuna">Juna</a></li>
+<li><a href="https://glp1prices.co/providers/june-health">June Health</a></li>
+<li><a href="https://glp1prices.co/providers/justanswer-weight-loss">JustAnswer Weight Loss</a></li>
+<li><a href="https://glp1prices.co/providers/jyra-health">Jyra Health</a></li>
+<li><a href="https://glp1prices.co/providers/kaireon-health">Kaireon Health</a></li>
+<li><a href="https://glp1prices.co/providers/kairorx">KairoRx</a></li>
+<li><a href="https://glp1prices.co/providers/kernx-health">KERNX Health</a></li>
+<li><a href="https://glp1prices.co/providers/kiini-life">Kiini Life</a></li>
+<li><a href="https://glp1prices.co/providers/kin-meds">KIN Meds</a></li>
+<li><a href="https://glp1prices.co/providers/kina">Kina</a></li>
+<li><a href="https://glp1prices.co/providers/kindleerx">KindleeRx</a></li>
+<li><a href="https://glp1prices.co/providers/klarity-health">Klarity Health</a></li>
+<li><a href="https://glp1prices.co/providers/klinic">Klinic</a></li>
+<li><a href="https://glp1prices.co/providers/kora-md">Kora MD</a></li>
+<li><a href="https://glp1prices.co/providers/kova">Kova</a></li>
+<li><a href="https://glp1prices.co/providers/lasara-medical-group">LaSara Medical Group</a></li>
+<li><a href="https://glp1prices.co/providers/lavender-sky-health">Lavender Sky Health</a></li>
+<li><a href="https://glp1prices.co/providers/leandose">LeanDose</a></li>
+<li><a href="https://glp1prices.co/providers/leandreams">LeanDreams</a></li>
+<li><a href="https://glp1prices.co/providers/leanerrx">LeanerRx</a></li>
+<li><a href="https://glp1prices.co/providers/leland-health">Leland Health</a></li>
+<li><a href="https://glp1prices.co/providers/lemonaid">Lemonaid Health</a></li>
+<li><a href="https://glp1prices.co/providers/levers-health">Levers Health</a></li>
+<li><a href="https://glp1prices.co/providers/liberty">Liberty</a></li>
+<li><a href="https://glp1prices.co/providers/lifemd">LifeMD</a></li>
+<li><a href="https://glp1prices.co/providers/liferx">LifeRx.md</a></li>
+<li><a href="https://glp1prices.co/providers/lifevine-wellness">LifeVine Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/lillydirect">LillyDirect (Eli Lilly)</a></li>
+<li><a href="https://glp1prices.co/providers/limitless-health">Limitless Health</a></li>
+<li><a href="https://glp1prices.co/providers/lito-health">Lito Health</a></li>
+<li><a href="https://glp1prices.co/providers/liv-body">Liv Body</a></li>
+<li><a href="https://glp1prices.co/providers/liv-by-wellnow">LIV by WellNow</a></li>
+<li><a href="https://glp1prices.co/providers/livea">Livea</a></li>
+<li><a href="https://glp1prices.co/providers/loop-health">Loop Health</a></li>
+<li><a href="https://glp1prices.co/providers/lovely-meds">Lovely Meds</a></li>
+<li><a href="https://glp1prices.co/providers/lttl">Lttl</a></li>
+<li><a href="https://glp1prices.co/providers/luma-health-international">Luma Health (mylumahealth.com)</a></li>
+<li><a href="https://glp1prices.co/providers/lumen-meds">Lumen Meds</a></li>
+<li><a href="https://glp1prices.co/providers/lumimeds">LumiMeds</a></li>
+<li><a href="https://glp1prices.co/providers/lumora-md">Lumora MD</a></li>
+<li><a href="https://glp1prices.co/providers/lunarx">LunaRx</a></li>
+<li><a href="https://glp1prices.co/providers/luvo-health">Luvo Health</a></li>
+<li><a href="https://glp1prices.co/providers/lvng-rx">LVNG RX</a></li>
+<li><a href="https://glp1prices.co/providers/lyfe-rx">Lyfe RX</a></li>
+<li><a href="https://glp1prices.co/providers/mademed">MadeMed</a></li>
+<li><a href="https://glp1prices.co/providers/madison-meds">Madison Meds</a></li>
+<li><a href="https://glp1prices.co/providers/mangorx">MangoRx</a></li>
+<li><a href="https://glp1prices.co/providers/maro">Maro</a></li>
+<li><a href="https://glp1prices.co/providers/maui-medspa">Maui MedSpa</a></li>
+<li><a href="https://glp1prices.co/providers/maves">Maves Health</a></li>
+<li><a href="https://glp1prices.co/providers/maximus">Maximus</a></li>
+<li><a href="https://glp1prices.co/providers/maxlife">MaxLife</a></li>
+<li><a href="https://glp1prices.co/providers/mazrek-health">Mazrek Health</a></li>
+<li><a href="https://glp1prices.co/providers/mdrx-labs">MDRX Labs</a></li>
+<li><a href="https://glp1prices.co/providers/meant">Meant</a></li>
+<li><a href="https://glp1prices.co/providers/measured">Measured</a></li>
+<li><a href="https://glp1prices.co/providers/medberri">MedBerri</a></li>
+<li><a href="https://glp1prices.co/providers/medgm">MEDGm</a></li>
+<li><a href="https://glp1prices.co/providers/medica-weight-loss">Medica Weight Loss</a></li>
+<li><a href="https://glp1prices.co/providers/medleanrx">MedLeanRx</a></li>
+<li><a href="https://glp1prices.co/providers/medsol-rx">Medsol RX</a></li>
+<li><a href="https://glp1prices.co/providers/medvi">MEDVi</a></li>
+<li><a href="https://glp1prices.co/providers/melbi-wellness">Melbi Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/meli-health">Meli Health</a></li>
+<li><a href="https://glp1prices.co/providers/mensrx">MensRx</a></li>
+<li><a href="https://glp1prices.co/providers/metaboost-rx">Metaboost Rx</a></li>
+<li><a href="https://glp1prices.co/providers/mevo-health">Mevo Health</a></li>
+<li><a href="https://glp1prices.co/providers/mewelo">Mewelo</a></li>
+<li><a href="https://glp1prices.co/providers/joinmidi">Midi Health</a></li>
+<li><a href="https://glp1prices.co/providers/mint-med">Mint Med</a></li>
+<li><a href="https://glp1prices.co/providers/mochi">Mochi Health</a></li>
+<li><a href="https://glp1prices.co/providers/mojoon">Mojoon</a></li>
+<li><a href="https://glp1prices.co/providers/mondae">Mondae</a></li>
+<li><a href="https://glp1prices.co/providers/multimedrx">MultiMedRx</a></li>
+<li><a href="https://glp1prices.co/providers/myivdoctors">My IV Doctors</a></li>
+<li><a href="https://glp1prices.co/providers/mydrhank">MyDrHank</a></li>
+<li><a href="https://glp1prices.co/providers/myfastrx">MyFastRx</a></li>
+<li><a href="https://glp1prices.co/providers/myrnk">myRNK</a></li>
+<li><a href="https://glp1prices.co/providers/naky">Näky</a></li>
+<li><a href="https://glp1prices.co/providers/nativemed">NativeMed</a></li>
+<li><a href="https://glp1prices.co/providers/navio-md">NavioMD</a></li>
+<li><a href="https://glp1prices.co/providers/neo-soma-healthcare">Neo Soma Healthcare</a></li>
+<li><a href="https://glp1prices.co/providers/ness-healthcare">Ness Healthcare</a></li>
+<li><a href="https://glp1prices.co/providers/neuve-md">Neuvé MD</a></li>
+<li><a href="https://glp1prices.co/providers/newhopeweightloss">New Hope Weight Loss</a></li>
+<li><a href="https://glp1prices.co/providers/new-tides">New Tides</a></li>
+<li><a href="https://glp1prices.co/providers/newman-clinic">Newman Clinic</a></li>
+<li><a href="https://glp1prices.co/providers/newself">NewSelf</a></li>
+<li><a href="https://glp1prices.co/providers/nex-gen-health-rx">Nex Gen Health Rx</a></li>
+<li><a href="https://glp1prices.co/providers/nexlife">NexLife</a></li>
+<li><a href="https://glp1prices.co/providers/nicerx">NiceRx</a></li>
+<li><a href="https://glp1prices.co/providers/nobsrx">NoBsRx</a></li>
+<li><a href="https://glp1prices.co/providers/nolu">Nolu</a></li>
+<li><a href="https://glp1prices.co/providers/noom">Noom</a></li>
+<li><a href="https://glp1prices.co/providers/novi">Novi</a></li>
+<li><a href="https://glp1prices.co/providers/novocare">NovoCare (Novo Nordisk)</a></li>
+<li><a href="https://glp1prices.co/providers/np2go">NP2GO</a></li>
+<li><a href="https://glp1prices.co/providers/nu-image-medical">Nu Image Medical</a></li>
+<li><a href="https://glp1prices.co/providers/nubloom">NuBloom</a></li>
+<li><a href="https://glp1prices.co/providers/nucific">Nucific</a></li>
+<li><a href="https://glp1prices.co/providers/nucore-health">Nucore Health</a></li>
+<li><a href="https://glp1prices.co/providers/nuestrarx">NuestraRx</a></li>
+<li><a href="https://glp1prices.co/providers/nutree-clinic">Nutree Clinic</a></li>
+<li><a href="https://glp1prices.co/providers/nuuvim">NuuVim</a></li>
+<li><a href="https://glp1prices.co/providers/nuviarx">NuviaRx</a></li>
+<li><a href="https://glp1prices.co/providers/nuvo-wellness">Nuvo Wellness &amp; Health</a></li>
+<li><a href="https://glp1prices.co/providers/oak">Oak Longevity</a></li>
+<li><a href="https://glp1prices.co/providers/oat-meds">Oat Meds</a></li>
+<li><a href="https://glp1prices.co/providers/obu-health">OBU Health</a></li>
+<li><a href="https://glp1prices.co/providers/oc-medical-wellness">OC Medical Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/omzo">Omzo</a></li>
+<li><a href="https://glp1prices.co/providers/ondra-health">Ondra Health</a></li>
+<li><a href="https://glp1prices.co/providers/optima-tyler">Optima Tyler</a></li>
+<li><a href="https://glp1prices.co/providers/optimize-hp">Optimize Health &amp; Performance</a></li>
+<li><a href="https://glp1prices.co/providers/optimized-health">Optimized Health</a></li>
+<li><a href="https://glp1prices.co/providers/orderlymeds">OrderlyMeds</a></li>
+<li><a href="https://glp1prices.co/providers/oriameds">OriaMeds</a></li>
+<li><a href="https://glp1prices.co/providers/orro-health">ORRO Health</a></li>
+<li><a href="https://glp1prices.co/providers/ourhealthrx">OurHealth Rx</a></li>
+<li><a href="https://glp1prices.co/providers/ourview-health">OurView Health</a></li>
+<li><a href="https://glp1prices.co/providers/ozari">Ozari Health</a></li>
+<li><a href="https://glp1prices.co/providers/padgett-medical">Padgett Medical Center</a></li>
+<li><a href="https://glp1prices.co/providers/pallas-health">Pallas Health</a></li>
+<li><a href="https://glp1prices.co/providers/panterra-health">Panterra Health</a></li>
+<li><a href="https://glp1prices.co/providers/peak-wellness">Peak Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/peaks-curative">Peaks Curative (Peak Now)</a></li>
+<li><a href="https://glp1prices.co/providers/pephaus">PepHaus</a></li>
+<li><a href="https://glp1prices.co/providers/peplux">PEPLUX</a></li>
+<li><a href="https://glp1prices.co/providers/pepscribe">PepScribe</a></li>
+<li><a href="https://glp1prices.co/providers/pepti">Pepti</a></li>
+<li><a href="https://glp1prices.co/providers/petermd">PeterMD</a></li>
+<li><a href="https://glp1prices.co/providers/pharmazee">Pharmazee</a></li>
+<li><a href="https://glp1prices.co/providers/phoenix-np">Phoenix NP</a></li>
+<li><a href="https://glp1prices.co/providers/pillar-health">Pillar Health</a></li>
+<li><a href="https://glp1prices.co/providers/plexusdx">PlexusDx</a></li>
+<li><a href="https://glp1prices.co/providers/plushcare">PlushCare</a></li>
+<li><a href="https://glp1prices.co/providers/polly">Polly (formerly Piper)</a></li>
+<li><a href="https://glp1prices.co/providers/pomegranate-health">Pomegranate Health</a></li>
+<li><a href="https://glp1prices.co/providers/potere-health-md">Potere Health MD</a></li>
+<li><a href="https://glp1prices.co/providers/precision-telemed">Precision Telemed</a></li>
+<li><a href="https://glp1prices.co/providers/premium-health">Premium Health</a></li>
+<li><a href="https://glp1prices.co/providers/prescribedrx">PrescribedRX</a></li>
+<li><a href="https://glp1prices.co/providers/prescriva">Prescriva</a></li>
+<li><a href="https://glp1prices.co/providers/pretty-girls-peptide">Pretty Girls Peptide</a></li>
+<li><a href="https://glp1prices.co/providers/preventivemd">PreventiveMD</a></li>
+<li><a href="https://glp1prices.co/providers/primary-clinic">Primary Clinic</a></li>
+<li><a href="https://glp1prices.co/providers/prime-doctor-rx">Prime Doctor Rx</a></li>
+<li><a href="https://glp1prices.co/providers/primmawellness">Primma Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/primo-health-partners">PRIMO Health Partners</a></li>
+<li><a href="https://glp1prices.co/providers/protocolmd">Protocol MD</a></li>
+<li><a href="https://glp1prices.co/providers/provnrx">ProvnRx</a></li>
+<li><a href="https://glp1prices.co/providers/raeliva">Raeliva</a></li>
+<li><a href="https://glp1prices.co/providers/readyrx">ReadyRx</a></li>
+<li><a href="https://glp1prices.co/providers/reboost">Reboost</a></li>
+<li><a href="https://glp1prices.co/providers/recovery-delivered">Recovery Delivered</a></li>
+<li><a href="https://glp1prices.co/providers/regen-doctors">Regen Doctors</a></li>
+<li><a href="https://glp1prices.co/providers/regenics">Regenics</a></li>
+<li><a href="https://glp1prices.co/providers/rehydra-wellness">Rehydra+ Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/rejuve-meds">Rejuve Meds</a></li>
+<li><a href="https://glp1prices.co/providers/remedy-meds">Remedy Meds</a></li>
+<li><a href="https://glp1prices.co/providers/remedy-well">Remedy Well</a></li>
+<li><a href="https://glp1prices.co/providers/remevi">REMEVi</a></li>
+<li><a href="https://glp1prices.co/providers/remi-meds-review">Remi Meds</a></li>
+<li><a href="https://glp1prices.co/providers/remote-pharmacy">Remote Pharmacy</a></li>
+<li><a href="https://glp1prices.co/providers/renlo-health">Renlo Health</a></li>
+<li><a href="https://glp1prices.co/providers/rese-wellness">Rese Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/restored-wellness">Restored Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/results-wellness">Results Wellness and Weight Loss</a></li>
+<li><a href="https://glp1prices.co/providers/revel-rx">Revel RX</a></li>
+<li><a href="https://glp1prices.co/providers/revive-longevity">Revive Longevity</a></li>
+<li><a href="https://glp1prices.co/providers/revive-meds">Revive Meds</a></li>
+<li><a href="https://glp1prices.co/providers/rewinding-rx">Rewinding RX</a></li>
+<li><a href="https://glp1prices.co/providers/rex-md">Rex MD</a></li>
+<li><a href="https://glp1prices.co/providers/joinrift">Rift</a></li>
+<li><a href="https://glp1prices.co/providers/riovie">Riovie</a></li>
+<li><a href="https://glp1prices.co/providers/rivas-medical">Rivas Medical Weight Loss</a></li>
+<li><a href="https://glp1prices.co/providers/rixa-health">Rixa Health</a></li>
+<li><a href="https://glp1prices.co/providers/ro">Ro</a></li>
+<li><a href="https://glp1prices.co/providers/roenrx">RoenRx</a></li>
+<li><a href="https://glp1prices.co/providers/rolling-wellness">Rolling Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/ronanrx">RonanRx</a></li>
+<li><a href="https://glp1prices.co/providers/row-telehealth">Row Telehealth</a></li>
+<li><a href="https://glp1prices.co/providers/rx-bella">RX Bella</a></li>
+<li><a href="https://glp1prices.co/providers/rx-com">Rx.com</a></li>
+<li><a href="https://glp1prices.co/providers/rxion-health">RxION Health</a></li>
+<li><a href="https://glp1prices.co/providers/rxsaludable">RxSaludable</a></li>
+<li><a href="https://glp1prices.co/providers/rxsaver">RxSaver</a></li>
+<li><a href="https://glp1prices.co/providers/rxspanmd">RxSpan MD</a></li>
+<li><a href="https://glp1prices.co/providers/rylo-health">Rylo Health</a></li>
+<li><a href="https://glp1prices.co/providers/sanctuary-wellness-institute">Sanctuary Wellness Institute</a></li>
+<li><a href="https://glp1prices.co/providers/science-and-co">Science &amp; Co</a></li>
+<li><a href="https://glp1prices.co/providers/sculpt-rx">Sculpt Rx</a></li>
+<li><a href="https://glp1prices.co/providers/semaglutide-online">Semaglutide Online</a></li>
+<li><a href="https://glp1prices.co/providers/sesame">Sesame</a></li>
+<li><a href="https://glp1prices.co/providers/sexymd">SexyMD</a></li>
+<li><a href="https://glp1prices.co/providers/shapein-rx">ShapeIn Rx</a></li>
+<li><a href="https://glp1prices.co/providers/shapely">Shapely</a></li>
+<li><a href="https://glp1prices.co/providers/shed">Shed</a></li>
+<li><a href="https://glp1prices.co/providers/singlecare">SingleCare</a></li>
+<li><a href="https://glp1prices.co/providers/sipra">Sipra</a></li>
+<li><a href="https://glp1prices.co/providers/skinnyrx">SkinnyRx</a></li>
+<li><a href="https://glp1prices.co/providers/skinnyvip">SkinnyVIP</a></li>
+<li><a href="https://glp1prices.co/providers/sliver">Sliver</a></li>
+<li><a href="https://glp1prices.co/providers/snagrx">SnagRx</a></li>
+<li><a href="https://glp1prices.co/providers/society-of-you">Society</a></li>
+<li><a href="https://glp1prices.co/providers/somi-health">Somi Health</a></li>
+<li><a href="https://glp1prices.co/providers/somira-health">Somira Health</a></li>
+<li><a href="https://glp1prices.co/providers/sommar-club">Sommar Club</a></li>
+<li><a href="https://glp1prices.co/providers/southern-body-reform">Southern Body Reform</a></li>
+<li><a href="https://glp1prices.co/providers/southern-vitality">Southern Vitality and Weight Loss</a></li>
+<li><a href="https://glp1prices.co/providers/sprout-health">Sprout Health</a></li>
+<li><a href="https://glp1prices.co/providers/stacklab">StackLab</a></li>
+<li><a href="https://glp1prices.co/providers/stackmd">StackMD</a></li>
+<li><a href="https://glp1prices.co/providers/stavemd">StaveMD</a></li>
+<li><a href="https://glp1prices.co/providers/stone-health">Stone Health</a></li>
+<li><a href="https://glp1prices.co/providers/strida">Strida</a></li>
+<li><a href="https://glp1prices.co/providers/strut-health">Strut Health</a></li>
+<li><a href="https://glp1prices.co/providers/sunlight">Sunlight</a></li>
+<li><a href="https://glp1prices.co/providers/sunset-primary-care">Sunset Primary Care</a></li>
+<li><a href="https://glp1prices.co/providers/superhealthy-rx">SuperHealthy Rx</a></li>
+<li><a href="https://glp1prices.co/providers/surfbound-health">Surfbound Health</a></li>
+<li><a href="https://glp1prices.co/providers/surna-health">Surna Health</a></li>
+<li><a href="https://glp1prices.co/providers/suros-rx">Suros Rx</a></li>
+<li><a href="https://glp1prices.co/providers/surpassmd">SurpassMD</a></li>
+<li><a href="https://glp1prices.co/providers/synergenx">SynergenX</a></li>
+<li><a href="https://glp1prices.co/providers/system-labs">System Labs</a></li>
+<li><a href="https://glp1prices.co/providers/t-time">T·TIME</a></li>
+<li><a href="https://glp1prices.co/providers/t2d-com">T2D.com</a></li>
+<li><a href="https://glp1prices.co/providers/tablet-health">Tablet Health</a></li>
+<li><a href="https://glp1prices.co/providers/teleclinic">TeleClinic</a></li>
+<li><a href="https://glp1prices.co/providers/teledocs360">TeleDocs360</a></li>
+<li><a href="https://glp1prices.co/providers/telehealth-fx">Telehealth FX</a></li>
+<li><a href="https://glp1prices.co/providers/telepep">TelePep</a></li>
+<li><a href="https://glp1prices.co/providers/telezen-md">Telezen MD</a></li>
+<li><a href="https://glp1prices.co/providers/telmdcare">TelMDCare</a></li>
+<li><a href="https://glp1prices.co/providers/telos-rx">Telos Rx</a></li>
+<li><a href="https://glp1prices.co/providers/temi">Temi</a></li>
+<li><a href="https://glp1prices.co/providers/testdepot">TestDepot</a></li>
+<li><a href="https://glp1prices.co/providers/the-edit">The Edit</a></li>
+<li><a href="https://glp1prices.co/providers/theprotocole">The Protocole</a></li>
+<li><a href="https://glp1prices.co/providers/the-wellness-company">The Wellness Company</a></li>
+<li><a href="https://glp1prices.co/providers/thrivelab">Thrivelab</a></li>
+<li><a href="https://glp1prices.co/providers/tides-health">Tides Health</a></li>
+<li><a href="https://glp1prices.co/providers/tirzepatide-medics">Tirzepatide Medics</a></li>
+<li><a href="https://glp1prices.co/providers/tmates">TMates</a></li>
+<li><a href="https://glp1prices.co/providers/tom-weight-loss">TOM Weight Loss</a></li>
+<li><a href="https://glp1prices.co/providers/tomorrow">Tomorrow</a></li>
+<li><a href="https://glp1prices.co/providers/tomorrowsrx">TomorrowsRx</a></li>
+<li><a href="https://glp1prices.co/providers/tonik-wellness">Tonik Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/transparent-meds">Transparent Meds</a></li>
+<li><a href="https://glp1prices.co/providers/trava-health">Trava Health</a></li>
+<li><a href="https://glp1prices.co/providers/trellis-vitality">Trellis Vitality</a></li>
+<li><a href="https://glp1prices.co/providers/trillium-meds">Trillium Meds</a></li>
+<li><a href="https://glp1prices.co/providers/trimi">Trimi</a></li>
+<li><a href="https://glp1prices.co/providers/trimrx">TrimRx</a></li>
+<li><a href="https://glp1prices.co/providers/trt-kingdom">TRT Kingdom</a></li>
+<li><a href="https://glp1prices.co/providers/trt-nation">TRT Nation</a></li>
+<li><a href="https://glp1prices.co/providers/truelio">True L.I.O.</a></li>
+<li><a href="https://glp1prices.co/providers/trueme">TrueMe</a></li>
+<li><a href="https://glp1prices.co/providers/truforma-health">TruForma Health</a></li>
+<li><a href="https://glp1prices.co/providers/trumprx">TrumpRx</a></li>
+<li><a href="https://glp1prices.co/providers/try-nova">Try Nova</a></li>
+<li><a href="https://glp1prices.co/providers/trym-health">TRYM Health</a></li>
+<li><a href="https://glp1prices.co/providers/tryozi">Tryozi</a></li>
+<li><a href="https://glp1prices.co/providers/tummalahealth">Tummala Health</a></li>
+<li><a href="https://glp1prices.co/providers/tuyo-health">Tuyo Health</a></li>
+<li><a href="https://glp1prices.co/providers/urwayhealth">UrWay Health</a></li>
+<li><a href="https://glp1prices.co/providers/vaylen">Vaylen Health</a></li>
+<li><a href="https://glp1prices.co/providers/getvelarx">Vela Rx</a></li>
+<li><a href="https://glp1prices.co/providers/verge">Verge</a></li>
+<li><a href="https://glp1prices.co/providers/vevamd">VevaMD</a></li>
+<li><a href="https://glp1prices.co/providers/vevarx">VEVArx</a></li>
+<li><a href="https://glp1prices.co/providers/vigoremd">VigoréMD</a></li>
+<li><a href="https://glp1prices.co/providers/villas-health">Villas Health</a></li>
+<li><a href="https://glp1prices.co/providers/virgo-meds">Virgo-Meds</a></li>
+<li><a href="https://glp1prices.co/providers/virtualcare2go">VirtualCare2Go</a></li>
+<li><a href="https://glp1prices.co/providers/vita-bella">Vita Bella Health</a></li>
+<li><a href="https://glp1prices.co/providers/vitafusions-iv">VitaFusions IV</a></li>
+<li><a href="https://glp1prices.co/providers/vital-step">Vital Step</a></li>
+<li><a href="https://glp1prices.co/providers/vitalcore-health">VitalCore Health</a></li>
+<li><a href="https://glp1prices.co/providers/vitals-vault">Vitals Vault</a></li>
+<li><a href="https://glp1prices.co/providers/vitara-rx">Vitara</a></li>
+<li><a href="https://glp1prices.co/providers/vitastir">Vitastir</a></li>
+<li><a href="https://glp1prices.co/providers/vitavin-health">Vitavin Health</a></li>
+<li><a href="https://glp1prices.co/providers/viv-rx">VIV RX</a></li>
+<li><a href="https://glp1prices.co/providers/vivo-clinic">Vivo Clinic</a></li>
+<li><a href="https://glp1prices.co/providers/voxy">Voxy Health</a></li>
+<li><a href="https://glp1prices.co/providers/voyocare">VoyoCare</a></li>
+<li><a href="https://glp1prices.co/providers/vyora-wellness">Vyora Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/vyta">Vyta</a></li>
+<li><a href="https://glp1prices.co/providers/vytora-health">Vytora Health</a></li>
+<li><a href="https://glp1prices.co/providers/weightcare">WeightCare</a></li>
+<li><a href="https://glp1prices.co/providers/weightlessrx">WeightlessRx</a></li>
+<li><a href="https://glp1prices.co/providers/weightrx">WeightRx</a></li>
+<li><a href="https://glp1prices.co/providers/weightwatchers">WeightWatchers</a></li>
+<li><a href="https://glp1prices.co/providers/wellis">Wellis</a></li>
+<li><a href="https://glp1prices.co/providers/wellmedr">Wellmedr</a></li>
+<li><a href="https://glp1prices.co/providers/wellness-institute-rx">Wellness Institute Rx</a></li>
+<li><a href="https://glp1prices.co/providers/wellorithm">Wellorithm</a></li>
+<li><a href="https://glp1prices.co/providers/wellrx">WellRx</a></li>
+<li><a href="https://glp1prices.co/providers/wellya">Wellya</a></li>
+<li><a href="https://glp1prices.co/providers/welm-health">Welm Health</a></li>
+<li><a href="https://glp1prices.co/providers/wepeptiderx">WePeptideRx</a></li>
+<li><a href="https://glp1prices.co/providers/vitaminshoppe">Whole Health Rx by Vitamin Shoppe</a></li>
+<li><a href="https://glp1prices.co/providers/wholesome-clinic">Wholesome Clinic</a></li>
+<li><a href="https://glp1prices.co/providers/startwillow">Willow</a></li>
+<li><a href="https://glp1prices.co/providers/wisp">Wisp</a></li>
+<li><a href="https://glp1prices.co/providers/xmd-wellness">XMD Wellness</a></li>
+<li><a href="https://glp1prices.co/providers/yes-clinic">Yes Clinic</a></li>
+<li><a href="https://glp1prices.co/providers/you-and-me">You + Me</a></li>
+<li><a href="https://glp1prices.co/providers/you4youhealth">You4You Health</a></li>
+<li><a href="https://glp1prices.co/providers/yourinfinityhealth">Your Infinity Health</a></li>
+<li><a href="https://glp1prices.co/providers/yourera">yourEra</a></li>
+<li><a href="https://glp1prices.co/providers/yourhealthrx">YourHealthRx</a></li>
+<li><a href="https://glp1prices.co/providers/yourx-health">YOURx Health</a></li>
+<li><a href="https://glp1prices.co/providers/youth-and-soul">Youth&amp;Soul</a></li>
+<li><a href="https://glp1prices.co/providers/yucca-health">Yucca Health</a></li>
+<li><a href="https://glp1prices.co/providers/zappy-health">Zappy Health</a></li>
+<li><a href="https://glp1prices.co/providers/zealthy">Zealthy</a></li>
+<li><a href="https://glp1prices.co/providers/zenbody">Zenbody</a></li>
+<li><a href="https://glp1prices.co/providers/zepym-health">Zepym Health</a></li>
+<li><a href="https://glp1prices.co/providers/zera-health">Zera Health</a></li>
+<li><a href="https://glp1prices.co/providers/zeuss">Zeuss</a></li>
+<li><a href="https://glp1prices.co/providers/zevay">Zevay</a></li>
+<li><a href="https://glp1prices.co/providers/ziphealth">ZipHealth</a></li>
+<li><a href="https://glp1prices.co/providers/joinzoya">Zoya</a></li>
+<li><a href="https://glp1prices.co/providers/zyndio">ZYNDIO</a></li>
+<li><a href="https://glp1prices.co/providers/zyp-medical">ZYP Medical</a></li>
 </ul>
-<p><small>Not medical advice. Compounded semaglutide and compounded tirzepatide are prepared by pharmacies for individual patients and are not FDA-approved. Methodology: <a href="https://glp1prices.co/methodology">https://glp1prices.co/methodology</a>.</small></p>
+<h2>Where the figures come from</h2>
+<p><a href="https://glp1prices.co/">GLP1Prices.co</a> reads each price on the provider's own page and dates it; a price not read again within 21 days leaves the index. <a href="https://glp1prices.co/methodology">How the index is made</a>. This edition was written from it on December 22, 2026 and is free to reuse under CC BY 4.0 with a link to GLP1Prices.co. Files: <a href="https://glp1prices.co/data">CSV and JSON</a>, <a href="https://github.com/founden-bot/glp1-price-index">repository</a>.</p>
+<p class="note">Compounded tirzepatide and compounded semaglutide are prepared by pharmacies for individual patients. They are not FDA-approved, and this page does not compare their effect with a brand-name medicine. Nothing here is medical advice.</p>
 </body>
 </html>
