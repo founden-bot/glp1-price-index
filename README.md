@@ -78,7 +78,6 @@ License: CC BY 4.0. Compounded tirzepatide and semaglutide are not FDA-approved.
 - **[Verified Promo Codes & December 2026 Deals](PROMO-CODES-DECEMBER-2026.md)**: live provider-printed promo codes and seasonal cash offers beside ongoing rates ([live page](https://glp1prices.co/prices/deals))
 - **[Brand-Name vs Compounded Cash Prices (December 2026)](BRAND-VS-COMPOUNDED-2026.md)**: Wegovy pill, Zepbound vials, Mounjaro, Ozempic beside compounded tirzepatide and semaglutide ([live comparisons](https://glp1prices.co/tirzepatide-vs-semaglutide))
 - **Official MCP Registry:** `co.glp1prices/glp1-price-index`
-- **Apify Store:** [`glp1prices-co/glp1-price-lookup`](https://apify.com/glp1prices-co/glp1-price-lookup), the index by weekly dose as an Apify Actor, for schedules, integrations and agents that run on Apify
 
 ## December 2026 US cash price snapshot
 
@@ -227,17 +226,6 @@ Paste one line and your readers see today's lowest prices, updated daily. The li
 
 Lists: `index` (the index at a glance), `compounded-tirzepatide`, `compounded-semaglutide`, `zepbound`, `wegovy`, `mounjaro`, `ozempic`. Settings: `source` (your site's name, so visits you send count as yours), `rows` (1 to 10), `theme` (`light`, `dark` or `auto`). More at [glp1prices.co/developers](https://glp1prices.co/developers).
 
-## Run it on Apify
-
-The Actor [GLP-1 Prices by Dose](https://apify.com/glp1prices-co/glp1-price-lookup) returns the index as an Apify dataset (CSV, Excel, JSON): every provider's price for compounded tirzepatide or semaglutide at each weekly dose, or a full current list including the brands, with cost per 30 days, per weekly injection and per mg, the source page and the day it was read. It suits a schedule that keeps a price sheet current, a Make, Zapier or n8n flow, or an agent that calls Apify Actors through Apify's MCP server. Apify charges $3 per 1,000 price rows; prices that cannot be put on a 30-day basis come free.
-
-```json
-{ "view": "by_dose", "medicines": ["tirzepatide"], "doses": ["5"], "maxRows": 50 }
-```
-
-Ready-made inputs: [tirzepatide 5 mg](https://apify.com/glp1prices-co/glp1-price-lookup/examples/tirzepatide-5-mg-price), [tirzepatide cost per mg](https://apify.com/glp1prices-co/glp1-price-lookup/examples/tirzepatide-cost-per-mg), [semaglutide 1 mg](https://apify.com/glp1prices-co/glp1-price-lookup/examples/semaglutide-1-mg-price), [cheapest compounded tirzepatide](https://apify.com/glp1prices-co/glp1-price-lookup/examples/cheapest-compounded-tirzepatide), [brand-name cash prices](https://apify.com/glp1prices-co/glp1-price-lookup/examples/brand-name-glp1-cash-prices).
-
-
 ## 2027 Insurance Coverage Cutoffs and Cash-Pay Switch
 
 See [COVERAGE-2027.md](COVERAGE-2027.md) for the verified 71-plan table of 2027 US weight-loss GLP-1 coverage decisions (with primary payer quotes and live cash-pay clinic comparisons): [2027 Coverage Hub](https://glp1prices.co/coverage), [CVS Caremark](https://glp1prices.co/coverage/cvs-caremark), [Express Scripts](https://glp1prices.co/coverage/express-scripts), [UnitedHealthcare](https://glp1prices.co/coverage/unitedhealthcare), [Aetna](https://glp1prices.co/coverage/aetna), [Cigna](https://glp1prices.co/coverage/cigna), [Medicare](https://glp1prices.co/coverage/medicare), [California Medi-Cal](https://glp1prices.co/coverage/medicaid-ca), [North Carolina Medicaid](https://glp1prices.co/coverage/medicaid-nc), [BCBS Texas](https://glp1prices.co/coverage/bcbs-texas), and [CalPERS](https://glp1prices.co/coverage/calpers).
@@ -326,4 +314,3 @@ Every state page below verifies provider-stated telehealth licensing and separat
 - **50-State + DC Telehealth Directory & Endpoint Map:** https://zenodo.org/records/25138758 (`10.5281/zenodo.25138758`)
 - **US vs Canada GLP-1 Cash Price Index:** https://zenodo.org/records/25139177 (`10.5281/zenodo.25139177`) | [Markdown Table](US-VS-CANADA-GLP1-PRICES-DEC-2026.md)
 - **Official MCP Registry v1.4.0:** https://registry.modelcontextprotocol.io/v0.1/servers/co.glp1prices%2Fglp1-price-index/versions/1.4.0
-- **Apify Store Public Actors:** [HSA/FSA Lookup](https://apify.com/glp1prices-co/us-glp1-hsa-fsa-clinic-lookup), [Brand Vials vs Telehealth](https://apify.com/glp1prices-co/us-glp1-brand-vials-vs-telehealth-prices), [Deals & No-Membership](https://apify.com/glp1prices-co/us-glp1-no-membership-and-deals-lookup), [50-State Clinic Matcher](https://apify.com/glp1prices-co/us-glp1-50-state-clinic-matcher)
