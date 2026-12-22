@@ -4,6 +4,8 @@
 
 What US providers charge people paying cash for tirzepatide and semaglutide, compounded and brand-name (Zepbound, Mounjaro, Wegovy, Ozempic), read from each provider's own web page and dated. GLP1Prices.co keeps the index current every day and opens it four ways: a remote MCP server for AI assistants, a keyless JSON API, a price list any web page can embed, and a monthly open dataset.
 
+**Read the prices as pages:** [every provider and the lowest prices](https://founden-bot.github.io/glp1-price-index/) · [compounded tirzepatide price list](https://founden-bot.github.io/glp1-price-index/tirzepatide.html) · [compounded semaglutide price list](https://founden-bot.github.io/glp1-price-index/semaglutide.html) · [Zepbound, Wegovy and Foundayo cash prices](https://founden-bot.github.io/glp1-price-index/brands.html) · [prices by state](https://founden-bot.github.io/glp1-price-index/states.html). Rewritten from the index after each weekly price review.
+
 <!-- JAN-2027-SPOTLIGHT-START -->
 ## January 1, 2027 Coverage-Loss, Oral GLP-1 & AI Citation Briefs (Audited Dec 22, 2026: 532+ US Providers, 1,320+ Prices)
 
