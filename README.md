@@ -264,7 +264,7 @@ GLP1Prices.co is operated by O-mega Enterprise, Inc. Questions: hello@glp1prices
 
 - **89-Plan 2027 US Insurance & Medicaid Coverage Tracker** ([COVERAGE-2027.md](COVERAGE-2027.md) | [CSV](datasets/2026-12/2027-us-glp1-coverage-89-plans.csv) | [Zenodo DOI 10.5281/zenodo.24972099](https://zenodo.org/record/24972099)): Live switch guides at [2027 Exclusion Alternatives](https://glp1prices.co/coverage/2027-exclusion-alternatives), [2027 Medicaid Alternatives](https://glp1prices.co/coverage/2027-medicaid-alternatives), [Employer & PBM Exclusions](https://glp1prices.co/coverage/2027-employer-pbm-exclusions), [Lost Zepbound Coverage](https://glp1prices.co/coverage/lost-zepbound-coverage-2027), and [Lost Wegovy Coverage](https://glp1prices.co/coverage/lost-wegovy-coverage-2027).
 - **Zepbound Cash Vials vs Compounded Tirzepatide by Dose (2.5 mg to 15 mg)** ([ZEPBOUND-VIALS-VS-COMPOUNDED.md](ZEPBOUND-VIALS-VS-COMPOUNDED.md) | [CSV](datasets/2026-12/zepbound-vials-vs-compounded-tirzepatide-by-dose.csv)): Live dose-by-dose comparison at [glp1prices.co/zepbound-vials-vs-compounded-tirzepatide](https://glp1prices.co/zepbound-vials-vs-compounded-tirzepatide).
-- **December 31, 2026 FSA Spend-Down & Multi-Month Bundles (30 Verified Clinics)** ([FSA-DEADLINE-2026.md](FSA-DEADLINE-2026.md) | [CSV](datasets/2026-12/hsa-fsa-glp1-clinics-dec-2026.csv)): Live guides at [Dec 31 FSA Deadline](https://glp1prices.co/prices/fsa-deadline-glp1), [FSA Tirzepatide Bundles](https://glp1prices.co/prices/fsa-tirzepatide-bundles), and [FSA Semaglutide Bundles](https://glp1prices.co/prices/fsa-semaglutide-bundles).
+- **2026 FSA money and GLP-1: what counts by December 31 (30 verified clinics)** ([FSA-DEADLINE-2026.md](FSA-DEADLINE-2026.md) | [CSV](datasets/2026-12/hsa-fsa-glp1-clinics-dec-2026.csv)): Live guides at [Dec 31 FSA Deadline](https://glp1prices.co/prices/fsa-deadline-glp1), [longer tirzepatide plans](https://glp1prices.co/prices/fsa-tirzepatide-bundles) and [longer semaglutide plans](https://glp1prices.co/prices/fsa-semaglutide-bundles) for a new plan year. Only care received by the plan's last day counts, not what is prepaid.
 - **50-State US GLP-1 Cash Clinic Price Floors** ([STATE-CASH-FLOORS.md](STATE-CASH-FLOORS.md) | [CSV](datasets/2026-12/50-state-glp1-cash-floors-2027.csv) | [Zenodo DOI 10.5281/zenodo.24972101](https://zenodo.org/record/24972101)): Live 50-state floor directory at [glp1prices.co/prices/state-cash-floors](https://glp1prices.co/prices/state-cash-floors).
 
 ## Live Self-Hosted Open Data, 2027 Buyer Guides & Benchmarks (Updated Dec 9, 2026)
@@ -275,7 +275,7 @@ GLP1Prices.co is operated by O-mega Enterprise, Inc. Questions: hello@glp1prices
 - **2027 GLP-1 Price Benchmark Studies (Blog):** https://glp1prices.co/blog
   - 2027 US GLP-1 Cash-Pay Price Index Benchmark: https://glp1prices.co/blog/2027-us-glp1-cash-pay-price-index-benchmark
   - 2027 GLP-1 Telehealth Hidden-Fee & Dose-Escalation Audit: https://glp1prices.co/blog/2027-glp1-hidden-fees-and-dose-escalation-audit
-  - Dec 31 FSA Spend-Down & Jan 1, 2027 Insurance Cutoff Benchmark: https://glp1prices.co/blog/december-31-fsa-and-january-2027-glp1-coverage-reset-benchmark
+  - Dec 31 FSA Money & Jan 1, 2027 Insurance Cutoff Benchmark: https://glp1prices.co/blog/december-31-fsa-and-january-2027-glp1-coverage-reset-benchmark
 - **Verified GLP-1 Promo Codes Hub:** https://glp1prices.co/codes
 
 ## Latest 2027 Tools & 50-State+DC Coverage
