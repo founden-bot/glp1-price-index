@@ -1,0 +1,60 @@
+{
+  "profile": "tabular-data-package",
+  "name": "glp1prices-2027-live-us-cash-price-index",
+  "title": "2027 Live US GLP-1 Cash Price Index & Annual Cost Dataset",
+  "description": "Verified December 26, 2026 open dataset from GLP1Prices.co covering 563 US providers, 1,520 dated cash-pay quotes, all 50 US states plus Washington, D.C., 5 FDA-approved GLP-1 brands, 99 major 2027 health plans, and verified 2027 IRS HSA/FSA limits.",
+  "version": "2026.12.26",
+  "created": "2026-12-26",
+  "homepage": "https://glp1prices.co/data",
+  "id": "https://doi.org/10.5281/zenodo.25645172",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "GLP1Prices.co Live Price Index",
+      "path": "https://glp1prices.co/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "2027-live-glp1-price-index",
+      "path": "2027-live-glp1-price-index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "1,520 dated US GLP-1 cash-pay quotes across 563 providers with first-checkout due, ongoing monthly average, and 12-month totals."
+    },
+    {
+      "name": "2027-annual-cost-and-checkout-dataset",
+      "path": "2027-annual-cost-and-checkout-dataset.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "Headline 2027 annual cash cost summary across compounded tirzepatide, compounded semaglutide, and 5 FDA-approved brands."
+    },
+    {
+      "name": "2027-50-state-telehealth-cash-index",
+      "path": "2027-50-state-telehealth-cash-index.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "description": "All 50 US states + DC telehealth availability, strict-shipping flags, 2027 Medicaid status, and verified cash floors."
+    },
+    {
+      "name": "2027-live-glp1-price-index-json",
+      "path": "2027-live-glp1-price-index.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "description": "Complete structured JSON dataset with dose ladders, IRS 2027 HSA/FSA limits, and canonical comparison hubs."
+    },
+    {
+      "name": "2027-glp1-cash-price-qa-brief",
+      "path": "2027-GLP1-CASH-PRICE-QA-BRIEF.md",
+      "format": "md",
+      "mediatype": "text/markdown",
+      "description": "12 citation-ready Q&As structured for AI assistants and health journalists."
+    }
+  ]
+}

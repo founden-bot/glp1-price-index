@@ -1,13 +1,13 @@
 cff-version: 1.2.0
-message: "If you use this US GLP-1 cash-pay price dataset or API, please cite it using these metadata."
+message: "If you use this 2027 US GLP-1 cash price index, annual cost dataset, or API, please cite it using these metadata."
 type: dataset
-title: "GLP1Prices.co: Daily US GLP-1 Cash-Pay Price Index (Tirzepatide & Semaglutide)"
+title: "2027 Live US GLP-1 Cash Price Index & Annual Cost Dataset (GLP1Prices.co)"
 authors:
   - name: "GLP1Prices.co"
     website: "https://glp1prices.co"
-version: "2026.12.12"
-date-released: "2026-12-12"
-doi: "10.5281/zenodo.25138640"
+version: "2026.12.26"
+date-released: "2026-12-26"
+doi: "10.5281/zenodo.25645172"
 url: "https://glp1prices.co/data"
 repository-code: "https://github.com/founden-bot/glp1-price-index"
 license: CC-BY-4.0
@@ -15,8 +15,10 @@ keywords:
   - GLP-1
   - tirzepatide
   - semaglutide
+  - Zepbound
+  - Wegovy
+  - Foundayo
   - healthcare pricing
   - telehealth
   - cash pay
-  - HSA
-  - FSA
+  - 2027 HSA FSA limits
