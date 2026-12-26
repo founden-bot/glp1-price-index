@@ -6,6 +6,19 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 
 **Read the prices as pages:** [every provider and the lowest prices](https://founden-bot.github.io/glp1-price-index/) · [compounded tirzepatide price list](https://founden-bot.github.io/glp1-price-index/tirzepatide.html) · [compounded semaglutide price list](https://founden-bot.github.io/glp1-price-index/semaglutide.html) · [Zepbound, Wegovy and Foundayo cash prices](https://founden-bot.github.io/glp1-price-index/brands.html) · [prices by state](https://founden-bot.github.io/glp1-price-index/states.html). Rewritten from the index after each weekly price review.
 
+
+## Machine-Readable Provider & AI-Shopping Catalogue Feeds (CC BY 4.0)
+
+Zero-parameter structured provider and price catalogue feeds built for price aggregators, benefits tools, and AI-shopping assistants (CC BY 4.0, updated daily from live provider pages; compounded medicines are not FDA-approved):
+
+| Feed | Live Endpoint | GitHub Mirror | What It Contains |
+| --- | --- | --- | --- |
+| **Provider & Plan Catalogue (JSON)** | `https://glp1prices.co/feeds/providers.json` (and `/api/v1/catalog`) | [`feeds/providers.json`](feeds/providers.json) | 495 US providers and 1,286 dated offers with first-month checkout, ongoing monthly cost, annual total, membership fee status, HSA/FSA verification, and state coverage |
+| **Streaming Offers (NDJSON)** | `https://glp1prices.co/feeds/catalog.ndjson` | Live streaming | Newline-delimited JSON (one verified GLP-1 cash-pay offer per line) for AI shopping ingest and RAG pipelines |
+| **Shopping Product Feed (XML)** | `https://glp1prices.co/feeds/shopping.xml` | [`feeds/shopping.xml`](feeds/shopping.xml) | RSS 2.0 + Google Merchant (`xmlns:g`) XML product catalogue feed |
+| **2027 HSA/FSA Catalogue (JSON & CSV)** | `https://glp1prices.co/feeds/hsa-fsa-2027.json` & `.csv` | [`feeds/hsa-fsa-2027.json`](feeds/hsa-fsa-2027.json) | Official 2027 IRS HSA ($4,500/$9,000) and Health FSA ($3,500) limits plus verified HSA/FSA-accepting clinics |
+| **MCP Tool** | `https://glp1prices.co/api/mcp` (`get_glp1_provider_catalog`) | Streamable HTTP | Direct keyless MCP tool with optional `medication`, `state`, `hsa_fsa`, `no_membership`, `flat_rate`, and `cancel_anytime` filters |
+
 <!-- LIVE-2027-INDEX-START -->
 ## 2027 Live US GLP-1 Cash Price Index & Annual Cost Dataset (Verified Dec 26, 2026)
 
