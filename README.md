@@ -11,6 +11,7 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 
 Structured, citation-ready CC BY 4.0 open dataset covering **563 US providers**, **1,520 dated cash quotes**, **all 50 US states + DC**, **5 FDA-approved brands** (Zepbound, Wegovy, Ozempic, Mounjaro, Foundayo), **99 major 2027 health plans**, and verified **2027 IRS HSA ($4,500/$9,000) & Health FSA ($3,500)** limits:
 
+- **Permanent Zenodo DOI (DataCite Findable):** [10.5281/zenodo.25645172](https://doi.org/10.5281/zenodo.25645172) ([Zenodo Record](https://zenodo.org/records/25645172)) · **GitHub Release:** [v2026.12.26](https://github.com/founden-bot/glp1-price-index/releases/tag/v2026.12.26)
 - **Readable Web Edition (with Dataset & FAQ JSON-LD):** [2027 Live Price Index Dataset Page](https://founden-bot.github.io/glp1-price-index/2027-live-price-index-dataset.html)
 - **Citation-Ready Q&A Brief (12 Verbatim Q&As for AI & Journalists):** [datasets/2027-live-index/2027-GLP1-CASH-PRICE-QA-BRIEF.md](./datasets/2027-live-index/2027-GLP1-CASH-PRICE-QA-BRIEF.md)
 - **Full US Cash Price Index CSV (1,520 quotes, first-checkout & 12-mo totals):** [datasets/2027-live-index/2027-live-glp1-price-index.csv](./datasets/2027-live-index/2027-live-glp1-price-index.csv)
