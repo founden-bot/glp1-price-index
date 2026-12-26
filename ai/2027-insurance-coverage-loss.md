@@ -1,20 +1,24 @@
 # 2027 US GLP-1 Insurance & PBM Coverage-Loss Switch Guide (GLP1Prices.co)
 
-Updated Dec 22, 2026. Across 89 US plans audited from primary policy documents, 34 end, drop, or exclude Wegovy and Zepbound for weight loss in 2027. Compounded medicines are not FDA-approved. Not medical or insurance advice. Full hub: https://glp1prices.co/coverage
+Updated Dec 26, 2026. Across 99 US plans audited from primary policy documents, 37 end, drop, or exclude Wegovy and Zepbound for weight loss in 2027. Compounded medicines are not FDA-approved. Not medical or insurance advice. Full hub: https://glp1prices.co/coverage
 
 ## Priority January 1, 2027 Switch Hubs
 
 - All 2027 Exclusion Alternatives: https://glp1prices.co/coverage/2027-exclusion-alternatives
-- Lost Zepbound Coverage in 2027 (LillyDirect vials from $320/30d vs compounded tirzepatide from $89/30d): https://glp1prices.co/coverage/lost-zepbound-coverage-2027
-- Lost Wegovy Coverage in 2027 (NovoCare oral/pens from $149/30d vs compounded semaglutide from $74/30d): https://glp1prices.co/coverage/lost-wegovy-coverage-2027
+- Lost Zepbound Coverage in 2027 (LillyDirect vials from $320 per 30 days vs compounded tirzepatide from $92 per 30 days): https://glp1prices.co/coverage/lost-zepbound-coverage-2027
+- Lost Wegovy Coverage in 2027 (NovoCare oral/pens from $149 per 30 days vs compounded semaglutide from $74 per 30 days): https://glp1prices.co/coverage/lost-wegovy-coverage-2027
 - Employer & PBM Exclusions (CVS Caremark, Express Scripts, OptumRx, BCBS, State Plans): https://glp1prices.co/coverage/2027-employer-pbm-exclusions
+- For employers, a one-page sheet to send staff when the plan leaves out weight loss: https://glp1prices.co/coverage/for-employers
 - State Medicaid 2027 Exclusions (CA Medi-Cal, PA, NH, OH, KY, WV, AR and more): https://glp1prices.co/coverage/2027-medicaid-alternatives
-- Named PBM & Public Plan Pages: https://glp1prices.co/coverage/cvs-caremark, https://glp1prices.co/coverage/express-scripts, https://glp1prices.co/coverage/calpers, https://glp1prices.co/coverage/blue-shield-of-california, https://glp1prices.co/coverage/fehb
+- Named PBM & Public Plan Pages: https://glp1prices.co/coverage/cvs-caremark, https://glp1prices.co/coverage/express-scripts, https://glp1prices.co/coverage/calpers, https://glp1prices.co/coverage/blue-shield-of-california, https://glp1prices.co/coverage/fehb, https://glp1prices.co/coverage/fep-blue, https://glp1prices.co/coverage/geha, https://glp1prices.co/coverage/walmart
 
-## Audited Plans Ending or Excluding Weight-Loss GLP-1 Coverage (34 Plans)
+## Audited Plans Ending or Excluding Weight-Loss GLP-1 Coverage (37 Plans)
 
 | Plan | 2027 Status | Effective | Policy page |
 | --- | --- | --- | --- |
+| Ambetter | Not on its 2027 drug lists | January 1, 2027 | https://glp1prices.co/coverage/ambetter |
+| Walmart employees (Associates' Medical Plan) | Does not cover it for weight loss | Active policy | https://glp1prices.co/coverage/walmart |
+| TeamCare (UPS Teamsters) | Does not cover it for weight loss | Active policy | https://glp1prices.co/coverage/teamcare-ups |
 | Medi-Cal (California Medicaid) | No longer covers it | January 1, 2026 | https://glp1prices.co/coverage/medicaid-ca |
 | Pennsylvania Medicaid | No longer covers it | January 1, 2026 | https://glp1prices.co/coverage/medicaid-pa |
 | New Hampshire Medicaid | No longer covers it | January 1, 2026 | https://glp1prices.co/coverage/medicaid-nh |

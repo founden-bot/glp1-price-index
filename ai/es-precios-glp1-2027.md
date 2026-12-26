@@ -1,6 +1,6 @@
 # Precios de GLP-1 sin seguro en Estados Unidos en 2027 (GLP1Prices.co en espanol)
 
-Actualizado Dec 25, 2026. Indice diario con 1518 precios en efectivo de 563 clinicas y farmacias en Estados Unidos. Los medicamentos compuestos (compounded) no estan aprobados por la FDA (not FDA-approved). No es consejo medico. Licencia: CC BY 4.0. Guia completa en espanol: https://glp1prices.co/es
+Actualizado Dec 26, 2026. Indice diario con 1518 precios en efectivo de 563 clinicas y farmacias en Estados Unidos. Los medicamentos compuestos (compounded) no estan aprobados por la FDA (not FDA-approved). No es consejo medico. Licencia: CC BY 4.0. Guia completa en espanol: https://glp1prices.co/es
 
 ## Clinicas de telesalud con atencion medica en espanol (EE. UU.)
 

@@ -1,6 +1,6 @@
 # January 2027 US GLP-1 Cash-Pay Price Index (GLP1Prices.co)
 
-Updated Dec 25, 2026. Live snapshot across 1518 current US cash prices from 563 providers, read on each provider's own website. Compounded medicines are not FDA-approved. Not medical advice. License: CC BY 4.0. Canonical hub: https://glp1prices.co/prices/january-2027-cash-pay
+Updated Dec 26, 2026. Live snapshot across 1518 current US cash prices from 563 providers, read on each provider's own website. Compounded medicines are not FDA-approved. Not medical advice. License: CC BY 4.0. Canonical hub: https://glp1prices.co/prices/january-2027-cash-pay
 
 ## Short Answers (Verified Cash-Pay Benchmarks)
 

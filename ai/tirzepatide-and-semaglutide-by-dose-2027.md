@@ -1,6 +1,6 @@
 # 2027 Compounded Tirzepatide & Semaglutide Prices by Weekly Dose (GLP1Prices.co)
 
-Updated Dec 25, 2026. Live US cash-pay prices per weekly strength, read from each clinic's own site. Many clinics advertise a low starter price and raise monthly charges by $100 to $250 at higher doses, while flat-rate clinics keep one price through the top dose. Compounded medicines are not FDA-approved. Not medical advice. License: CC BY 4.0.
+Updated Dec 26, 2026. Live US cash-pay prices per weekly strength, read from each clinic's own site. Many clinics advertise a low starter price and raise monthly charges by $100 to $250 at higher doses, while flat-rate clinics keep one price through the top dose. Compounded medicines are not FDA-approved. Not medical advice. License: CC BY 4.0.
 
 ## Compounded Tirzepatide Cash Prices by Weekly Dose (https://glp1prices.co/tirzepatide)
 

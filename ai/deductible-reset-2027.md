@@ -1,6 +1,6 @@
 # January 1, 2027 GLP-1 Insurance Denial, Deductible Reset & HSA/FSA Calculator Guide (GLP1Prices.co)
 
-Updated Dec 25, 2026. When US health plans exclude weight-loss GLP-1s or reset annual deductibles to $0 on January 1, 2027, patients can be quoted $900 to $1,350 a month at CVS, Walgreens, Costco, or Walmart. Compounded alternatives are not FDA-approved. Not medical or insurance advice. License: CC BY 4.0.
+Updated Dec 26, 2026. When US health plans exclude weight-loss GLP-1s or reset annual deductibles to $0 on January 1, 2027, patients can be quoted $900 to $1,350 a month at CVS, Walgreens, Costco, or Walmart. Compounded alternatives are not FDA-approved. Not medical or insurance advice. License: CC BY 4.0.
 
 ## Interactive 2027 Calculators
 
