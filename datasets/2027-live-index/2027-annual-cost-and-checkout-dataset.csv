@@ -1,0 +1,10 @@
+segment,medication,category,providers_tracked,quotes_tracked,lowest_provider,lowest_advertised_terms,first_checkout_due_usd,ongoing_monthly_usd,annual_total_usd,market_median_monthly_usd,market_median_annual_usd,checked_on,canonical_hub_url
+"Compounded tirzepatide (lowest overall, with membership)",tirzepatide,compounded (not FDA-approved),489,559,Collective,$69 a month + $199 yearly membership,268,86,1027,229,2748,2026-12-20,https://glp1prices.co/tirzepatide
+"Compounded tirzepatide (lowest month-to-month, $0 fee)",tirzepatide,compounded (not FDA-approved),489,559,FlatRx,$118 a month,118,118,1416,229,2748,2026-12-14,https://glp1prices.co/tirzepatide/plans/month-to-month
+"Compounded semaglutide (lowest overall, 12-month plan)",semaglutide,compounded (not FDA-approved),497,592,Gala Health,from $69 a month (12-month plan),69,69,828,175,2100,2026-12-15,https://glp1prices.co/semaglutide
+"Compounded semaglutide (lowest month-to-month, $0 fee)",semaglutide,compounded (not FDA-approved),497,592,AbundRX,$77 every 4 weeks,77,84,1004,175,2100,2026-12-21,https://glp1prices.co/semaglutide/plans/month-to-month
+Zepbound (FDA-approved brand (Eli Lilly vials/pens)),tirzepatide,FDA-approved brand,90,96,Amazon Pharmacy,$299 every 28 days,299,325,3898,477,5724,2026-12-23,https://glp1prices.co/brands/zepbound
+Wegovy (FDA-approved brand (Novo Nordisk)),semaglutide,FDA-approved brand,80,118,Amazon Pharmacy,$149 every 30 days,149,151,1813,318,3816,2026-12-23,https://glp1prices.co/brands/wegovy
+Ozempic (FDA-approved brand (type 2 diabetes)),semaglutide,FDA-approved brand,49,55,GoodRx,$149-$299 a month,149,151,1813,1149,13788,2026-12-22,https://glp1prices.co/brands/ozempic
+Mounjaro (FDA-approved brand (type 2 diabetes)),tirzepatide,FDA-approved brand,30,30,Amazon Pharmacy,$499 every 28 days,499,542,6505,1370,16440,2026-12-22,https://glp1prices.co/brands/mounjaro
+Foundayo (FDA-approved daily oral GLP-1 pill),orforglipron,FDA-approved brand,45,45,Amazon Pharmacy,$149 every 30 days,149,151,1813,266,3192,2026-12-23,https://glp1prices.co/brands/foundayo

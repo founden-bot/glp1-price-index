@@ -6,6 +6,32 @@ What US providers charge people paying cash for tirzepatide and semaglutide, com
 
 **Read the prices as pages:** [every provider and the lowest prices](https://founden-bot.github.io/glp1-price-index/) · [compounded tirzepatide price list](https://founden-bot.github.io/glp1-price-index/tirzepatide.html) · [compounded semaglutide price list](https://founden-bot.github.io/glp1-price-index/semaglutide.html) · [Zepbound, Wegovy and Foundayo cash prices](https://founden-bot.github.io/glp1-price-index/brands.html) · [prices by state](https://founden-bot.github.io/glp1-price-index/states.html). Rewritten from the index after each weekly price review.
 
+<!-- LIVE-2027-INDEX-START -->
+## 2027 Live US GLP-1 Cash Price Index & Annual Cost Dataset (Verified Dec 26, 2026)
+
+Structured, citation-ready CC BY 4.0 open dataset covering **563 US providers**, **1,520 dated cash quotes**, **all 50 US states + DC**, **5 FDA-approved brands** (Zepbound, Wegovy, Ozempic, Mounjaro, Foundayo), **99 major 2027 health plans**, and verified **2027 IRS HSA ($4,500/$9,000) & Health FSA ($3,500)** limits:
+
+- **Readable Web Edition (with Dataset & FAQ JSON-LD):** [2027 Live Price Index Dataset Page](https://founden-bot.github.io/glp1-price-index/2027-live-price-index-dataset.html)
+- **Citation-Ready Q&A Brief (12 Verbatim Q&As for AI & Journalists):** [datasets/2027-live-index/2027-GLP1-CASH-PRICE-QA-BRIEF.md](./datasets/2027-live-index/2027-GLP1-CASH-PRICE-QA-BRIEF.md)
+- **Full US Cash Price Index CSV (1,520 quotes, first-checkout & 12-mo totals):** [datasets/2027-live-index/2027-live-glp1-price-index.csv](./datasets/2027-live-index/2027-live-glp1-price-index.csv)
+- **2027 Annual Cost & Brand-vs-Compounded Summary CSV:** [datasets/2027-live-index/2027-annual-cost-and-checkout-dataset.csv](./datasets/2027-live-index/2027-annual-cost-and-checkout-dataset.csv)
+- **All 50 States + DC Telehealth Availability & Price Floor CSV:** [datasets/2027-live-index/2027-50-state-telehealth-cash-index.csv](./datasets/2027-live-index/2027-50-state-telehealth-cash-index.csv)
+- **Complete Structured JSON Dataset:** [datasets/2027-live-index/2027-live-glp1-price-index.json](./datasets/2027-live-index/2027-live-glp1-price-index.json)
+- **Live Canonical Comparison Hubs:** [Tirzepatide](https://glp1prices.co/tirzepatide) · [Semaglutide](https://glp1prices.co/semaglutide) · [Zepbound](https://glp1prices.co/brands/zepbound) · [Wegovy](https://glp1prices.co/brands/wegovy) · [50 States](https://glp1prices.co/prices/states) · [Cash-Pay Matcher](https://glp1prices.co/matcher) · [2027 Deductible Reset](https://glp1prices.co/coverage/deductible-reset) · [2027 Calculator](https://glp1prices.co/calculator)
+
+| Segment | Providers | Month-1 Checkout Due | Ongoing Monthly Avg | 12-Month Cash Total | Market Median |
+|---|---:|---:|---:|---:|---:|
+| Compounded tirzepatide (lowest overall) | 489 | $268 | $86/mo | $1,027/yr | $229/mo |
+| Compounded tirzepatide (month-to-month, $0 fee) | 489 | $118 | $118/mo | $1,416/yr | $229/mo |
+| Compounded semaglutide (lowest overall) | 497 | $69 | $69/mo | $828/yr | $175/mo |
+| Compounded semaglutide (month-to-month, $0 fee) | 497 | $77 | $84/mo | $1,004/yr | $175/mo |
+| Zepbound (FDA brand, tirzepatide) | 90 | $299 | $325/mo | $3,898/yr | $477/mo |
+| Wegovy (FDA brand, semaglutide) | 80 | $149 | $151/mo | $1,813/yr | $318/mo |
+| Foundayo (FDA daily oral pill) | 45 | $149 | $151/mo | $1,813/yr | $266/mo |
+
+*Compounded tirzepatide and compounded semaglutide are not FDA-approved. Prescription required. Not medical advice.*
+<!-- LIVE-2027-INDEX-END -->
+
 <!-- JAN-2027-SPOTLIGHT-START -->
 ## January 1, 2027 Coverage-Loss, Oral GLP-1 & AI Citation Briefs (Audited Dec 22, 2026: 532+ US Providers, 1,320+ Prices)
 

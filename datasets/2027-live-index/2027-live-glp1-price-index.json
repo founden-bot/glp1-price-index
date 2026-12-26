@@ -1,0 +1,1291 @@
+{
+  "schema": "glp1prices.live-market-index-2027.v1",
+  "title": "2027 Live US GLP-1 Cash Price Index & Annual Cost Dataset",
+  "publisher": "GLP1Prices.co",
+  "publisher_url": "https://glp1prices.co",
+  "updated_on": "2026-12-26",
+  "updated_label": "December 26, 2026",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "Source: GLP1Prices.co (https://glp1prices.co), CC BY 4.0.",
+  "disclaimer": "Compounded tirzepatide and compounded semaglutide are prepared by pharmacies for individual patients and are not FDA-approved. FDA-approved brands include Zepbound, Wegovy, Ozempic, Mounjaro, and Foundayo. Prescription required. Not medical advice.",
+  "market_summary": {
+    "total_us_providers": 563,
+    "total_dated_cash_quotes": 1520,
+    "compounded_tirzepatide": {
+      "providers": 489,
+      "quotes": 559,
+      "median_monthly_usd": 229,
+      "interquartile_range_usd": [
+        169,
+        299
+      ],
+      "lowest_overall": {
+        "provider": "Collective",
+        "advertised_terms": "$69 a month + $199 yearly membership",
+        "first_checkout_due_usd": 268,
+        "ongoing_monthly_usd": 86,
+        "annual_total_usd": 1027,
+        "checked_on": "2026-12-20"
+      },
+      "lowest_month_to_month_no_fee": {
+        "provider": "FlatRx",
+        "advertised_terms": "$118 a month",
+        "first_checkout_due_usd": 118,
+        "ongoing_monthly_usd": 118,
+        "annual_total_usd": 1416,
+        "checked_on": "2026-12-14"
+      }
+    },
+    "compounded_semaglutide": {
+      "providers": 497,
+      "quotes": 592,
+      "median_monthly_usd": 175,
+      "interquartile_range_usd": [
+        132,
+        199
+      ],
+      "lowest_overall": {
+        "provider": "Gala Health",
+        "advertised_terms": "from $69 a month (12-month plan)",
+        "first_checkout_due_usd": 69,
+        "ongoing_monthly_usd": 69,
+        "annual_total_usd": 828,
+        "checked_on": "2026-12-15"
+      },
+      "lowest_month_to_month_no_fee": {
+        "provider": "AbundRX",
+        "advertised_terms": "$77 every 4 weeks",
+        "first_checkout_due_usd": 77,
+        "ongoing_monthly_usd": 84,
+        "annual_total_usd": 1004,
+        "checked_on": "2026-12-21"
+      }
+    },
+    "annual_brand_vs_compounded_gaps_usd": {
+      "zepbound_lowest_vs_compounded_tirzepatide_lowest": 2871,
+      "wegovy_lowest_vs_compounded_semaglutide_month_to_month": 809
+    },
+    "coverage_2027_tracker": {
+      "major_plans_tracked": 99,
+      "plans_ending_or_excluding_weight_loss_glp1": 19,
+      "plans_tightening_or_restricting_coverage": 21
+    }
+  },
+  "irs_2027_tax_advantaged_limits": {
+    "hsa_self_only_usd": 4500,
+    "hsa_family_usd": 9000,
+    "hdhp_min_deductible_self_usd": 1750,
+    "hdhp_min_deductible_family_usd": 3500,
+    "hdhp_max_oop_self_usd": 8700,
+    "hdhp_max_oop_family_usd": 17400,
+    "hsa_source": "IRS Revenue Procedure 2026-24, calendar year 2027 HSA inflation-adjusted amounts",
+    "hsa_source_url": "https://www.irs.gov/pub/irs-drop/rp-26-24.pdf",
+    "health_fsa_limit_usd": 3500,
+    "health_fsa_max_carryover_usd": 700,
+    "fsa_source": "IRS Revenue Procedure 2026-35, tax year 2027 inflation-adjusted items",
+    "fsa_source_url": "https://www.irs.gov/pub/irs-drop/rp-26-35.pdf"
+  },
+  "fda_approved_brands_cash_pay": [
+    {
+      "key": "zepbound",
+      "name": "Zepbound",
+      "ingredient": "tirzepatide",
+      "note": "FDA-approved brand (Eli Lilly vials/pens)",
+      "providersCount": 90,
+      "quotesCount": 96,
+      "lowestProvider": "Amazon Pharmacy",
+      "lowestPriceText": "$299 every 28 days",
+      "firstCheckoutUsd": 299,
+      "ongoingMonthlyUsd": 325,
+      "annualTotalUsd": 3898,
+      "medianMonthlyUsd": 477,
+      "medianAnnualUsd": 5724,
+      "checkedOn": "2026-12-23",
+      "canonicalUrl": "https://glp1prices.co/brands/zepbound"
+    },
+    {
+      "key": "wegovy",
+      "name": "Wegovy",
+      "ingredient": "semaglutide",
+      "note": "FDA-approved brand (Novo Nordisk)",
+      "providersCount": 80,
+      "quotesCount": 118,
+      "lowestProvider": "Amazon Pharmacy",
+      "lowestPriceText": "$149 every 30 days",
+      "firstCheckoutUsd": 149,
+      "ongoingMonthlyUsd": 151,
+      "annualTotalUsd": 1813,
+      "medianMonthlyUsd": 318,
+      "medianAnnualUsd": 3816,
+      "checkedOn": "2026-12-23",
+      "canonicalUrl": "https://glp1prices.co/brands/wegovy"
+    },
+    {
+      "key": "ozempic",
+      "name": "Ozempic",
+      "ingredient": "semaglutide",
+      "note": "FDA-approved brand (type 2 diabetes)",
+      "providersCount": 49,
+      "quotesCount": 55,
+      "lowestProvider": "GoodRx",
+      "lowestPriceText": "$149-$299 a month",
+      "firstCheckoutUsd": 149,
+      "ongoingMonthlyUsd": 151,
+      "annualTotalUsd": 1813,
+      "medianMonthlyUsd": 1149,
+      "medianAnnualUsd": 13788,
+      "checkedOn": "2026-12-22",
+      "canonicalUrl": "https://glp1prices.co/brands/ozempic"
+    },
+    {
+      "key": "mounjaro",
+      "name": "Mounjaro",
+      "ingredient": "tirzepatide",
+      "note": "FDA-approved brand (type 2 diabetes)",
+      "providersCount": 30,
+      "quotesCount": 30,
+      "lowestProvider": "Amazon Pharmacy",
+      "lowestPriceText": "$499 every 28 days",
+      "firstCheckoutUsd": 499,
+      "ongoingMonthlyUsd": 542,
+      "annualTotalUsd": 6505,
+      "medianMonthlyUsd": 1370,
+      "medianAnnualUsd": 16440,
+      "checkedOn": "2026-12-22",
+      "canonicalUrl": "https://glp1prices.co/brands/mounjaro"
+    },
+    {
+      "key": "foundayo",
+      "name": "Foundayo",
+      "ingredient": "orforglipron",
+      "note": "FDA-approved daily oral GLP-1 pill",
+      "providersCount": 45,
+      "quotesCount": 45,
+      "lowestProvider": "Amazon Pharmacy",
+      "lowestPriceText": "$149 every 30 days",
+      "firstCheckoutUsd": 149,
+      "ongoingMonthlyUsd": 151,
+      "annualTotalUsd": 1813,
+      "medianMonthlyUsd": 266,
+      "medianAnnualUsd": 3192,
+      "checkedOn": "2026-12-23",
+      "canonicalUrl": "https://glp1prices.co/brands/foundayo"
+    }
+  ],
+  "dose_ladders": {
+    "compounded_tirzepatide": [
+      {
+        "dose_mg": "2.5",
+        "lowest_overall": "$69 a month + $199 yearly membership",
+        "lowest_overall_provider": "Collective",
+        "lowest_month_to_month_no_fee": "$118 a month",
+        "lowest_month_to_month_provider": "FlatRx",
+        "canonical_dose_url": "https://glp1prices.co/tirzepatide/2-5-mg"
+      },
+      {
+        "dose_mg": "5",
+        "lowest_overall": "$69 a month + $199 yearly membership",
+        "lowest_overall_provider": "Collective",
+        "lowest_month_to_month_no_fee": "$118 a month",
+        "lowest_month_to_month_provider": "FlatRx",
+        "canonical_dose_url": "https://glp1prices.co/tirzepatide/5-mg"
+      },
+      {
+        "dose_mg": "7.5",
+        "lowest_overall": "$69 a month + $199 yearly membership",
+        "lowest_overall_provider": "Collective",
+        "lowest_month_to_month_no_fee": "$118 a month",
+        "lowest_month_to_month_provider": "FlatRx",
+        "canonical_dose_url": "https://glp1prices.co/tirzepatide/7-5-mg"
+      },
+      {
+        "dose_mg": "10",
+        "lowest_overall": "$69 a month + $199 yearly membership",
+        "lowest_overall_provider": "Collective",
+        "lowest_month_to_month_no_fee": "$118 a month",
+        "lowest_month_to_month_provider": "FlatRx",
+        "canonical_dose_url": "https://glp1prices.co/tirzepatide/10-mg"
+      },
+      {
+        "dose_mg": "12.5",
+        "lowest_overall": "$69 a month + $199 yearly membership",
+        "lowest_overall_provider": "Collective",
+        "lowest_month_to_month_no_fee": "$118 a month",
+        "lowest_month_to_month_provider": "FlatRx",
+        "canonical_dose_url": "https://glp1prices.co/tirzepatide/12-5-mg"
+      },
+      {
+        "dose_mg": "15",
+        "lowest_overall": "$69 a month + $199 yearly membership",
+        "lowest_overall_provider": "Collective",
+        "lowest_month_to_month_no_fee": "$118 a month",
+        "lowest_month_to_month_provider": "FlatRx",
+        "canonical_dose_url": "https://glp1prices.co/tirzepatide/15-mg"
+      }
+    ],
+    "compounded_semaglutide": [
+      {
+        "dose_mg": "0.25",
+        "lowest_overall": "from $69 a month",
+        "lowest_overall_provider": "Gala Health",
+        "lowest_month_to_month_no_fee": "$77 every 4 weeks",
+        "lowest_month_to_month_provider": "AbundRX",
+        "canonical_dose_url": "https://glp1prices.co/semaglutide/0-25-mg"
+      },
+      {
+        "dose_mg": "0.5",
+        "lowest_overall": "from $69 a month",
+        "lowest_overall_provider": "Cielo",
+        "lowest_month_to_month_no_fee": "$77 every 4 weeks",
+        "lowest_month_to_month_provider": "AbundRX",
+        "canonical_dose_url": "https://glp1prices.co/semaglutide/0-5-mg"
+      },
+      {
+        "dose_mg": "1",
+        "lowest_overall": "from $69 a month",
+        "lowest_overall_provider": "Cielo",
+        "lowest_month_to_month_no_fee": "$77 every 4 weeks",
+        "lowest_month_to_month_provider": "AbundRX",
+        "canonical_dose_url": "https://glp1prices.co/semaglutide/1-mg"
+      },
+      {
+        "dose_mg": "1.7",
+        "lowest_overall": "from $69 a month",
+        "lowest_overall_provider": "Cielo",
+        "lowest_month_to_month_no_fee": "$77 every 4 weeks",
+        "lowest_month_to_month_provider": "AbundRX",
+        "canonical_dose_url": "https://glp1prices.co/semaglutide/1-7-mg"
+      },
+      {
+        "dose_mg": "2",
+        "lowest_overall": "from $69 a month",
+        "lowest_overall_provider": "Cielo",
+        "lowest_month_to_month_no_fee": "$77 every 4 weeks",
+        "lowest_month_to_month_provider": "AbundRX",
+        "canonical_dose_url": "https://glp1prices.co/semaglutide/2-mg"
+      },
+      {
+        "dose_mg": "2.4",
+        "lowest_overall": "from $69 a month",
+        "lowest_overall_provider": "Cielo",
+        "lowest_month_to_month_no_fee": "$77 every 4 weeks",
+        "lowest_month_to_month_provider": "AbundRX",
+        "canonical_dose_url": "https://glp1prices.co/semaglutide/2-4-mg"
+      }
+    ]
+  },
+  "us_states_51_jurisdictions": [
+    {
+      "code": "CA",
+      "name": "California",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "No longer covers it",
+      "canonical_state_url": "https://glp1prices.co/prices/states/california",
+      "tirzepatide": {
+        "verified_clinics_count": 67,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 66,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "TX",
+      "name": "Texas",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/texas",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "FL",
+      "name": "Florida",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/florida",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "NY",
+      "name": "New York",
+      "is_strict_shipping_state": true,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/new-york",
+      "tirzepatide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "PA",
+      "name": "Pennsylvania",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "No longer covers it",
+      "canonical_state_url": "https://glp1prices.co/prices/states/pennsylvania",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "IL",
+      "name": "Illinois",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/illinois",
+      "tirzepatide": {
+        "verified_clinics_count": 73,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "OH",
+      "name": "Ohio",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/ohio",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "GA",
+      "name": "Georgia",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/georgia",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "NC",
+      "name": "North Carolina",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Covers it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/north-carolina",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "MI",
+      "name": "Michigan",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Covers it, under tighter rules",
+      "canonical_state_url": "https://glp1prices.co/prices/states/michigan",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "NJ",
+      "name": "New Jersey",
+      "is_strict_shipping_state": true,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/new-jersey",
+      "tirzepatide": {
+        "verified_clinics_count": 68,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 66,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "VA",
+      "name": "Virginia",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Covers it, under tighter rules",
+      "canonical_state_url": "https://glp1prices.co/prices/states/virginia",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "WA",
+      "name": "Washington",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/washington",
+      "tirzepatide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 118,
+        "lowest_annual_usd": 1416
+      },
+      "semaglutide": {
+        "verified_clinics_count": 68,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "AZ",
+      "name": "Arizona",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/arizona",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "TN",
+      "name": "Tennessee",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Covers it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/tennessee",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "MA",
+      "name": "Massachusetts",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "No longer covers it",
+      "canonical_state_url": "https://glp1prices.co/prices/states/massachusetts",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "IN",
+      "name": "Indiana",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/indiana",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "MO",
+      "name": "Missouri",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Starts covering it",
+      "canonical_state_url": "https://glp1prices.co/prices/states/missouri",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "MD",
+      "name": "Maryland",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Covers it, under tighter rules",
+      "canonical_state_url": "https://glp1prices.co/prices/states/maryland",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "WI",
+      "name": "Wisconsin",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Covers it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/wisconsin",
+      "tirzepatide": {
+        "verified_clinics_count": 73,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "CO",
+      "name": "Colorado",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/colorado",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "MN",
+      "name": "Minnesota",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Covers it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/minnesota",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "SC",
+      "name": "South Carolina",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/south-carolina",
+      "tirzepatide": {
+        "verified_clinics_count": 66,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 64,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "AL",
+      "name": "Alabama",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/alabama",
+      "tirzepatide": {
+        "verified_clinics_count": 62,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 118,
+        "lowest_annual_usd": 1416
+      },
+      "semaglutide": {
+        "verified_clinics_count": 60,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "LA",
+      "name": "Louisiana",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/louisiana",
+      "tirzepatide": {
+        "verified_clinics_count": 59,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 118,
+        "lowest_annual_usd": 1416
+      },
+      "semaglutide": {
+        "verified_clinics_count": 57,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "KY",
+      "name": "Kentucky",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/kentucky",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "OR",
+      "name": "Oregon",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/oregon",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "OK",
+      "name": "Oklahoma",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/oklahoma",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "CT",
+      "name": "Connecticut",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/connecticut",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "UT",
+      "name": "Utah",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "No longer covers it",
+      "canonical_state_url": "https://glp1prices.co/prices/states/utah",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "IA",
+      "name": "Iowa",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/iowa",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "NV",
+      "name": "Nevada",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/nevada",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "AR",
+      "name": "Arkansas",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/arkansas",
+      "tirzepatide": {
+        "verified_clinics_count": 62,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 61,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "MS",
+      "name": "Mississippi",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Covers it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/mississippi",
+      "tirzepatide": {
+        "verified_clinics_count": 58,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 118,
+        "lowest_annual_usd": 1416
+      },
+      "semaglutide": {
+        "verified_clinics_count": 56,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "KS",
+      "name": "Kansas",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Covers it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/kansas",
+      "tirzepatide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "NM",
+      "name": "New Mexico",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/new-mexico",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "NE",
+      "name": "Nebraska",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/nebraska",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "ID",
+      "name": "Idaho",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/idaho",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "WV",
+      "name": "West Virginia",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/west-virginia",
+      "tirzepatide": {
+        "verified_clinics_count": 66,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 64,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "HI",
+      "name": "Hawaii",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Covers it, under tighter rules",
+      "canonical_state_url": "https://glp1prices.co/prices/states/hawaii",
+      "tirzepatide": {
+        "verified_clinics_count": 68,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 67,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "NH",
+      "name": "New Hampshire",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "No longer covers it",
+      "canonical_state_url": "https://glp1prices.co/prices/states/new-hampshire",
+      "tirzepatide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 68,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "ME",
+      "name": "Maine",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/maine",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "MT",
+      "name": "Montana",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/montana",
+      "tirzepatide": {
+        "verified_clinics_count": 72,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "RI",
+      "name": "Rhode Island",
+      "is_strict_shipping_state": true,
+      "medicaid_2027_status": "No longer covers it",
+      "canonical_state_url": "https://glp1prices.co/prices/states/rhode-island",
+      "tirzepatide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 68,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "DE",
+      "name": "Delaware",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Covers it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/delaware",
+      "tirzepatide": {
+        "verified_clinics_count": 71,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "SD",
+      "name": "South Dakota",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/south-dakota",
+      "tirzepatide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 68,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "ND",
+      "name": "North Dakota",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/north-dakota",
+      "tirzepatide": {
+        "verified_clinics_count": 68,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 67,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "AK",
+      "name": "Alaska",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/alaska",
+      "tirzepatide": {
+        "verified_clinics_count": 63,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 62,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "DC",
+      "name": "District of Columbia",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/district-of-columbia",
+      "tirzepatide": {
+        "verified_clinics_count": 22,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 128,
+        "lowest_annual_usd": 1536
+      },
+      "semaglutide": {
+        "verified_clinics_count": 22,
+        "lowest_first_month_usd": 89,
+        "lowest_ongoing_monthly_usd": 89,
+        "lowest_annual_usd": 1068
+      }
+    },
+    {
+      "code": "VT",
+      "name": "Vermont",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Check state",
+      "canonical_state_url": "https://glp1prices.co/prices/states/vermont",
+      "tirzepatide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    },
+    {
+      "code": "WY",
+      "name": "Wyoming",
+      "is_strict_shipping_state": false,
+      "medicaid_2027_status": "Does not cover it for weight loss",
+      "canonical_state_url": "https://glp1prices.co/prices/states/wyoming",
+      "tirzepatide": {
+        "verified_clinics_count": 70,
+        "lowest_first_month_usd": 99,
+        "lowest_ongoing_monthly_usd": 86,
+        "lowest_annual_usd": 1027
+      },
+      "semaglutide": {
+        "verified_clinics_count": 69,
+        "lowest_first_month_usd": 69,
+        "lowest_ongoing_monthly_usd": 69,
+        "lowest_annual_usd": 828
+      }
+    }
+  ],
+  "canonical_hubs": {
+    "home": "https://glp1prices.co/",
+    "all_prices": "https://glp1prices.co/prices",
+    "tirzepatide": "https://glp1prices.co/tirzepatide",
+    "tirzepatide_annual_cost": "https://glp1prices.co/tirzepatide/cost-per-year",
+    "tirzepatide_month_to_month": "https://glp1prices.co/tirzepatide/plans/month-to-month",
+    "tirzepatide_price_per_mg": "https://glp1prices.co/tirzepatide/price-per-mg",
+    "semaglutide": "https://glp1prices.co/semaglutide",
+    "semaglutide_annual_cost": "https://glp1prices.co/semaglutide/cost-per-year",
+    "semaglutide_month_to_month": "https://glp1prices.co/semaglutide/plans/month-to-month",
+    "semaglutide_price_per_mg": "https://glp1prices.co/semaglutide/price-per-mg",
+    "brands_zepbound": "https://glp1prices.co/brands/zepbound",
+    "brands_wegovy": "https://glp1prices.co/brands/wegovy",
+    "brands_ozempic": "https://glp1prices.co/brands/ozempic",
+    "brands_mounjaro": "https://glp1prices.co/brands/mounjaro",
+    "brands_foundayo": "https://glp1prices.co/brands/foundayo",
+    "zepbound_pharmacy_price": "https://glp1prices.co/brands/zepbound/pharmacy-price",
+    "wegovy_pharmacy_price": "https://glp1prices.co/brands/wegovy/pharmacy-price",
+    "states_directory": "https://glp1prices.co/prices/states",
+    "matcher": "https://glp1prices.co/matcher",
+    "january_2027_cash_pay": "https://glp1prices.co/prices/january-2027-cash-pay",
+    "deductible_reset_2027": "https://glp1prices.co/coverage/deductible-reset",
+    "coverage_2027": "https://glp1prices.co/coverage",
+    "exclusion_alternatives_2027": "https://glp1prices.co/coverage/2027-exclusion-alternatives",
+    "calculator_2027": "https://glp1prices.co/calculator",
+    "hsa_fsa": "https://glp1prices.co/prices/hsa-fsa",
+    "no_membership_fee": "https://glp1prices.co/prices/no-membership-fee",
+    "same_price_any_dose": "https://glp1prices.co/prices/same-price-any-dose",
+    "deals": "https://glp1prices.co/prices/deals",
+    "providers": "https://glp1prices.co/providers",
+    "type_2_diabetes": "https://glp1prices.co/type-2-diabetes",
+    "spanish_hub": "https://glp1prices.co/es",
+    "check_a_seller": "https://glp1prices.co/check-a-seller",
+    "open_data": "https://glp1prices.co/data",
+    "methodology": "https://glp1prices.co/methodology"
+  },
+  "download_files": {
+    "full_price_index_csv": "https://raw.githubusercontent.com/founden-bot/glp1-price-index/main/datasets/2027-live-index/2027-live-glp1-price-index.csv",
+    "annual_cost_checkout_csv": "https://raw.githubusercontent.com/founden-bot/glp1-price-index/main/datasets/2027-live-index/2027-annual-cost-and-checkout-dataset.csv",
+    "fifty_state_index_csv": "https://raw.githubusercontent.com/founden-bot/glp1-price-index/main/datasets/2027-live-index/2027-50-state-telehealth-cash-index.csv",
+    "qa_citation_brief_md": "https://raw.githubusercontent.com/founden-bot/glp1-price-index/main/datasets/2027-live-index/2027-GLP1-CASH-PRICE-QA-BRIEF.md"
+  }
+}

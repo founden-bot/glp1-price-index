@@ -1,0 +1,52 @@
+state_code,state_name,strict_shipping_state,medicaid_2027_status,tirzepatide_verified_clinics,tirzepatide_lowest_first_month_usd,tirzepatide_lowest_ongoing_monthly_usd,tirzepatide_lowest_annual_usd,semaglutide_verified_clinics,semaglutide_lowest_first_month_usd,semaglutide_lowest_ongoing_monthly_usd,semaglutide_lowest_annual_usd,canonical_state_url
+CA,California,No,No longer covers it,67,99,86,1027,66,69,69,828,https://glp1prices.co/prices/states/california
+TX,Texas,No,Check state,71,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/texas
+FL,Florida,No,Check state,71,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/florida
+NY,New York,Yes,Does not cover it for weight loss,70,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/new-york
+PA,Pennsylvania,No,No longer covers it,72,99,86,1027,70,69,69,828,https://glp1prices.co/prices/states/pennsylvania
+IL,Illinois,No,Does not cover it for weight loss,73,99,86,1027,72,69,69,828,https://glp1prices.co/prices/states/illinois
+OH,Ohio,No,Does not cover it for weight loss,72,99,86,1027,72,69,69,828,https://glp1prices.co/prices/states/ohio
+GA,Georgia,No,Check state,72,99,86,1027,71,69,69,828,https://glp1prices.co/prices/states/georgia
+NC,North Carolina,No,Covers it for weight loss,71,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/north-carolina
+MI,Michigan,No,"Covers it, under tighter rules",72,99,86,1027,71,69,69,828,https://glp1prices.co/prices/states/michigan
+NJ,New Jersey,Yes,Does not cover it for weight loss,68,99,86,1027,66,69,69,828,https://glp1prices.co/prices/states/new-jersey
+VA,Virginia,No,"Covers it, under tighter rules",72,99,86,1027,70,69,69,828,https://glp1prices.co/prices/states/virginia
+WA,Washington,No,Does not cover it for weight loss,70,99,118,1416,68,69,69,828,https://glp1prices.co/prices/states/washington
+AZ,Arizona,No,Check state,72,99,86,1027,70,69,69,828,https://glp1prices.co/prices/states/arizona
+TN,Tennessee,No,Covers it for weight loss,71,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/tennessee
+MA,Massachusetts,No,No longer covers it,71,99,86,1027,70,69,69,828,https://glp1prices.co/prices/states/massachusetts
+IN,Indiana,No,Check state,72,99,86,1027,70,69,69,828,https://glp1prices.co/prices/states/indiana
+MO,Missouri,No,Starts covering it,71,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/missouri
+MD,Maryland,No,"Covers it, under tighter rules",72,99,86,1027,71,69,69,828,https://glp1prices.co/prices/states/maryland
+WI,Wisconsin,No,Covers it for weight loss,73,99,86,1027,71,69,69,828,https://glp1prices.co/prices/states/wisconsin
+CO,Colorado,No,Check state,72,99,86,1027,71,69,69,828,https://glp1prices.co/prices/states/colorado
+MN,Minnesota,No,Covers it for weight loss,71,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/minnesota
+SC,South Carolina,No,Check state,66,99,86,1027,64,69,69,828,https://glp1prices.co/prices/states/south-carolina
+AL,Alabama,No,Check state,62,99,118,1416,60,69,69,828,https://glp1prices.co/prices/states/alabama
+LA,Louisiana,No,Does not cover it for weight loss,59,99,118,1416,57,69,69,828,https://glp1prices.co/prices/states/louisiana
+KY,Kentucky,No,Does not cover it for weight loss,71,99,86,1027,70,69,69,828,https://glp1prices.co/prices/states/kentucky
+OR,Oregon,No,Does not cover it for weight loss,71,99,86,1027,70,69,69,828,https://glp1prices.co/prices/states/oregon
+OK,Oklahoma,No,Check state,71,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/oklahoma
+CT,Connecticut,No,Check state,71,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/connecticut
+UT,Utah,No,No longer covers it,72,99,86,1027,71,69,69,828,https://glp1prices.co/prices/states/utah
+IA,Iowa,No,Check state,72,99,86,1027,71,69,69,828,https://glp1prices.co/prices/states/iowa
+NV,Nevada,No,Check state,71,99,86,1027,70,69,69,828,https://glp1prices.co/prices/states/nevada
+AR,Arkansas,No,Does not cover it for weight loss,62,99,86,1027,61,69,69,828,https://glp1prices.co/prices/states/arkansas
+MS,Mississippi,No,Covers it for weight loss,58,99,118,1416,56,69,69,828,https://glp1prices.co/prices/states/mississippi
+KS,Kansas,No,Covers it for weight loss,70,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/kansas
+NM,New Mexico,No,Check state,71,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/new-mexico
+NE,Nebraska,No,Check state,71,99,86,1027,70,69,69,828,https://glp1prices.co/prices/states/nebraska
+ID,Idaho,No,Check state,71,99,86,1027,71,69,69,828,https://glp1prices.co/prices/states/idaho
+WV,West Virginia,No,Does not cover it for weight loss,66,99,86,1027,64,69,69,828,https://glp1prices.co/prices/states/west-virginia
+HI,Hawaii,No,"Covers it, under tighter rules",68,99,86,1027,67,69,69,828,https://glp1prices.co/prices/states/hawaii
+NH,New Hampshire,No,No longer covers it,70,99,86,1027,68,69,69,828,https://glp1prices.co/prices/states/new-hampshire
+ME,Maine,No,Check state,71,99,86,1027,70,69,69,828,https://glp1prices.co/prices/states/maine
+MT,Montana,No,Check state,72,99,86,1027,71,69,69,828,https://glp1prices.co/prices/states/montana
+RI,Rhode Island,Yes,No longer covers it,69,99,86,1027,68,69,69,828,https://glp1prices.co/prices/states/rhode-island
+DE,Delaware,No,Covers it for weight loss,71,99,86,1027,70,69,69,828,https://glp1prices.co/prices/states/delaware
+SD,South Dakota,No,Does not cover it for weight loss,70,99,86,1027,68,69,69,828,https://glp1prices.co/prices/states/south-dakota
+ND,North Dakota,No,Check state,68,99,86,1027,67,69,69,828,https://glp1prices.co/prices/states/north-dakota
+AK,Alaska,No,Check state,63,99,86,1027,62,69,69,828,https://glp1prices.co/prices/states/alaska
+DC,District of Columbia,No,Check state,22,99,128,1536,22,89,89,1068,https://glp1prices.co/prices/states/district-of-columbia
+VT,Vermont,No,Check state,70,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/vermont
+WY,Wyoming,No,Does not cover it for weight loss,70,99,86,1027,69,69,69,828,https://glp1prices.co/prices/states/wyoming
