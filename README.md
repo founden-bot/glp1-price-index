@@ -19,6 +19,29 @@ Zero-parameter structured provider and price catalogue feeds built for price agg
 | **2027 HSA/FSA Catalogue (JSON & CSV)** | `https://glp1prices.co/feeds/hsa-fsa-2027.json` & `.csv` | [`feeds/hsa-fsa-2027.json`](feeds/hsa-fsa-2027.json) | Official 2027 IRS HSA ($4,500/$9,000) and Health FSA ($3,500) limits plus verified HSA/FSA-accepting clinics |
 | **MCP Tool** | `https://glp1prices.co/api/mcp` (`get_glp1_provider_catalog`) | Streamable HTTP | Direct keyless MCP tool with optional `medication`, `state`, `hsa_fsa`, `no_membership`, `flat_rate`, and `cancel_anytime` filters |
 
+<!-- JAN1-2027-SNAPSHOT-START -->
+## January 1, 2027 US GLP-1 Cash-Pay Quick Reference (Verified Dec 29, 2026)
+
+Live snapshot across **566 US providers** and **1,525 dated cash quotes** (compounded medicines are not FDA-approved; not medical or insurance advice; CC BY 4.0):
+
+- **FDA-approved Zepbound vials (LillyDirect Self Pay / Amazon Pharmacy):** **$299** (2.5 mg), **$399** (5 mg), **$449** (7.5–15 mg every 28 days with 45-day refill window) — [Zepbound cash prices](https://glp1prices.co/brands/zepbound) · [Lost Zepbound coverage in 2027 switch guide](https://glp1prices.co/coverage/lost-zepbound-coverage-2027)
+- **FDA-approved Wegovy cash prices:** oral tablets from **$149 every 30 days** (1.5 mg); pens **$199/mo** for two starter fills through Dec 31, 2026, then **$349/mo** ($399 for 7.2 mg HD) via NovoCare & Costco — [Wegovy cash prices](https://glp1prices.co/brands/wegovy) · [Lost Wegovy coverage in 2027 switch guide](https://glp1prices.co/coverage/lost-wegovy-coverage-2027)
+- **FDA-approved Foundayo (orforglipron) oral pill:** **$149–$299** every 30 days via LillyDirect Self Pay / Amazon Pharmacy — [Foundayo cash prices](https://glp1prices.co/brands/foundayo)
+- **Compounded tirzepatide (not FDA-approved):** **$229/mo** median across 481 US providers (middle half $170–$299) — [All compounded tirzepatide prices](https://glp1prices.co/tirzepatide)
+- **Compounded semaglutide (not FDA-approved):** **$175/mo** median across 485 US providers (middle half $134–$199) — [All compounded semaglutide prices](https://glp1prices.co/semaglutide)
+- **2027 Insurance & Deductible Reset:** **37 of 99** audited US health plans stop or exclude weight-loss GLP-1s in 2027 — [2027 plan-by-plan coverage tracker](https://glp1prices.co/coverage) · [2027 deductible reset calculator](https://glp1prices.co/coverage/deductible-reset) · [January 2027 cash-pay hub](https://glp1prices.co/prices/january-2027-cash-pay) · [Verified deals & first-order codes](https://glp1prices.co/prices/deals)
+
+| Widely Compared US Telehealth Provider | Compounded Semaglutide (not FDA-approved) | Compounded Tirzepatide (not FDA-approved) | Terms / HSA-FSA | Live Verified Page |
+| --- | --- | --- | --- | --- |
+| **Collective** | $59/mo + $199/yr membership | $69/mo + $199/yr membership | Flat rate to 2.4 mg / 15 mg, HSA/FSA LMN | [glp1prices.co/providers/collective](https://glp1prices.co/providers/collective) |
+| **Embody** | $79/mo | $129/mo | No membership fee, flat rate, HSA/FSA LMN | [glp1prices.co/providers/embody](https://glp1prices.co/providers/embody) |
+| **Mondae** | from $87/mo | from $126/mo | No membership fee, starting dose locks rate | [glp1prices.co/providers/mondae](https://glp1prices.co/providers/mondae) |
+| **Eden** | $99/mo | $129/mo | No membership fee, flat rate, HSA/FSA LMN | [glp1prices.co/providers/eden](https://glp1prices.co/providers/eden) |
+| **Wellmedr** | $99/21 days | $129/21 days | Flat rate, accepts HSA/FSA cards | [glp1prices.co/providers/wellmedr](https://glp1prices.co/providers/wellmedr) |
+| **Affinity Direct** | $143.65/28 days | $147.90/28 days | No membership fee, HSA/FSA LMN | [glp1prices.co/providers/affinity-direct](https://glp1prices.co/providers/affinity-direct) |
+| **Healthy Living Clinic** | $149/mo | $149/4 weeks (3-mo plan) | No membership fee | [glp1prices.co/providers/healthy-living-clinic](https://glp1prices.co/providers/healthy-living-clinic) |
+<!-- JAN1-2027-SNAPSHOT-END -->
+
 <!-- LIVE-2027-INDEX-START -->
 ## 2027 Live US GLP-1 Cash Price Index & Annual Cost Dataset (Verified Dec 26, 2026)
 
