@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>2027 US GLP-1 Same-Strength Cash Price Check: Advertised Starter vs Actual Prescribed Dose | GLP1Prices.co</title>
+<meta name="description" content="Check what US GLP-1 sellers actually charge at your prescribed strength (5 mg to 15 mg tirzepatide, 1 mg to 2.4 mg semaglutide, Zepbound, Wegovy pill, Ozempic, Foundayo) when an advertised starting price covers only a lower dose. Every seller page live-verified Dec 31, 2026." />
+<link rel="canonical" href="https://glp1prices.co/prices/same-price-any-dose" />
+<style>
+  :root { --brand:#07614D; --brand-pale:#ECF5F2; --ink:#111827; --muted:#4B5563; --border:#E5E7EB; --bg:#FFFFFF; --surf:#F9FAFB; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,sans-serif; color:var(--ink); background:var(--bg); line-height:1.5; }
+  .wrap { max-width:1040px; margin:0 auto; padding:24px 16px 56px; }
+  .kicker { font-size:12px; font-weight:700; letter-spacing:.06em; text-transform:uppercase; color:var(--brand); margin-bottom:6px; }
+  h1 { font-size:clamp(24px,4vw,34px); line-height:1.18; margin:0 0 10px; }
+  .lead { color:var(--muted); max-width:74ch; margin:0 0 18px; font-size:15px; }
+  .controls { display:flex; flex-wrap:wrap; gap:10px; padding:14px; background:var(--surf); border:1px solid var(--border); border-radius:14px; margin-bottom:18px; align-items:center; }
+  .controls label { font-size:13px; font-weight:600; color:var(--ink); display:flex; flex-direction:column; gap:4px; }
+  select { font-size:16px; padding:8px 12px; border-radius:10px; border:1px solid #D1D5DB; background:#fff; color:var(--ink); }
+  .btn { display:inline-block; background:var(--brand); color:#fff; text-decoration:none; font-weight:600; font-size:14px; padding:10px 14px; border-radius:10px; }
+  .btn-out { display:inline-block; background:#fff; color:var(--brand); border:1px solid var(--brand); text-decoration:none; font-weight:600; font-size:13px; padding:8px 12px; border-radius:10px; }
+  .cta-bar { display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; background:var(--brand-pale); border:1px solid #B7DDD2; border-radius:14px; padding:14px 16px; margin-bottom:20px; }
+  table { width:100%; border-collapse:collapse; font-size:14px; }
+  th, td { text-align:left; padding:10px 10px; border-bottom:1px solid var(--border); vertical-align:top; }
+  th { font-size:12px; text-transform:uppercase; letter-spacing:.04em; color:var(--muted); background:var(--surf); }
+  .mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-weight:700; }
+  .pill { display:inline-block; font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; }
+  .pill-jump { background:#FEF3C7; color:#92400E; }
+  .pill-flat { background:#ECF5F2; color:#07614D; }
+  .table-wrap { overflow-x:auto; border:1px solid var(--border); border-radius:14px; }
+  .note { font-size:12.5px; color:var(--muted); margin-top:16px; }
+  a { color:var(--brand); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="kicker">GLP1Prices.co · Live Seller Verification Audit · Dec 31, 2026</div>
+  <h1>Check Your Prescribed GLP-1 Strength vs. Advertised Starting Prices</h1>
+  <p class="lead">Many US cash-pay GLP-1 ads display an introductory price that covers only the lowest starting dose (2.5 mg tirzepatide, 0.25 mg semaglutide, or 1.5 mg oral). Pick your medicine and prescribed strength below to compare the advertised starter price against the verified same-strength charge — with direct links to verify at each seller and compare all 565 providers on GLP1Prices.co.</p>
+
+  <div class="cta-bar">
+    <div><strong>Compare all 232+ flat-rate and 565 total US providers by exact dose:</strong></div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a class="btn" id="liveDoseCta" href="https://glp1prices.co/tirzepatide/15-mg?utm_source=github_pages&utm_medium=lookup_tool&utm_campaign=same_strength_check_dec31">Open Live 15 mg Tirzepatide Index →</a>
+      <a class="btn-out" href="https://glp1prices.co/prices/same-price-any-dose?utm_source=github_pages&utm_medium=lookup_tool&utm_campaign=same_strength_check_dec31">Same Price Any Dose</a>
+      <a class="btn-out" href="https://glp1prices.co/prices/check-my-quote?utm_source=github_pages&utm_medium=lookup_tool&utm_campaign=same_strength_check_dec31">Check My Quote</a>
+    </div>
+  </div>
+
+  <div class="controls">
+    <label>Medicine Group
+      <select id="medFilter">
+        <option value="all">All Audited Offers (24)</option>
+        <option value="tirz">Compounded Tirzepatide (Not FDA-Approved)</option>
+        <option value="sema">Compounded Semaglutide (Not FDA-Approved)</option>
+        <option value="brand">FDA-Approved Brands (Zepbound, Wegovy, Ozempic, Foundayo)</option>
+        <option value="flat">Flat-Rate All-Dose Benchmarks ($0 Dose Jump)</option>
+      </select>
+    </label>
+    <label>Your Prescribed Weekly Strength
+      <select id="doseFilter">
+        <option value="all">Show Full Ladder (Starter → Top)</option>
+        <option value="2.5 mg">Tirzepatide / Zepbound 2.5 mg</option>
+        <option value="5 mg">Tirzepatide / Zepbound 5 mg</option>
+        <option value="7.5 mg">Tirzepatide / Zepbound 7.5 mg</option>
+        <option value="10 mg">Tirzepatide / Zepbound 10 mg</option>
+        <option value="12.5 mg">Tirzepatide / Zepbound 12.5 mg</option>
+        <option value="15 mg">Tirzepatide / Zepbound 15 mg</option>
+        <option value="0.25 mg">Semaglutide / Ozempic 0.25 mg</option>
+        <option value="0.5 mg">Semaglutide / Ozempic 0.5 mg</option>
+        <option value="1 mg">Semaglutide / Ozempic 1 mg</option>
+        <option value="1.7 mg">Semaglutide 1.7 mg</option>
+        <option value="2.4 mg">Semaglutide 2.4 mg</option>
+        <option value="2 mg">Ozempic pen 2 mg</option>
+        <option value="9 mg">Wegovy pill / Foundayo 9 mg</option>
+      </select>
+    </label>
+  </div>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Provider &amp; Medicine</th>
+          <th>Advertised Starting Price</th>
+          <th id="actualColHead">Actual Maintenance Charge</th>
+          <th>Jump vs Starter</th>
+          <th>Verify at Seller &amp; Compare</th>
+        </tr>
+      </thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <p class="note"><strong>Verification standard:</strong> Every seller URL above returned HTTP 200 on December 31, 2026 with the listed starting and maintenance prices published on the seller's own page. Compounded tirzepatide and compounded semaglutide are prepared by licensed pharmacies for individual prescriptions and are not FDA-approved. Informational price index only — not medical advice. Download the raw CSV: <a href="./same-strength-price-audit-2027.csv">same-strength-price-audit-2027.csv</a> · Full live index: <a href="https://glp1prices.co/data/tirzepatide-maintenance-2027?utm_source=github_pages&utm_medium=lookup_tool&utm_campaign=same_strength_check_dec31">glp1prices.co/data/tirzepatide-maintenance-2027</a>.</p>
+</div>
+<script>
+const ROWS = [{"provider": "LillyDirect (Zepbound)", "medicine": "Zepbound (tirzepatide)", "fda_status": "FDA-approved", "model": "tiered_by_strength", "ad_price": "$299", "ad_covers": "2.5 mg only", "mid_dose": "5 mg: $399", "top_dose": "7.5\u201315 mg: $449*", "jump_usd": 150, "unit": "per 28-day fill", "notes": "*$449 requires refilling within 45 days; prescriber visit separate", "seller_url": "https://www.lilly.com/lillydirect/medicines/zepbound", "index_path": "/brands/zepbound", "steps": {"2.5 mg": "$299", "5 mg": "$399", "7.5 mg": "$449", "10 mg": "$449", "12.5 mg": "$449", "15 mg": "$449"}}, {"provider": "NovoCare (Wegovy pill)", "medicine": "Wegovy pill (oral semaglutide)", "fda_status": "FDA-approved", "model": "tiered_by_strength", "ad_price": "$149", "ad_covers": "1.5 mg only", "mid_dose": "4 mg: $199", "top_dose": "9 or 25 mg: $299", "jump_usd": 150, "unit": "per 30-day fill", "notes": "2x starting price at maintenance oral strengths; prescriber visit separate", "seller_url": "https://www.novocare.com/obesity/products/wegovy/savings-offer.html", "index_path": "/brands/wegovy/pill", "steps": {"1.5 mg": "$149", "4 mg": "$199", "9 mg": "$299", "25 mg": "$299"}}, {"provider": "NovoCare (Ozempic pen)", "medicine": "Ozempic pen (semaglutide)", "fda_status": "FDA-approved", "model": "tiered_by_strength", "ad_price": "$349", "ad_covers": "0.25\u20131 mg", "mid_dose": "1 mg: $349", "top_dose": "2 mg: $499", "jump_usd": 150, "unit": "per 28-day fill", "notes": "2 mg pen jumps +$150/fill over 0.25\u20131 mg self-pay tier", "seller_url": "https://www.novocare.com/diabetes/products/ozempic/savings-offer.html", "index_path": "/brands/ozempic", "steps": {"0.25 mg": "$349", "0.5 mg": "$349", "1 mg": "$349", "2 mg": "$499"}}, {"provider": "LillyDirect (Foundayo)", "medicine": "Foundayo tablet (orforglipron)", "fda_status": "FDA-approved", "model": "tiered_by_strength", "ad_price": "$149", "ad_covers": "0.8 mg (or promo 2.5 mg)", "mid_dose": "2.5 mg: $199 reg", "top_dose": "5.5\u201317.2 mg: $299*", "jump_usd": 150, "unit": "per 30-day fill", "notes": "*14.5 and 17.2 mg require 45-day refill cadence; promo $149/$199 ends Mar 31, 2027", "seller_url": "https://lilly.com/lillydirect/medicines/foundayo/foundayo-full-terms-conditions", "index_path": "/brands/foundayo", "steps": {"0.8 mg": "$149", "2.5 mg": "$199", "5.5 mg": "$299", "9 mg": "$299", "14.5 mg": "$299", "17.2 mg": "$299"}}, {"provider": "Rolling Wellness", "medicine": "Compounded tirzepatide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$399", "ad_covers": "2.5 mg only", "mid_dose": "7.5 mg: $599 | 10 mg: $699", "top_dose": "15 mg: $899", "jump_usd": 500, "unit": "per 4 weeks", "notes": "5 mg $569; 12.5 mg $799; +$500/4wks from starter to 15 mg", "seller_url": "https://rollingwellness.life/services/weight-loss-therapies", "index_path": "/tirzepatide/15-mg", "steps": {"2.5 mg": "$399", "5 mg": "$569", "7.5 mg": "$599", "10 mg": "$699", "12.5 mg": "$799", "15 mg": "$899"}}, {"provider": "FullScopeMD", "medicine": "Compounded tirzepatide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$200", "ad_covers": "2.25 mg only", "mid_dose": "6.75 mg: $280 | 9 mg: $320", "top_dose": "14.75 mg: $450", "jump_usd": 250, "unit": "per 30-day supply", "notes": "4.5 mg $240; 11.25 mg $360; 13.5 mg $400", "seller_url": "https://www.fullscopemd.com/product-details/tirzepatide-injectables/", "index_path": "/tirzepatide/15-mg", "steps": {"2.5 mg": "$200 (2.25 mg)", "5 mg": "$240 (4.5 mg)", "7.5 mg": "$280 (6.75 mg)", "10 mg": "$320 (9 mg)", "12.5 mg": "$400 (13.5 mg)", "15 mg": "$450 (14.75 mg)"}}, {"provider": "Midi Health", "medicine": "Compounded tirzepatide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$210", "ad_covers": "1.25\u20132.5 mg", "mid_dose": "5 mg: $285 | 7.5\u201312.5 mg: $375", "top_dose": "13.75\u201315 mg: $434", "jump_usd": 224, "unit": "per 4 weeks", "notes": "Listed as GLP-1/GIP on Midi pricing page; jumps +$165 at 7.5 mg and +$224 at 13.75\u201315 mg", "seller_url": "https://joinmidi.com/glp1-pricing", "index_path": "/tirzepatide/10-mg", "steps": {"2.5 mg": "$210", "5 mg": "$285", "7.5 mg": "$375", "10 mg": "$375", "12.5 mg": "$375", "15 mg": "$434"}}, {"provider": "Coby Health", "medicine": "Compounded tirzepatide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$239", "ad_covers": "2.5 mg only", "mid_dose": "7.5 mg: $329 | 10 mg: $379", "top_dose": "12.5\u201315 mg: $439", "jump_usd": 200, "unit": "per month", "notes": "5 mg $299; +$140/mo at 10 mg and +$200/mo at 12.5\u201315 mg", "seller_url": "https://www.cobyhealth.com/treatments/weight-loss/tirzepatide", "index_path": "/tirzepatide/15-mg", "steps": {"2.5 mg": "$239", "5 mg": "$299", "7.5 mg": "$329", "10 mg": "$379", "12.5 mg": "$439", "15 mg": "$439"}}, {"provider": "WePeptideRx", "medicine": "Compounded tirzepatide + B12", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$159", "ad_covers": "2.5 mg only", "mid_dose": "7.5 mg: $249 | 10 mg: $269", "top_dose": "15 mg: $349", "jump_usd": 190, "unit": "per 30 days", "notes": "5 mg $199; 12.5 mg $319; more than doubles from 2.5 mg to 15 mg", "seller_url": "https://www.wepeptiderx.com/products/compounded-tirzepatide", "index_path": "/tirzepatide/15-mg", "steps": {"2.5 mg": "$159", "5 mg": "$199", "7.5 mg": "$249", "10 mg": "$269", "12.5 mg": "$319", "15 mg": "$349"}}, {"provider": "Pepti", "medicine": "Compounded tirzepatide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$159", "ad_covers": "2.5 mg only", "mid_dose": "7.5 mg: $189 | 10 mg: $239", "top_dose": "15 mg: $319", "jump_usd": 160, "unit": "per 28 days", "notes": "5 mg $179; 12.5 mg $249; exactly 2x starter price at 15 mg", "seller_url": "https://hellopepti.com/peptide/tirzepatide", "index_path": "/tirzepatide/15-mg", "steps": {"2.5 mg": "$159", "5 mg": "$179", "7.5 mg": "$189", "10 mg": "$239", "12.5 mg": "$249", "15 mg": "$319"}}, {"provider": "RonanRx", "medicine": "Compounded tirzepatide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$234", "ad_covers": "2.5 mg only", "mid_dose": "7.5 mg: $284 | 10 mg: $334", "top_dose": "15 mg: $384", "jump_usd": 150, "unit": "per 30 days", "notes": "5 mg $264; 12.5 mg $364", "seller_url": "https://ronanrx.com/tirzepatide", "index_path": "/tirzepatide/15-mg", "steps": {"2.5 mg": "$234", "5 mg": "$264", "7.5 mg": "$284", "10 mg": "$334", "12.5 mg": "$364", "15 mg": "$384"}}, {"provider": "Gentle Health", "medicine": "Compounded tirzepatide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$169", "ad_covers": "2.5\u20135 mg", "mid_dose": "7.5\u201310 mg: $219", "top_dose": "12.5\u201315 mg: $269", "jump_usd": 100, "unit": "per month", "notes": "Steps up +$50 at 7.5\u201310 mg and +$100 at 12.5\u201315 mg", "seller_url": "https://www.gentlehealth.com/tirzepatide", "index_path": "/tirzepatide/12-5-mg", "steps": {"2.5 mg": "$169", "5 mg": "$169", "7.5 mg": "$219", "10 mg": "$219", "12.5 mg": "$269", "15 mg": "$269"}}, {"provider": "Affinity Direct", "medicine": "Compounded tirzepatide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$147.90", "ad_covers": "2.5 mg only", "mid_dose": "7.5 mg: $190.40 | 10 mg: $203.15", "top_dose": "15 mg: $228.65", "jump_usd": 81, "unit": "per 28 days", "notes": "5 mg $177.65; 12.5 mg $215.90", "seller_url": "https://affinitydirect.com/weight-loss/pricing", "index_path": "/tirzepatide/10-mg", "steps": {"2.5 mg": "$147.90", "5 mg": "$177.65", "7.5 mg": "$190.40", "10 mg": "$203.15", "12.5 mg": "$215.90", "15 mg": "$228.65"}}, {"provider": "HuHealth", "medicine": "Compounded tirzepatide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$169", "ad_covers": "2.5\u20137.5 mg", "mid_dose": "7.5 mg: $169", "top_dose": "10\u201315 mg: $249", "jump_usd": 80, "unit": "per 28d / month", "notes": "$169 starter bracket caps at 7.5 mg; 10\u201315 mg requires $249/mo all-doses plan", "seller_url": "https://www.huhealth.co/treatments/tirzepatide", "index_path": "/tirzepatide/10-mg", "steps": {"2.5 mg": "$169", "5 mg": "$169", "7.5 mg": "$169", "10 mg": "$249", "12.5 mg": "$249", "15 mg": "$249"}}, {"provider": "Happy Care Meds", "medicine": "Compounded tirzepatide + B6", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$139", "ad_covers": "2.5 mg only", "mid_dose": "7.5 mg: $179 | 10 mg: $199", "top_dose": "15 mg: $209", "jump_usd": 70, "unit": "per 28 days (one-time)", "notes": "5 mg $159; 12.5 mg $199; 12-wk same-dose packs $299 (2.5 mg) to $529 (15 mg)", "seller_url": "https://happycaremeds.com/compounded-glp-1-cost/", "index_path": "/tirzepatide/15-mg", "steps": {"2.5 mg": "$139", "5 mg": "$159", "7.5 mg": "$179", "10 mg": "$199", "12.5 mg": "$199", "15 mg": "$209"}}, {"provider": "Pallas Health", "medicine": "Compounded tirzepatide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$249", "ad_covers": "2.5 mg only", "mid_dose": "5\u201310 mg: $274", "top_dose": "12.5\u201315 mg: $299", "jump_usd": 50, "unit": "per 28 days (monthly)", "notes": "Monthly renewal tiers step up by dose; multi-month bundles stay flat", "seller_url": "https://www.pallashealth.co/treatments/tirzepatide", "index_path": "/tirzepatide/12-5-mg", "steps": {"2.5 mg": "$249", "5 mg": "$274", "7.5 mg": "$274", "10 mg": "$274", "12.5 mg": "$299", "15 mg": "$299"}}, {"provider": "FullScopeMD", "medicine": "Compounded semaglutide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$190", "ad_covers": "0.2 mg only", "mid_dose": "1.2 mg: $270 | 1.6 mg: $290", "top_dose": "2.5 mg: $330", "jump_usd": 140, "unit": "per 30-day supply", "notes": "0.4 mg $210; 0.8 mg $250; 2.1 mg $310", "seller_url": "https://www.fullscopemd.com/product-details/semaglutide-injectables/", "index_path": "/semaglutide/2-4-mg", "steps": {"0.25 mg": "$190 (0.2 mg)", "0.5 mg": "$210 (0.4 mg)", "1 mg": "$270 (1.2 mg)", "1.7 mg": "$290 (1.6 mg)", "2.4 mg": "$330 (2.5 mg)"}}, {"provider": "WePeptideRx", "medicine": "Compounded semaglutide + B12", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$149", "ad_covers": "0.25 mg only", "mid_dose": "1 mg: $209 | 1.75 mg: $239", "top_dose": "2.5 mg: $259", "jump_usd": 110, "unit": "per 30 days", "notes": "0.5 mg $179; +$110/mo at top maintenance strength", "seller_url": "https://www.wepeptiderx.com/products/compounded-semaglutide", "index_path": "/semaglutide/2-4-mg", "steps": {"0.25 mg": "$149", "0.5 mg": "$179", "1 mg": "$209", "1.7 mg": "$239 (1.75 mg)", "2.4 mg": "$259 (2.5 mg)"}}, {"provider": "Pepti", "medicine": "Compounded semaglutide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$99", "ad_covers": "0.25 mg only", "mid_dose": "1 mg: $129 | 1.7 mg: $179", "top_dose": "2.5 mg: $199", "jump_usd": 100, "unit": "per 28 days", "notes": "0.5 mg $109; 2 mg $189; doubles from $99 starter to $199 at 2.5 mg", "seller_url": "https://hellopepti.com/peptide/semaglutide", "index_path": "/semaglutide/2-4-mg", "steps": {"0.25 mg": "$99", "0.5 mg": "$109", "1 mg": "$129", "1.7 mg": "$179", "2.4 mg": "$199 (2.5 mg)"}}, {"provider": "Coby Health", "medicine": "Compounded semaglutide", "fda_status": "Compounded (not FDA-approved)", "model": "tiered_by_strength", "ad_price": "$159", "ad_covers": "0.25 mg only", "mid_dose": "1 mg: $229", "top_dose": "1.7\u20132.4 mg: $249", "jump_usd": 90, "unit": "per month", "notes": "0.5 mg $199; +$90/mo at 1.7\u20132.4 mg", "seller_url": "https://www.cobyhealth.com/treatments/weight-loss/semaglutide", "index_path": "/semaglutide/2-4-mg", "steps": {"0.25 mg": "$159", "0.5 mg": "$199", "1 mg": "$229", "1.7 mg": "$249", "2.4 mg": "$249"}}, {"provider": "Wellmedr", "medicine": "Compounded tirzepatide & semaglutide", "fda_status": "Compounded (not FDA-approved)", "model": "flat_rate_all_doses", "ad_price": "$129 tirz / $99 sema", "ad_covers": "All doses thru 15 mg / 2.4 mg", "mid_dose": "Same price at every dose", "top_dose": "$129/21d (~$184/30d) tirz | $99/21d (~$141/30d) sema (12-mo: $65/$35)", "jump_usd": 0, "unit": "every 21 days (or 12-mo upfront)", "notes": "$0 dose escalation; note 21-day billing interval on rolling plan vs $780/$420 12-mo new-patient upfront", "seller_url": "https://www.wellmedr.com/pages/get-started-weight-loss", "index_path": "/providers/wellmedr", "steps": {"2.5 mg": "$129/21d ($65/mo 12m)", "5 mg": "$129/21d", "7.5 mg": "$129/21d", "10 mg": "$129/21d", "12.5 mg": "$129/21d", "15 mg": "$129/21d", "0.25 mg": "$99/21d ($35/mo 12m)", "1 mg": "$99/21d", "1.7 mg": "$99/21d", "2.4 mg": "$99/21d"}}, {"provider": "Collective", "medicine": "Compounded tirzepatide & semaglutide", "fda_status": "Compounded (not FDA-approved)", "model": "flat_rate_all_doses", "ad_price": "$69 tirz / $59 sema + $199/yr", "ad_covers": "All doses thru 15 mg / 2.4 mg", "mid_dose": "Same price at every dose", "top_dose": "~$86/mo tirz | ~$76/mo sema incl. yearly fee", "jump_usd": 0, "unit": "per month + $199/yr membership", "notes": "$0 dose escalation across 46 states (not AL, LA, MS, WA); membership billed after 21-day trial", "seller_url": "https://www.collective.org/", "index_path": "/providers/collective", "steps": {"2.5 mg": "$69+$199/yr", "5 mg": "$69+$199/yr", "7.5 mg": "$69+$199/yr", "10 mg": "$69+$199/yr", "12.5 mg": "$69+$199/yr", "15 mg": "$69+$199/yr", "0.25 mg": "$59+$199/yr", "1 mg": "$59+$199/yr", "1.7 mg": "$59+$199/yr", "2.4 mg": "$59+$199/yr"}}, {"provider": "Cielo", "medicine": "Compounded tirzepatide & semaglutide", "fda_status": "Compounded (not FDA-approved)", "model": "flat_rate_all_doses", "ad_price": "$99 tirz / $69 sema", "ad_covers": "All doses thru 15 mg / 2.4 mg", "mid_dose": "Same price at every dose", "top_dose": "$99/mo tirz | $69/mo sema (12-mo plan)", "jump_usd": 0, "unit": "per month (12-mo commitment)", "notes": "$0 dose escalation through top strength", "seller_url": "https://joincielo.health/tirzepatide", "index_path": "/providers/cielo", "steps": {"2.5 mg": "$99", "5 mg": "$99", "7.5 mg": "$99", "10 mg": "$99", "12.5 mg": "$99", "15 mg": "$99", "0.25 mg": "$69", "1 mg": "$69", "1.7 mg": "$69", "2.4 mg": "$69"}}, {"provider": "FlatRx", "medicine": "Compounded tirzepatide", "fda_status": "Compounded (not FDA-approved)", "model": "flat_rate_all_doses", "ad_price": "$118", "ad_covers": "All doses thru 15 mg", "mid_dose": "Same price at every dose", "top_dose": "$118/mo thru 15 mg", "jump_usd": 0, "unit": "per month (no membership fee)", "notes": "$0 dose escalation; no California referrals; verified directly on flatrx.io/pricing.md", "seller_url": "https://flatrx.io/pricing.md", "index_path": "/providers/flatrx", "steps": {"2.5 mg": "$118", "5 mg": "$118", "7.5 mg": "$118", "10 mg": "$118", "12.5 mg": "$118", "15 mg": "$118"}}];
+const UTM = "utm_source=github_pages&utm_medium=lookup_tool&utm_campaign=same_strength_check_dec31";
+const DOSE_LINKS = {
+  "2.5 mg": ["/tirzepatide/2-5-mg", "Open Live 2.5 mg Tirzepatide Index →"],
+  "5 mg": ["/tirzepatide/5-mg", "Open Live 5 mg Tirzepatide Index →"],
+  "7.5 mg": ["/tirzepatide/7-5-mg", "Open Live 7.5 mg Tirzepatide Index →"],
+  "10 mg": ["/tirzepatide/10-mg", "Open Live 10 mg Tirzepatide Index →"],
+  "12.5 mg": ["/tirzepatide/12-5-mg", "Open Live 12.5 mg Tirzepatide Index →"],
+  "15 mg": ["/tirzepatide/15-mg", "Open Live 15 mg Tirzepatide Index →"],
+  "0.25 mg": ["/semaglutide/0-25-mg", "Open Live 0.25 mg Semaglutide Index →"],
+  "0.5 mg": ["/semaglutide/0-5-mg", "Open Live 0.5 mg Semaglutide Index →"],
+  "1 mg": ["/semaglutide/1-mg", "Open Live 1 mg Semaglutide Index →"],
+  "1.7 mg": ["/semaglutide/1-7-mg", "Open Live 1.7 mg Semaglutide Index →"],
+  "2.4 mg": ["/semaglutide/2-4-mg", "Open Live 2.4 mg Semaglutide Index →"],
+  "2 mg": ["/brands/ozempic", "Open Live Ozempic Dose Index →"],
+  "9 mg": ["/brands/wegovy/pill", "Open Live Wegovy Pill Index →"]
+};
+function render() {
+  const med = document.getElementById("medFilter").value;
+  const dose = document.getElementById("doseFilter").value;
+  const cta = document.getElementById("liveDoseCta");
+  if (DOSE_LINKS[dose]) {
+    cta.href = "https://glp1prices.co" + DOSE_LINKS[dose][0] + "?" + UTM;
+    cta.textContent = DOSE_LINKS[dose][1];
+  } else {
+    cta.href = "https://glp1prices.co/tirzepatide/15-mg?" + UTM;
+    cta.textContent = "Open Live 15 mg Tirzepatide Index →";
+  }
+  document.getElementById("actualColHead").textContent = dose === "all" ? "Actual Mid / Top Strength Charge" : "Charge at " + dose;
+  const tbody = document.getElementById("tbody");
+  tbody.innerHTML = "";
+  const filtered = ROWS.filter(r => {
+    if (med === "brand" && r.fda_status !== "FDA-approved") return false;
+    if (med === "flat" && r.model !== "flat_rate_all_doses") return false;
+    if (med === "tirz" && !(r.medicine.toLowerCase().includes("tirzepatide") && r.fda_status !== "FDA-approved")) return false;
+    if (med === "sema" && !(r.medicine.toLowerCase().includes("semaglutide") && r.fda_status !== "FDA-approved")) return false;
+    if (dose !== "all" && !(r.steps && r.steps[dose])) return false;
+    return true;
+  });
+  filtered.forEach(r => {
+    const tr = document.createElement("tr");
+    const actualCell = dose === "all"
+      ? `<div>${r.mid_dose}</div><div class="mono">${r.top_dose}</div><div style="font-size:12px;color:#4B5563">${r.unit}</div>`
+      : `<div class="mono" style="font-size:16px;color:#07614D">${r.steps[dose]}</div><div style="font-size:12px;color:#4B5563">${r.unit} · ${r.notes}</div>`;
+    const badge = r.jump_usd > 0
+      ? `<span class="pill pill-jump">+$${r.jump_usd} max jump</span>`
+      : `<span class="pill pill-flat">$0 dose jump</span>`;
+    const targetPath = (dose !== "all" && DOSE_LINKS[dose] && r.fda_status !== "FDA-approved") ? DOSE_LINKS[dose][0] : r.index_path;
+    tr.innerHTML = `
+      <td><strong>${r.provider}</strong><div style="font-size:12.5px;color:#4B5563">${r.medicine} · ${r.fda_status}</div></td>
+      <td><div class="mono">${r.ad_price}</div><div style="font-size:12px;color:#4B5563">Covers: ${r.ad_covers}</div></td>
+      <td>${actualCell}</td>
+      <td>${badge}</td>
+      <td>
+        <div><a href="${r.seller_url}" target="_blank" rel="noopener">Verify at seller ↗</a></div>
+        <div style="margin-top:4px"><a href="https://glp1prices.co${targetPath}?${UTM}" target="_blank" rel="noopener"><strong>Compare same dose on GLP1Prices.co →</strong></a></div>
+      </td>`;
+    tbody.appendChild(tr);
+  });
+}
+document.getElementById("medFilter").addEventListener("change", render);
+document.getElementById("doseFilter").addEventListener("change", render);
+render();
+</script>
+</body>
+</html>
