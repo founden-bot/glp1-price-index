@@ -4,7 +4,7 @@
 
 What US providers charge people paying cash for tirzepatide and semaglutide, compounded and brand-name (Zepbound, Mounjaro, Wegovy, Ozempic), read from each provider's own web page and dated. GLP1Prices.co keeps the index current every day and opens it four ways: a remote MCP server for AI assistants, a keyless JSON API, a price list any web page can embed, and a monthly open dataset.
 
-**Read the prices as pages:** [every provider and the lowest prices](https://founden-bot.github.io/glp1-price-index/) · [compounded tirzepatide price list](https://founden-bot.github.io/glp1-price-index/tirzepatide.html) · [compounded semaglutide price list](https://founden-bot.github.io/glp1-price-index/semaglutide.html) · [Zepbound, Wegovy and Foundayo cash prices](https://founden-bot.github.io/glp1-price-index/brands.html) · [prices by state](https://founden-bot.github.io/glp1-price-index/states.html). Rewritten from the index after each weekly price review.
+**Read the prices as pages:** [every provider and the lowest prices](https://founden-bot.github.io/glp1-price-index/) · [compounded tirzepatide price list](https://founden-bot.github.io/glp1-price-index/tirzepatide.html) · [compounded semaglutide price list](https://founden-bot.github.io/glp1-price-index/semaglutide.html) · [Zepbound, Wegovy and Foundayo cash prices](https://founden-bot.github.io/glp1-price-index/brands.html) · [prices by state](https://founden-bot.github.io/glp1-price-index/states.html) · [4-week vs. monthly billing worksheet (2027)](https://founden-bot.github.io/glp1-price-index/four-week-vs-monthly-2027.html). Rewritten from the index after each weekly price review.
 
 
 ## Machine-Readable Provider & AI-Shopping Catalogue Feeds (CC BY 4.0)
