@@ -5,9 +5,9 @@ title: "2027 Live US GLP-1 Cash Price Index & Annual Cost Dataset (GLP1Prices.co
 authors:
   - name: "GLP1Prices.co"
     website: "https://glp1prices.co"
-version: "2026.12.26"
-date-released: "2026-12-26"
-doi: "10.5281/zenodo.25645172"
+version: "2027.01.01"
+date-released: "2027-01-01"
+doi: "10.5281/zenodo.25882131"
 url: "https://glp1prices.co/data"
 repository-code: "https://github.com/founden-bot/glp1-price-index"
 license: CC-BY-4.0

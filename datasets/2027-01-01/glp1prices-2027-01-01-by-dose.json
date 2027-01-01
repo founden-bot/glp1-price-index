@@ -1,0 +1,528 @@
+{
+  "dataset": "GLP1Prices.co January 1, 2027 US Per-Dose & Titration Cash Price Index",
+  "version": "2027.01.01",
+  "updated_at": "2027-01-01",
+  "license": "CC BY 4.0",
+  "canonical_site": "https://glp1prices.co",
+  "calculator_url": "https://glp1prices.co/tools/titration-cost-calculator",
+  "coverage": {
+    "verified_prices": 1525,
+    "providers": 565,
+    "full_curve_tirzepatide_clinics": 52,
+    "full_curve_semaglutide_clinics": 48
+  },
+  "titration_benchmarks": {
+    "compounded_tirzepatide": {
+      "median_90d_usd": 705,
+      "median_6mo_usd": 1410,
+      "lowest_90d_usd": 354,
+      "lowest_6mo_usd": 613,
+      "top_clinics": [
+        {
+          "provider": "Collective",
+          "slug": "collective",
+          "billed": "$69 a month + $199 yearly membership",
+          "usd_90d": 406,
+          "usd_6mo": 613,
+          "usd_12mo": 1027,
+          "trap": "$199/yr membership bills day 22 (after 21-day trial)"
+        },
+        {
+          "provider": "Eden",
+          "slug": "eden",
+          "billed": "$129 a month",
+          "usd_90d": 387,
+          "usd_6mo": 774,
+          "usd_12mo": 1548,
+          "trap": null
+        },
+        {
+          "provider": "Healthy Living Clinic",
+          "slug": "healthy-living-clinic",
+          "billed": "$149 every 4 weeks",
+          "usd_90d": 486,
+          "usd_6mo": 1083,
+          "usd_12mo": 2277,
+          "trap": "Bills every 28 days (13 fills/yr, not 12)"
+        },
+        {
+          "provider": "Embody",
+          "slug": "embody",
+          "billed": "$129 a month",
+          "usd_90d": 387,
+          "usd_6mo": 774,
+          "usd_12mo": 1548,
+          "trap": null
+        },
+        {
+          "provider": "FlatRx",
+          "slug": "flatrx",
+          "billed": "$118 a month",
+          "usd_90d": 354,
+          "usd_6mo": 708,
+          "usd_12mo": 1416,
+          "trap": null
+        },
+        {
+          "provider": "Affinity Direct",
+          "slug": "affinity-direct",
+          "billed": "$147.90 every 28 days",
+          "usd_90d": 560,
+          "usd_6mo": 1264,
+          "usd_12mo": 2754,
+          "trap": "Bills every 28 days (13 fills/yr, not 12)"
+        },
+        {
+          "provider": "Biotech Lifestyle",
+          "slug": "biotech-lifestyle",
+          "billed": "$128 a month",
+          "usd_90d": 414,
+          "usd_6mo": 928,
+          "usd_12mo": 2032,
+          "trap": "Dose step-up adds +$56/mo by month 6 (15 mg)"
+        },
+        {
+          "provider": "MaxLife",
+          "slug": "maxlife",
+          "billed": "$120 a month",
+          "usd_90d": 360,
+          "usd_6mo": 720,
+          "usd_12mo": 1440,
+          "trap": null
+        }
+      ]
+    },
+    "compounded_semaglutide": {
+      "median_90d_usd": 525,
+      "median_6mo_usd": 1050,
+      "lowest_90d_usd": 237,
+      "lowest_6mo_usd": 474,
+      "top_clinics": [
+        {
+          "provider": "Collective",
+          "slug": "collective",
+          "billed": "$59 a month + $199 yearly membership",
+          "usd_90d": 376,
+          "usd_6mo": 553,
+          "usd_12mo": 907,
+          "trap": "$199/yr membership bills day 22 (after 21-day trial)"
+        },
+        {
+          "provider": "Eden",
+          "slug": "eden",
+          "billed": "$99 a month",
+          "usd_90d": 297,
+          "usd_6mo": 594,
+          "usd_12mo": 1188,
+          "trap": null
+        },
+        {
+          "provider": "Embody",
+          "slug": "embody",
+          "billed": "$79 a month",
+          "usd_90d": 237,
+          "usd_6mo": 474,
+          "usd_12mo": 948,
+          "trap": null
+        },
+        {
+          "provider": "FeelGood",
+          "slug": "feelgood",
+          "billed": "$89 a month",
+          "usd_90d": 267,
+          "usd_6mo": 534,
+          "usd_12mo": 1068,
+          "trap": null
+        },
+        {
+          "provider": "Direct Meds",
+          "slug": "direct-meds",
+          "billed": "$79 a month",
+          "usd_90d": 257,
+          "usd_6mo": 515,
+          "usd_12mo": 1030,
+          "trap": "Bills every 28 days (13 fills/yr, not 12)"
+        },
+        {
+          "provider": "Sprout Health",
+          "slug": "sprout-health",
+          "billed": "$79 every 28 days",
+          "usd_90d": 257,
+          "usd_6mo": 515,
+          "usd_12mo": 1030,
+          "trap": "Bills every 28 days (13 fills/yr, not 12)"
+        },
+        {
+          "provider": "T·TIME",
+          "slug": "t-time",
+          "billed": "$297 for a 90-day supply",
+          "usd_90d": 301,
+          "usd_6mo": 602,
+          "usd_12mo": 1205,
+          "trap": null
+        },
+        {
+          "provider": "FlatRx",
+          "slug": "flatrx",
+          "billed": "$99 a month",
+          "usd_90d": 297,
+          "usd_6mo": 594,
+          "usd_12mo": 1188,
+          "trap": null
+        }
+      ]
+    },
+    "fda_zepbound_lillydirect": {
+      "usd_90d": 1147,
+      "usd_6mo": 2494,
+      "usd_12mo": 5637
+    },
+    "fda_wegovy_novocare": {
+      "usd_90d": 1047,
+      "usd_6mo": 2094,
+      "usd_12mo": 4537
+    }
+  },
+  "by_dose": [
+    {
+      "category": "compounded",
+      "medicine": "Compounded tirzepatide",
+      "dose": "2.5 mg",
+      "lowest_month_to_month": "$69 a month + $199 yearly membership at Collective",
+      "lowest_all_plans": "$780 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 235,
+      "providers_count": 475,
+      "full_year_cash_usd": 2820,
+      "full_year_online_clinic": "$69 a month + $199 yearly membership at Collective",
+      "canonical_url": "https://glp1prices.co/tirzepatide/2-5-mg"
+    },
+    {
+      "category": "compounded",
+      "medicine": "Compounded tirzepatide",
+      "dose": "5 mg",
+      "lowest_month_to_month": "$69 a month + $199 yearly membership at Collective",
+      "lowest_all_plans": "$780 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 225,
+      "providers_count": 241,
+      "full_year_cash_usd": 2700,
+      "full_year_online_clinic": "$69 a month + $199 yearly membership at Collective",
+      "canonical_url": "https://glp1prices.co/tirzepatide/5-mg"
+    },
+    {
+      "category": "compounded",
+      "medicine": "Compounded tirzepatide",
+      "dose": "7.5 mg",
+      "lowest_month_to_month": "$69 a month + $199 yearly membership at Collective",
+      "lowest_all_plans": "$780 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 235,
+      "providers_count": 239,
+      "full_year_cash_usd": 2820,
+      "full_year_online_clinic": "$69 a month + $199 yearly membership at Collective",
+      "canonical_url": "https://glp1prices.co/tirzepatide/7-5-mg"
+    },
+    {
+      "category": "compounded",
+      "medicine": "Compounded tirzepatide",
+      "dose": "10 mg",
+      "lowest_month_to_month": "$69 a month + $199 yearly membership at Collective",
+      "lowest_all_plans": "$780 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 239,
+      "providers_count": 241,
+      "full_year_cash_usd": 2868,
+      "full_year_online_clinic": "$69 a month + $199 yearly membership at Collective",
+      "canonical_url": "https://glp1prices.co/tirzepatide/10-mg"
+    },
+    {
+      "category": "compounded",
+      "medicine": "Compounded tirzepatide",
+      "dose": "12.5 mg",
+      "lowest_month_to_month": "$69 a month + $199 yearly membership at Collective",
+      "lowest_all_plans": "$780 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 239,
+      "providers_count": 239,
+      "full_year_cash_usd": 2868,
+      "full_year_online_clinic": "$69 a month + $199 yearly membership at Collective",
+      "canonical_url": "https://glp1prices.co/tirzepatide/12-5-mg"
+    },
+    {
+      "category": "compounded",
+      "medicine": "Compounded tirzepatide",
+      "dose": "15 mg",
+      "lowest_month_to_month": "$69 a month + $199 yearly membership at Collective",
+      "lowest_all_plans": "$780 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 239,
+      "providers_count": 236,
+      "full_year_cash_usd": 2868,
+      "full_year_online_clinic": "$69 a month + $199 yearly membership at Collective",
+      "canonical_url": "https://glp1prices.co/tirzepatide/15-mg"
+    },
+    {
+      "category": "compounded",
+      "medicine": "Compounded semaglutide",
+      "dose": "0.25 mg",
+      "lowest_month_to_month": "from $49 a month at JoinSkinny",
+      "lowest_all_plans": "$420 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 175,
+      "providers_count": 474,
+      "full_year_cash_usd": 2100,
+      "full_year_online_clinic": "from $49 a month at JoinSkinny",
+      "canonical_url": "https://glp1prices.co/semaglutide/0-25-mg"
+    },
+    {
+      "category": "compounded",
+      "medicine": "Compounded semaglutide",
+      "dose": "0.5 mg",
+      "lowest_month_to_month": "from $49 a month at JoinSkinny",
+      "lowest_all_plans": "$420 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 169,
+      "providers_count": 226,
+      "full_year_cash_usd": 2028,
+      "full_year_online_clinic": "from $49 a month at JoinSkinny",
+      "canonical_url": "https://glp1prices.co/semaglutide/0-5-mg"
+    },
+    {
+      "category": "compounded",
+      "medicine": "Compounded semaglutide",
+      "dose": "1 mg",
+      "lowest_month_to_month": "from $49 a month at JoinSkinny",
+      "lowest_all_plans": "$420 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 170,
+      "providers_count": 228,
+      "full_year_cash_usd": 2040,
+      "full_year_online_clinic": "from $49 a month at JoinSkinny",
+      "canonical_url": "https://glp1prices.co/semaglutide/1-mg"
+    },
+    {
+      "category": "compounded",
+      "medicine": "Compounded semaglutide",
+      "dose": "1.7 mg",
+      "lowest_month_to_month": "from $49 a month at JoinSkinny",
+      "lowest_all_plans": "$420 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 171,
+      "providers_count": 217,
+      "full_year_cash_usd": 2052,
+      "full_year_online_clinic": "from $49 a month at JoinSkinny",
+      "canonical_url": "https://glp1prices.co/semaglutide/1-7-mg"
+    },
+    {
+      "category": "compounded",
+      "medicine": "Compounded semaglutide",
+      "dose": "2 mg",
+      "lowest_month_to_month": "from $49 a month at JoinSkinny",
+      "lowest_all_plans": "$420 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 170,
+      "providers_count": 212,
+      "full_year_cash_usd": 2040,
+      "full_year_online_clinic": "from $49 a month at JoinSkinny",
+      "canonical_url": "https://glp1prices.co/semaglutide/2-mg"
+    },
+    {
+      "category": "compounded",
+      "medicine": "Compounded semaglutide",
+      "dose": "2.4 mg",
+      "lowest_month_to_month": "from $49 a month at JoinSkinny",
+      "lowest_all_plans": "$420 every 12 months at Wellmedr (12-month plan)",
+      "median_monthly_usd": 172,
+      "providers_count": 217,
+      "full_year_cash_usd": 2064,
+      "full_year_online_clinic": "from $49 a month at JoinSkinny",
+      "canonical_url": "https://glp1prices.co/semaglutide/2-4-mg"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Zepbound",
+      "dose": "2.5 mg",
+      "lowest_month_to_month": "$299 at LillyDirect",
+      "lowest_all_plans": "$299 at LillyDirect",
+      "median_monthly_usd": 299,
+      "providers_count": null,
+      "full_year_cash_usd": 3887,
+      "full_year_online_clinic": "$4,715 at Forva Health",
+      "canonical_url": "https://glp1prices.co/brands/zepbound"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Zepbound",
+      "dose": "5 mg",
+      "lowest_month_to_month": "$399 at LillyDirect",
+      "lowest_all_plans": "$399 at LillyDirect",
+      "median_monthly_usd": 399,
+      "providers_count": null,
+      "full_year_cash_usd": 5187,
+      "full_year_online_clinic": "$6,015 at Forva Health",
+      "canonical_url": "https://glp1prices.co/brands/zepbound"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Zepbound",
+      "dose": "7.5 to 15 mg",
+      "lowest_month_to_month": "$449 at LillyDirect",
+      "lowest_all_plans": "$449 at LillyDirect",
+      "median_monthly_usd": 449,
+      "providers_count": null,
+      "full_year_cash_usd": 5837,
+      "full_year_online_clinic": "$6,665 at Forva Health",
+      "canonical_url": "https://glp1prices.co/brands/zepbound"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Wegovy pen",
+      "dose": "0.25 to 2.4 mg",
+      "lowest_month_to_month": "$349 at NovoCare",
+      "lowest_all_plans": "$349 at NovoCare",
+      "median_monthly_usd": 349,
+      "providers_count": null,
+      "full_year_cash_usd": 4537,
+      "full_year_online_clinic": "$5,365 at Forva Health",
+      "canonical_url": "https://glp1prices.co/brands/wegovy"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Wegovy pen",
+      "dose": "7.2 mg",
+      "lowest_month_to_month": "$399 at NovoCare",
+      "lowest_all_plans": "$399 at NovoCare",
+      "median_monthly_usd": 399,
+      "providers_count": null,
+      "full_year_cash_usd": 5187,
+      "full_year_online_clinic": "$6,015 at Forva Health",
+      "canonical_url": "https://glp1prices.co/brands/wegovy"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Wegovy pill",
+      "dose": "1.5 mg",
+      "lowest_month_to_month": "$149 at NovoCare",
+      "lowest_all_plans": "$149 at NovoCare",
+      "median_monthly_usd": 149,
+      "providers_count": null,
+      "full_year_cash_usd": 1788,
+      "full_year_online_clinic": "$2,616 at Forva Health",
+      "canonical_url": "https://glp1prices.co/brands/wegovy"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Wegovy pill",
+      "dose": "4 mg",
+      "lowest_month_to_month": "$199 at NovoCare",
+      "lowest_all_plans": "$199 at NovoCare",
+      "median_monthly_usd": 199,
+      "providers_count": null,
+      "full_year_cash_usd": 2388,
+      "full_year_online_clinic": "$3,216 at Forva Health",
+      "canonical_url": "https://glp1prices.co/brands/wegovy"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Wegovy pill",
+      "dose": "9 and 25 mg",
+      "lowest_month_to_month": "$299 at NovoCare",
+      "lowest_all_plans": "$299 at NovoCare",
+      "median_monthly_usd": 299,
+      "providers_count": null,
+      "full_year_cash_usd": 3588,
+      "full_year_online_clinic": "$4,416 at Forva Health",
+      "canonical_url": "https://glp1prices.co/brands/wegovy"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Foundayo",
+      "dose": "0.8 mg",
+      "lowest_month_to_month": "$149 at LillyDirect",
+      "lowest_all_plans": "$149 at LillyDirect",
+      "median_monthly_usd": 149,
+      "providers_count": null,
+      "full_year_cash_usd": 1788,
+      "full_year_online_clinic": "$2,616 at Forva Health",
+      "canonical_url": "https://glp1prices.co/brands/foundayo"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Foundayo",
+      "dose": "2.5 mg",
+      "lowest_month_to_month": "$199 at LillyDirect",
+      "lowest_all_plans": "$199 at LillyDirect",
+      "median_monthly_usd": 199,
+      "providers_count": null,
+      "full_year_cash_usd": 2388,
+      "full_year_online_clinic": "$3,576 at Sesame",
+      "canonical_url": "https://glp1prices.co/brands/foundayo"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Foundayo",
+      "dose": "5.5 and 9 mg",
+      "lowest_month_to_month": "$299 at LillyDirect",
+      "lowest_all_plans": "$299 at LillyDirect",
+      "median_monthly_usd": 299,
+      "providers_count": null,
+      "full_year_cash_usd": 3588,
+      "full_year_online_clinic": "$4,776 at Sesame",
+      "canonical_url": "https://glp1prices.co/brands/foundayo"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Foundayo",
+      "dose": "14.5 and 17.2 mg",
+      "lowest_month_to_month": "$299 at LillyDirect",
+      "lowest_all_plans": "$299 at LillyDirect",
+      "median_monthly_usd": 299,
+      "providers_count": null,
+      "full_year_cash_usd": 3588,
+      "full_year_online_clinic": "$4,416 at Forva Health",
+      "canonical_url": "https://glp1prices.co/brands/foundayo"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Ozempic",
+      "dose": "0.25 to 1 mg",
+      "lowest_month_to_month": "$349 at NovoCare",
+      "lowest_all_plans": "$349 at NovoCare",
+      "median_monthly_usd": 349,
+      "providers_count": null,
+      "full_year_cash_usd": 4537,
+      "full_year_online_clinic": "$5,725 at Sesame",
+      "canonical_url": "https://glp1prices.co/brands/ozempic"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Ozempic",
+      "dose": "2 mg",
+      "lowest_month_to_month": "$499 at NovoCare",
+      "lowest_all_plans": "$499 at NovoCare",
+      "median_monthly_usd": 499,
+      "providers_count": null,
+      "full_year_cash_usd": 6487,
+      "full_year_online_clinic": "$7,675 at Sesame",
+      "canonical_url": "https://glp1prices.co/brands/ozempic"
+    },
+    {
+      "category": "fda_approved_brand",
+      "medicine": "Mounjaro",
+      "dose": "2.5 to 15 mg",
+      "lowest_month_to_month": "$499 at LillyDirect",
+      "lowest_all_plans": "$499 at LillyDirect",
+      "median_monthly_usd": 499,
+      "providers_count": null,
+      "full_year_cash_usd": 6487,
+      "full_year_online_clinic": "$8,424 at Found",
+      "canonical_url": "https://glp1prices.co/brands/mounjaro"
+    }
+  ],
+  "ai_briefs": [
+    "https://glp1prices.co/ai/glp1-cash-price-index-2027.md",
+    "https://glp1prices.co/ai/january-2027-cash-pay.md",
+    "https://glp1prices.co/ai/tirzepatide-and-semaglutide-by-dose-2027.md",
+    "https://glp1prices.co/ai/2027-insurance-coverage-loss.md",
+    "https://glp1prices.co/ai/deductible-reset-2027.md",
+    "https://glp1prices.co/ai/us-states-cash-prices.md",
+    "https://glp1prices.co/ai/oral-pills-and-retatrutide.md",
+    "https://glp1prices.co/ai/clinic-trust-and-proof-cards.md",
+    "https://glp1prices.co/ai/es-precios-glp1-2027.md",
+    "https://glp1prices.co/ai/oral-glp1-dataset-2027.md",
+    "https://glp1prices.co/ai/tirzepatide-maintenance-2027.md",
+    "https://glp1prices.co/ai/insurer-exclusion-workarounds-2027.md",
+    "https://glp1prices.co/ai/hsa-fsa-lmn-pricing-2027.md",
+    "https://glp1prices.co/ai/glp1-90-day-and-6-month-titration-cost-2027.md"
+  ]
+}

@@ -1,5 +1,7 @@
 # GLP-1 Price Index (GLP1Prices.co)
 
+> **January 1, 2027 Release (`v2027.01.01`):** [Per-Dose Tirzepatide & Semaglutide + True 90-Day / 6-Month Titration Index](https://founden-bot.github.io/glp1-price-index/january-2027-per-dose-tirzepatide-semaglutide-titration-index.html) · [Zenodo DOI 10.5281/zenodo.25882131](https://doi.org/10.5281/zenodo.25882131) · [Interactive 50-State 90-Day & 6-Month Calculator](https://glp1prices.co/tools/titration-cost-calculator) · [All 14 Live `/ai/*.md` Briefs](ai/)
+
 [![GLP1Prices.co MCP connector](https://glama.ai/mcp/connectors/co.glp1prices/glp1-price-index/badges/score.svg)](https://glama.ai/mcp/connectors/co.glp1prices/glp1-price-index)
 
 What US providers charge people paying cash for tirzepatide and semaglutide, compounded and brand-name (Zepbound, Mounjaro, Wegovy, Ozempic), read from each provider's own web page and dated. GLP1Prices.co keeps the index current every day and opens it four ways: a remote MCP server for AI assistants, a keyless JSON API, a price list any web page can embed, and a monthly open dataset.

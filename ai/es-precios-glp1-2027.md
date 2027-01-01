@@ -1,6 +1,6 @@
 # Precios de GLP-1 sin seguro en Estados Unidos en 2027 (GLP1Prices.co en espanol)
 
-Actualizado Dec 26, 2026. Indice diario con 1518 precios en efectivo de 563 clinicas y farmacias en Estados Unidos. Los medicamentos compuestos (compounded) no estan aprobados por la FDA (not FDA-approved). No es consejo medico. Licencia: CC BY 4.0. Guia completa en espanol: https://glp1prices.co/es
+Actualizado Jan 2, 2027. Indice diario con 1525 precios en efectivo de 565 clinicas y farmacias en Estados Unidos. Los medicamentos compuestos (compounded) no estan aprobados por la FDA (not FDA-approved). No es consejo medico. Licencia: CC BY 4.0. Guia completa en espanol: https://glp1prices.co/es
 
 ## Clinicas de telesalud con atencion medica en espanol (EE. UU.)
 
@@ -10,18 +10,18 @@ Actualizado Dec 26, 2026. Indice diario con 1518 precios en efectivo de 563 clin
 ## Precios en efectivo de medicamentos compuestos en EE. UU. (not FDA-approved / no aprobados por la FDA)
 
 ### Semaglutida compuesta
-- **Collective**: $59 al mes + $199 de membresía al año (Mes a mes) (https://glp1prices.co/providers/collective)
+- **Collective**: $59 al mes + $199 de membresía al año (https://glp1prices.co/providers/collective)
 - **Embody**: $79 al mes (Mes a mes · Su sitio nombra 4 farmacias) (https://glp1prices.co/providers/embody)
-- **AbundRX**: $77 cada 4 semanas (Mes a mes) (https://glp1prices.co/providers/abundrx)
 - **Mondae**: desde $87 al mes (Mes a mes · o $414 por 6 meses pagados juntos) (https://glp1prices.co/providers/mondae)
 - **Direct Meds**: $79 al mes (Mes a mes · o $588 por 12 meses pagados juntos) (https://glp1prices.co/providers/direct-meds)
+- **Sprout Health**: $79 cada 28 días (Mes a mes · o $828 por 12 meses pagados juntos · Farmacia en su sitio: Foothills Professional Pharmacy y Promise Pharmacy) (https://glp1prices.co/providers/sprout-health)
 
 ### Tirzepatida compuesta
-- **Collective**: $69 al mes + $199 de membresía al año (Mes a mes) (https://glp1prices.co/providers/collective)
+- **Collective**: $69 al mes + $199 de membresía al año (https://glp1prices.co/providers/collective)
 - **Eden**: $129 al mes (Mes a mes) (https://glp1prices.co/providers/eden)
 - **Healthy Living Clinic**: $149 cada 4 semanas (Plan de 3 meses) (https://glp1prices.co/providers/healthy-living-clinic)
-- **LumiMeds**: $119 al mes (Mes a mes) (https://glp1prices.co/providers/lumimeds)
-- **FlatRx**: $118 al mes (Mes a mes · o $327 por 3 meses pagados juntos · Su sitio nombra 4 farmacias) (https://glp1prices.co/providers/flatrx)
+- **Mondae**: desde $126 al mes (Mes a mes · o $660 por 6 meses pagados juntos) (https://glp1prices.co/providers/mondae)
+- **Affinity Direct**: $147.90 cada 28 días (Mes a mes · o $360 por 3 meses pagados juntos) (https://glp1prices.co/providers/affinity-direct)
 
 ## Medicamentos de marca aprobados por la FDA sin seguro (EE. UU.)
 

@@ -1,0 +1,108 @@
+medicine,provider_name,provider_slug,billed_price,total_90d_usd,total_6mo_usd,total_12mo_usd,consult_terms,shipping_terms,cancel_policy,billing_or_trap_notes,canonical_url
+compounded_tirzepatide,Collective,collective,$69 a month + $199 yearly membership,406,613,1027,$0 consult (in $199 annual fee),Free 2-day cold shipping,Cancel anytime online (21-day free membership trial),$199/yr membership bills day 22 (after 21-day trial),https://glp1prices.co/providers/collective
+compounded_tirzepatide,Eden,eden,$129 a month,387,774,1548,$0 consult included,Free expedited shipping,Cancel 48h+ before renewal,,https://glp1prices.co/providers/eden
+compounded_tirzepatide,Healthy Living Clinic,healthy-living-clinic,$149 every 4 weeks,486,1083,2277,$0 consult included,Free shipping (3-5 business days),12-week box = 3 payments once shipped; cancel 5d+ before next box,"Bills every 28 days (13 fills/yr, not 12) | 12-week box: all 3 payments owed once shipped | Dose step-up adds +$37/mo by month 6 (15 mg)",https://glp1prices.co/providers/healthy-living-clinic
+compounded_tirzepatide,Embody,embody,$129 a month,387,774,1548,$0 consult included,Free expedited shipping,Auto-renews; cancel 72h+ before billing,,https://glp1prices.co/providers/embody
+compounded_tirzepatide,FlatRx,flatrx,$118 a month,354,708,1416,$0 consult included,Free shipping included,Auto-renews; cancel before next billing,,https://glp1prices.co/providers/flatrx
+compounded_tirzepatide,Affinity Direct,affinity-direct,$147.90 every 28 days,560,1264,2754,$0 consult included,Free 2-day shipping,One-time purchase or cancel auto-refill anytime,"Bills every 28 days (13 fills/yr, not 12) | Dose step-up adds +$87/mo by month 6 (15 mg)",https://glp1prices.co/providers/affinity-direct
+compounded_tirzepatide,Biotech Lifestyle,biotech-lifestyle,$128 a month,414,928,2032,,Next-day shipping,,Dose step-up adds +$56/mo by month 6 (15 mg),https://glp1prices.co/providers/biotech-lifestyle
+compounded_tirzepatide,MaxLife,maxlife,$120 a month,360,720,1440,$0 consult included,Free expedited shipping,No contract; cancel anytime before next cycle,,https://glp1prices.co/providers/maxlife
+compounded_tirzepatide,NexLife,nexlife,$129 every 4 weeks,420,841,1682,$0 consult included,Free expedited shipping,30-day cancel notice on monthly (1 extra renewal billed),"Bills every 28 days (13 fills/yr, not 12) | 30-day cancel notice bills 1 extra cycle",https://glp1prices.co/providers/nexlife
+compounded_tirzepatide,T·TIME,t-time,$447 for a 90-day supply,453,906,1813,$0 consult included,Shipping included,,,https://glp1prices.co/providers/t-time
+compounded_tirzepatide,FeelGood,feelgood,$149 a month,447,894,1788,$0 consult included,Free 1-2 day shipping,Cancel anytime before pharmacy dispatch,,https://glp1prices.co/providers/feelgood
+compounded_tirzepatide,bmiMD,bmimd,$139 a month,417,834,1668,,,,,https://glp1prices.co/providers/bmimd
+compounded_tirzepatide,Direct Meds,direct-meds,$129 a month,420,841,1682,$0 consult included,Free 1-2 day shipping,Auto-renews; cancel anytime in portal,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/direct-meds
+compounded_tirzepatide,Sprout Health,sprout-health,$129 every 28 days,420,841,1682,$0 consult included,Free shipping included,Auto-renews; cancel 48h+ before billing,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/sprout-health
+compounded_tirzepatide,Wellmedr,wellmedr,$129 every 21 days,561,1121,2242,$0 consult included,Free shipping included,21-day plan auto-renews every 21 days; cancel anytime,"Bills every 21 days (4 bills in 84 days, not monthly)",https://glp1prices.co/providers/wellmedr
+compounded_tirzepatide,Shed,shed,$149 a month,447,894,1788,,,,,https://glp1prices.co/providers/shed
+compounded_tirzepatide,Lttl,lttl,$149 a month,447,894,1788,$0 consult included,Overnight shipping,,,https://glp1prices.co/providers/lttl
+compounded_tirzepatide,Happy Care Meds,happy-care-meds,$139 every 28 days,518,1178,2540,$0 video consult included,Free shipping (48-72h),One-time purchase (no auto-refill),"Bills every 28 days (13 fills/yr, not 12) | Dose step-up adds +$76/mo by month 6 (15 mg)",https://glp1prices.co/providers/happy-care-meds
+compounded_tirzepatide,Gimme Care,gimme-care,$169 a month,507,1014,2028,,,Do it before the cutoff date shown when you bought the plan,,https://glp1prices.co/providers/gimme-care
+compounded_tirzepatide,Join Luma,join-luma,$169 a month,507,1014,2028,$0 consult included,Free 2-day shipping,,,https://glp1prices.co/providers/join-luma
+compounded_tirzepatide,Lito Health,lito-health,$169 a month,514,1028,2056,$0 consult ($0 if not approved),Free 1-2 day shipping,Auto-renews; cancel anytime before renewal,"Intro order is $135, then renews at $169 (+$34)",https://glp1prices.co/providers/lito-health
+compounded_tirzepatide,MEDGm,medgm,$169 a month,507,1014,2028,,,,,https://glp1prices.co/providers/medgm
+compounded_tirzepatide,ElliotMeds,elliotmeds,$189 a month,567,1134,2268,$0 consult (full refund if declined),Free overnight shipping,One-time purchase (no auto-refill),,https://glp1prices.co/providers/elliotmeds
+compounded_tirzepatide,Pepti,pepti,$159 every 28 days,572,1449,3528,,Overnight shipping,,"Bills every 28 days (13 fills/yr, not 12) | Dose step-up adds +$174/mo by month 6 (15 mg)",https://glp1prices.co/providers/pepti
+compounded_tirzepatide,LumiMeds,lumimeds,$199 a month,597,1194,2388,$0 consult included,Shipping included,,,https://glp1prices.co/providers/lumimeds
+compounded_tirzepatide,Forva Health,forva-health,$179 every 4 weeks,583,1167,2333,$0 consult included,Free 2-day shipping,First renewal 3 days early. Cancel before renewal or 72h+ before dispensing,"Bills every 28 days (13 fills/yr, not 12) | Intro order is $154, then renews at $179 (+$25)",https://glp1prices.co/providers/forva-health
+compounded_tirzepatide,PlexusDx,plexusdx,$189 a month,567,1134,2268,,2-day shipping,,,https://glp1prices.co/providers/plexusdx
+compounded_tirzepatide,Brightmeds,brightmeds,$199 a month,597,1194,2388,,,,,https://glp1prices.co/providers/brightmeds
+compounded_tirzepatide,PrescribedRX,prescribedrx,$199 a month,597,1194,2388,,,,,https://glp1prices.co/providers/prescribedrx
+compounded_tirzepatide,Gala Health,gala-health,$179 every 4 weeks,583,1167,2333,,,,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/gala-health
+compounded_tirzepatide,Effecty,effecty,$235 a month,705,1410,2820,,Free 2-day shipping,,,https://glp1prices.co/providers/effecty
+compounded_tirzepatide,GoProLean,goprolean,$239 for 1 month,717,1434,2868,,,,,https://glp1prices.co/providers/goprolean
+compounded_tirzepatide,Leland Health,leland-health,$219 every 4 weeks,714,1427,2855,$0 consult included,Free 2-day cold shipping,Billed every 4 weeks; pause or cancel anytime,"Bills every 28 days (13 fills/yr, not 12) | Intro order is $194, then renews at $219 (+$25)",https://glp1prices.co/providers/leland-health
+compounded_tirzepatide,DoctorAdam,doctoradam,$244 a month,732,1464,2928,$0 consult included,Shipping included,,,https://glp1prices.co/providers/doctoradam
+compounded_tirzepatide,Arbor,arbor,$249 a month,747,1494,2988,$0 consult included,Free 2-day shipping,"Cancel in the Arbor patient portal, or message its support team",,https://glp1prices.co/providers/arbor
+compounded_tirzepatide,Pallas Health,pallas-health,$249 every 28 days,866,1813,3762,$0 consult ($0 until prescribed),Free shipping included,Renews every 4 weeks; pause or cancel anytime,"Bills every 28 days (13 fills/yr, not 12) | Dose step-up adds +$55/mo by month 6 (15 mg)",https://glp1prices.co/providers/pallas-health
+compounded_tirzepatide,You + Me,you-and-me,$299 a month,897,1794,3588,,,,,https://glp1prices.co/providers/you-and-me
+compounded_tirzepatide,Bodybuilding Health+,bodybuilding-health,$269 a month,807,1614,3228,,,,,https://glp1prices.co/providers/bodybuilding-health
+compounded_tirzepatide,Wellorithm,wellorithm,$269 a month,807,1614,3228,,,,"Intro order is $247, then renews at $269 (+$22)",https://glp1prices.co/providers/wellorithm
+compounded_tirzepatide,VevaMD,vevamd,$299 a month,897,1794,3588,,,,,https://glp1prices.co/providers/vevamd
+compounded_tirzepatide,HealSend,healsend,$279 a month,909,1818,3637,,,,"Bills every 28 days (13 fills/yr, not 12) | Intro order is $159, then renews at $279 (+$120)",https://glp1prices.co/providers/healsend
+compounded_tirzepatide,Tides Health,tides-health,$289 every 4 weeks,942,1884,3767,$0 consult included,Free shipping included,Auto-renews; cancel anytime before renewal,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/tides-health
+compounded_tirzepatide,Aayu Well,aayu-well,$300 every 4 weeks,978,1955,3911,,Shipping included,At least 2 days before the renewal date,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/aayu-well
+compounded_tirzepatide,HeliMeds,helimeds,$285 every 4 weeks,929,1858,3715,,,One-time purchase option (no subscription),"Bills every 28 days (13 fills/yr, not 12) | Intro order is $235, then renews at $285 (+$50)",https://glp1prices.co/providers/helimeds
+compounded_tirzepatide,MEDVi,medvi,$299 a month,974,1949,3898,$0 consult included,Free expedited shipping,Auto-renews; cancel 72h+ before billing,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/medvi
+compounded_tirzepatide,Sipra,sipra,$299 every 28 days,974,1949,3898,,,,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/sipra
+compounded_tirzepatide,Elevated Health,elevated-health,$359 a month,1077,2154,4308,,,,"Intro order is $259, then renews at $359 (+$100)",https://glp1prices.co/providers/elevated-health
+compounded_tirzepatide,EverPrime,everprime,$329 a month,987,1974,3948,,,,,https://glp1prices.co/providers/everprime
+compounded_tirzepatide,Elara Health and Wellness,elara-health,$339 every 4 weeks,1105,2210,4419,$0 consult included,Shipping included,,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/elara-health
+compounded_tirzepatide,Kora MD,kora-md,$389 a month,1167,2334,4668,$0 consult included,Free expedited shipping,Auto-renews; cancel 72h+ before billing,"Intro order is $198, then renews at $389 (+$191)",https://glp1prices.co/providers/kora-md
+compounded_tirzepatide,Found,found-health,$339 every 28 days,1105,2210,4419,,,Cancel or pause 24 hours or more before the renewal is charged,"Bills every 28 days (13 fills/yr, not 12) | Intro order is $199, then renews at $339 (+$140)",https://glp1prices.co/providers/found-health
+compounded_tirzepatide,WeightCare,weightcare,$499 a month,1497,2994,5988,,,,,https://glp1prices.co/providers/weightcare
+compounded_semaglutide,Collective,collective,$59 a month + $199 yearly membership,376,553,907,$0 consult (in $199 annual fee),Free 2-day cold shipping,Cancel anytime online (21-day free membership trial),$199/yr membership bills day 22 (after 21-day trial),https://glp1prices.co/providers/collective
+compounded_semaglutide,Eden,eden,$99 a month,297,594,1188,$0 consult included,Free expedited shipping,Cancel 48h+ before renewal,,https://glp1prices.co/providers/eden
+compounded_semaglutide,Embody,embody,$79 a month,237,474,948,$0 consult included,Free expedited shipping,Auto-renews; cancel 72h+ before billing,,https://glp1prices.co/providers/embody
+compounded_semaglutide,FeelGood,feelgood,$89 a month,267,534,1068,$0 consult included,Free 1-2 day shipping,Cancel anytime before pharmacy dispatch,,https://glp1prices.co/providers/feelgood
+compounded_semaglutide,Direct Meds,direct-meds,$79 a month,257,515,1030,$0 consult included,Free 1-2 day shipping,Auto-renews; cancel anytime in portal,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/direct-meds
+compounded_semaglutide,Sprout Health,sprout-health,$79 every 28 days,257,515,1030,$0 consult included,Free shipping included,Auto-renews; cancel 48h+ before billing,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/sprout-health
+compounded_semaglutide,T·TIME,t-time,$297 for a 90-day supply,301,602,1205,$0 consult included,Shipping included,,,https://glp1prices.co/providers/t-time
+compounded_semaglutide,FlatRx,flatrx,$99 a month,297,594,1188,$0 consult included,Free shipping included,Auto-renews; cancel before next billing,,https://glp1prices.co/providers/flatrx
+compounded_semaglutide,MaxLife,maxlife,$89 a month,267,534,1068,$0 consult included,Free expedited shipping,No contract; cancel anytime before next cycle,,https://glp1prices.co/providers/maxlife
+compounded_semaglutide,Lttl,lttl,$99 a month,297,594,1188,$0 consult included,Overnight shipping,,,https://glp1prices.co/providers/lttl
+compounded_semaglutide,Biotech Lifestyle,biotech-lifestyle,$103 a month,321,698,1466,,Next-day shipping,,Dose step-up adds +$25/mo by month 6 (2.4 mg),https://glp1prices.co/providers/biotech-lifestyle
+compounded_semaglutide,Wellmedr,wellmedr,$99 every 21 days,430,860,1721,$0 consult included,Free shipping included,21-day plan auto-renews every 21 days; cancel anytime,"Bills every 21 days (4 bills in 84 days, not monthly)",https://glp1prices.co/providers/wellmedr
+compounded_semaglutide,Affinity Direct,affinity-direct,$143.65 every 28 days,482,1024,2127,$0 consult included,Free 2-day shipping,One-time purchase or cancel auto-refill anytime,"Bills every 28 days (13 fills/yr, not 12) | Dose step-up adds +$28/mo by month 6 (2.4 mg)",https://glp1prices.co/providers/affinity-direct
+compounded_semaglutide,NexLife,nexlife,$109 every 4 weeks,355,710,1421,$0 consult included,Free expedited shipping,30-day cancel notice on monthly (1 extra renewal billed),"Bills every 28 days (13 fills/yr, not 12) | 30-day cancel notice bills 1 extra cycle",https://glp1prices.co/providers/nexlife
+compounded_semaglutide,Join Luma,join-luma,$119 a month,357,714,1428,$0 consult included,Free 2-day shipping,,,https://glp1prices.co/providers/join-luma
+compounded_semaglutide,bmiMD,bmimd,$119 a month,357,714,1428,,,,,https://glp1prices.co/providers/bmimd
+compounded_semaglutide,Shed,shed,$129 a month,387,774,1548,,,,,https://glp1prices.co/providers/shed
+compounded_semaglutide,Gala Health,gala-health,$119 every 4 weeks,388,776,1551,,,,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/gala-health
+compounded_semaglutide,PrescribedRX,prescribedrx,$140 a month,420,840,1680,,,,,https://glp1prices.co/providers/prescribedrx
+compounded_semaglutide,Lito Health,lito-health,$139 a month,423,846,1691,$0 consult ($0 if not approved),Free 1-2 day shipping,Auto-renews; cancel anytime before renewal,"Intro order is $109, then renews at $139 (+$30)",https://glp1prices.co/providers/lito-health
+compounded_semaglutide,ElliotMeds,elliotmeds,$149 a month,447,894,1788,$0 consult (full refund if declined),Free overnight shipping,One-time purchase (no auto-refill),,https://glp1prices.co/providers/elliotmeds
+compounded_semaglutide,Leland Health,leland-health,$129 every 4 weeks,420,841,1682,$0 consult included,Free 2-day cold shipping,Billed every 4 weeks; pause or cancel anytime,"Bills every 28 days (13 fills/yr, not 12) | Intro order is $104, then renews at $129 (+$25)",https://glp1prices.co/providers/leland-health
+compounded_semaglutide,Gimme Care,gimme-care,$149 a month,447,894,1788,,,Do it before the cutoff date shown when you bought the plan,,https://glp1prices.co/providers/gimme-care
+compounded_semaglutide,MEDGm,medgm,$139 a month,417,834,1668,,,,,https://glp1prices.co/providers/medgm
+compounded_semaglutide,Brightmeds,brightmeds,$149 a month,447,894,1788,,,,,https://glp1prices.co/providers/brightmeds
+compounded_semaglutide,Forva Health,forva-health,$139 every 4 weeks,453,906,1812,$0 consult included,Free 2-day shipping,First renewal 3 days early. Cancel before renewal or 72h+ before dispensing,"Bills every 28 days (13 fills/yr, not 12) | Intro order is $114, then renews at $139 (+$25)",https://glp1prices.co/providers/forva-health
+compounded_semaglutide,Brello Health,brello,$133 a month average,473,946,1891,,,,,https://glp1prices.co/providers/brello
+compounded_semaglutide,Effecty,effecty,$170 a month,510,1020,2040,,Free 2-day shipping,,,https://glp1prices.co/providers/effecty
+compounded_semaglutide,PlexusDx,plexusdx,$149 a month,447,894,1788,,2-day shipping,,,https://glp1prices.co/providers/plexusdx
+compounded_semaglutide,LumiMeds,lumimeds,$169 a month,507,1014,2028,$0 consult included,Shipping included,,,https://glp1prices.co/providers/lumimeds
+compounded_semaglutide,Arbor,arbor,$179 a month,537,1074,2148,$0 consult included,Free 2-day shipping,"Cancel in the Arbor patient portal, or message its support team",,https://glp1prices.co/providers/arbor
+compounded_semaglutide,You + Me,you-and-me,$199 a month,597,1194,2388,,,,,https://glp1prices.co/providers/you-and-me
+compounded_semaglutide,GoProLean,goprolean,$191 for 1 month,573,1146,2292,,,,,https://glp1prices.co/providers/goprolean
+compounded_semaglutide,VevaMD,vevamd,$199 a month,597,1194,2388,,,,,https://glp1prices.co/providers/vevamd
+compounded_semaglutide,Aayu Well,aayu-well,$200 every 4 weeks,652,1304,2607,,Shipping included,At least 2 days before the renewal date,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/aayu-well
+compounded_semaglutide,Pallas Health,pallas-health,$199 every 28 days,649,1297,2594,$0 consult ($0 until prescribed),Free shipping included,Renews every 4 weeks; pause or cancel anytime,"Bills every 28 days (13 fills/yr, not 12) | Intro order is $139, then renews at $199 (+$60)",https://glp1prices.co/providers/pallas-health
+compounded_semaglutide,Tides Health,tides-health,$199 every 4 weeks,649,1297,2594,$0 consult included,Free shipping included,Auto-renews; cancel anytime before renewal,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/tides-health
+compounded_semaglutide,MEDVi,medvi,$199 a month,649,1297,2594,$0 consult included,Free expedited shipping,Auto-renews; cancel 72h+ before billing,"Bills every 28 days (13 fills/yr, not 12) | Intro order is $99, then renews at $199 (+$100)",https://glp1prices.co/providers/medvi
+compounded_semaglutide,Sipra,sipra,$199 every 28 days,649,1297,2594,,,,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/sipra
+compounded_semaglutide,Wellorithm,wellorithm,$239 a month,717,1434,2868,,,,"Intro order is $147, then renews at $239 (+$92)",https://glp1prices.co/providers/wellorithm
+compounded_semaglutide,HeliMeds,helimeds,$225 every 4 weeks,733,1467,2933,,,One-time purchase option (no subscription),"Bills every 28 days (13 fills/yr, not 12) | Intro order is $175, then renews at $225 (+$50)",https://glp1prices.co/providers/helimeds
+compounded_semaglutide,EverPrime,everprime,$249 a month,747,1494,2988,,,,,https://glp1prices.co/providers/everprime
+compounded_semaglutide,Kora MD,kora-md,$279 a month,837,1674,3348,$0 consult included,Free expedited shipping,Auto-renews; cancel 72h+ before billing,"Intro order is $117, then renews at $279 (+$162)",https://glp1prices.co/providers/kora-md
+compounded_semaglutide,Elara Health and Wellness,elara-health,$249 every 4 weeks,811,1623,3246,$0 consult included,Shipping included,,"Bills every 28 days (13 fills/yr, not 12)",https://glp1prices.co/providers/elara-health
+compounded_semaglutide,Elevated Health,elevated-health,$296 a month,888,1776,3552,,,,"Intro order is $196, then renews at $296 (+$100)",https://glp1prices.co/providers/elevated-health
+compounded_semaglutide,HealSend,healsend,$259 a month,844,1688,3376,,,,"Bills every 28 days (13 fills/yr, not 12) | Intro order is $139, then renews at $259 (+$120)",https://glp1prices.co/providers/healsend
+compounded_semaglutide,Found,found-health,$269 every 28 days,877,1753,3507,,,Cancel or pause 24 hours or more before the renewal is charged,"Bills every 28 days (13 fills/yr, not 12) | Intro order is $149, then renews at $269 (+$120)",https://glp1prices.co/providers/found-health
+compounded_semaglutide,WeightCare,weightcare,$399 a month,1197,2394,4788,,,,,https://glp1prices.co/providers/weightcare
+fda_zepbound_vials,Zepbound (LillyDirect),fda_zepbound_vials,"$299 (2.5 mg), $399 (5 mg), $449 (7.5 to 15 mg) every 28 days (refill within 45 days; prescriber visit separate)",1147,2494,5637,Prescriber visit separate,Free pickup or delivery,Pay per refill,Refill window applies,https://glp1prices.co/brands/zepbound
+fda_zepbound_vials_telehealth,Forva Health (Zepbound),forva-health,Maker fills + Forva Health care,1334,2888,NaN,Online prescriber included,Standard pharmacy shipping,See clinic page,,https://glp1prices.co/providers/forva-health
+fda_zepbound_vials_telehealth,Ro (Zepbound),ro,Maker fills + Ro care,1484,3278,NaN,Online prescriber included,Standard pharmacy shipping,See clinic page,,https://glp1prices.co/providers/ro
+fda_wegovy_pen,Wegovy (NovoCare),fda_wegovy_pen,$349 every 28 days across 0.25 to 2.4 mg pens (prescriber visit separate; 13 fills cover 364 days),1047,2094,4537,Prescriber visit separate,Free pickup or delivery,Pay per refill,Refill window applies,https://glp1prices.co/brands/wegovy
+fda_wegovy_pen_telehealth,Forva Health (Wegovy),forva-health,Maker fills + Forva Health care,1234,2488,NaN,Online prescriber included,Standard pharmacy shipping,See clinic page,,https://glp1prices.co/providers/forva-health
+fda_wegovy_pen_telehealth,Ro (Wegovy),ro,Maker fills + Ro care,1234,2578,NaN,Online prescriber included,Standard pharmacy shipping,See clinic page,,https://glp1prices.co/providers/ro
+fda_wegovy_pen_telehealth,LifeMD (Wegovy),lifemd,Maker fills + LifeMD care,1384,2878,NaN,Online prescriber included,Standard pharmacy shipping,See clinic page,,https://glp1prices.co/providers/lifemd

@@ -1,0 +1,40 @@
+{
+  "profile": "tabular-data-package",
+  "name": "glp1prices-us-cash-price-index-2027-01-01",
+  "title": "GLP1Prices.co January 1, 2027 US Per-Dose & Titration GLP-1 Cash Price Index",
+  "version": "2027.01.01",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "homepage": "https://glp1prices.co/tools/titration-cost-calculator",
+  "resources": [
+    {
+      "name": "by-dose",
+      "path": "glp1prices-2027-01-01-by-dose.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "titration-90d-6mo",
+      "path": "glp1prices-2027-01-01-titration-90d-6mo.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "full-index",
+      "path": "glp1prices-2027-01-01-full-index.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "summary-json",
+      "path": "glp1prices-2027-01-01-by-dose.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}

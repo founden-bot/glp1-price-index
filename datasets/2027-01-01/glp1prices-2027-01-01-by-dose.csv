@@ -1,0 +1,28 @@
+category,medicine,dose,lowest_month_to_month,lowest_all_plans,median_monthly_usd,providers_count,full_year_cash_usd,full_year_online_clinic,canonical_url
+compounded,Compounded tirzepatide,2.5 mg,$69 a month + $199 yearly membership at Collective,$780 every 12 months at Wellmedr (12-month plan),235,475,2820,$69 a month + $199 yearly membership at Collective,https://glp1prices.co/tirzepatide/2-5-mg
+compounded,Compounded tirzepatide,5 mg,$69 a month + $199 yearly membership at Collective,$780 every 12 months at Wellmedr (12-month plan),225,241,2700,$69 a month + $199 yearly membership at Collective,https://glp1prices.co/tirzepatide/5-mg
+compounded,Compounded tirzepatide,7.5 mg,$69 a month + $199 yearly membership at Collective,$780 every 12 months at Wellmedr (12-month plan),235,239,2820,$69 a month + $199 yearly membership at Collective,https://glp1prices.co/tirzepatide/7-5-mg
+compounded,Compounded tirzepatide,10 mg,$69 a month + $199 yearly membership at Collective,$780 every 12 months at Wellmedr (12-month plan),239,241,2868,$69 a month + $199 yearly membership at Collective,https://glp1prices.co/tirzepatide/10-mg
+compounded,Compounded tirzepatide,12.5 mg,$69 a month + $199 yearly membership at Collective,$780 every 12 months at Wellmedr (12-month plan),239,239,2868,$69 a month + $199 yearly membership at Collective,https://glp1prices.co/tirzepatide/12-5-mg
+compounded,Compounded tirzepatide,15 mg,$69 a month + $199 yearly membership at Collective,$780 every 12 months at Wellmedr (12-month plan),239,236,2868,$69 a month + $199 yearly membership at Collective,https://glp1prices.co/tirzepatide/15-mg
+compounded,Compounded semaglutide,0.25 mg,from $49 a month at JoinSkinny,$420 every 12 months at Wellmedr (12-month plan),175,474,2100,from $49 a month at JoinSkinny,https://glp1prices.co/semaglutide/0-25-mg
+compounded,Compounded semaglutide,0.5 mg,from $49 a month at JoinSkinny,$420 every 12 months at Wellmedr (12-month plan),169,226,2028,from $49 a month at JoinSkinny,https://glp1prices.co/semaglutide/0-5-mg
+compounded,Compounded semaglutide,1 mg,from $49 a month at JoinSkinny,$420 every 12 months at Wellmedr (12-month plan),170,228,2040,from $49 a month at JoinSkinny,https://glp1prices.co/semaglutide/1-mg
+compounded,Compounded semaglutide,1.7 mg,from $49 a month at JoinSkinny,$420 every 12 months at Wellmedr (12-month plan),171,217,2052,from $49 a month at JoinSkinny,https://glp1prices.co/semaglutide/1-7-mg
+compounded,Compounded semaglutide,2 mg,from $49 a month at JoinSkinny,$420 every 12 months at Wellmedr (12-month plan),170,212,2040,from $49 a month at JoinSkinny,https://glp1prices.co/semaglutide/2-mg
+compounded,Compounded semaglutide,2.4 mg,from $49 a month at JoinSkinny,$420 every 12 months at Wellmedr (12-month plan),172,217,2064,from $49 a month at JoinSkinny,https://glp1prices.co/semaglutide/2-4-mg
+fda_approved_brand,Zepbound,2.5 mg,$299 at LillyDirect,$299 at LillyDirect,299,,3887,"$4,715 at Forva Health",https://glp1prices.co/brands/zepbound
+fda_approved_brand,Zepbound,5 mg,$399 at LillyDirect,$399 at LillyDirect,399,,5187,"$6,015 at Forva Health",https://glp1prices.co/brands/zepbound
+fda_approved_brand,Zepbound,7.5 to 15 mg,$449 at LillyDirect,$449 at LillyDirect,449,,5837,"$6,665 at Forva Health",https://glp1prices.co/brands/zepbound
+fda_approved_brand,Wegovy pen,0.25 to 2.4 mg,$349 at NovoCare,$349 at NovoCare,349,,4537,"$5,365 at Forva Health",https://glp1prices.co/brands/wegovy
+fda_approved_brand,Wegovy pen,7.2 mg,$399 at NovoCare,$399 at NovoCare,399,,5187,"$6,015 at Forva Health",https://glp1prices.co/brands/wegovy
+fda_approved_brand,Wegovy pill,1.5 mg,$149 at NovoCare,$149 at NovoCare,149,,1788,"$2,616 at Forva Health",https://glp1prices.co/brands/wegovy
+fda_approved_brand,Wegovy pill,4 mg,$199 at NovoCare,$199 at NovoCare,199,,2388,"$3,216 at Forva Health",https://glp1prices.co/brands/wegovy
+fda_approved_brand,Wegovy pill,9 and 25 mg,$299 at NovoCare,$299 at NovoCare,299,,3588,"$4,416 at Forva Health",https://glp1prices.co/brands/wegovy
+fda_approved_brand,Foundayo,0.8 mg,$149 at LillyDirect,$149 at LillyDirect,149,,1788,"$2,616 at Forva Health",https://glp1prices.co/brands/foundayo
+fda_approved_brand,Foundayo,2.5 mg,$199 at LillyDirect,$199 at LillyDirect,199,,2388,"$3,576 at Sesame",https://glp1prices.co/brands/foundayo
+fda_approved_brand,Foundayo,5.5 and 9 mg,$299 at LillyDirect,$299 at LillyDirect,299,,3588,"$4,776 at Sesame",https://glp1prices.co/brands/foundayo
+fda_approved_brand,Foundayo,14.5 and 17.2 mg,$299 at LillyDirect,$299 at LillyDirect,299,,3588,"$4,416 at Forva Health",https://glp1prices.co/brands/foundayo
+fda_approved_brand,Ozempic,0.25 to 1 mg,$349 at NovoCare,$349 at NovoCare,349,,4537,"$5,725 at Sesame",https://glp1prices.co/brands/ozempic
+fda_approved_brand,Ozempic,2 mg,$499 at NovoCare,$499 at NovoCare,499,,6487,"$7,675 at Sesame",https://glp1prices.co/brands/ozempic
+fda_approved_brand,Mounjaro,2.5 to 15 mg,$499 at LillyDirect,$499 at LillyDirect,499,,6487,"$8,424 at Found",https://glp1prices.co/brands/mounjaro
