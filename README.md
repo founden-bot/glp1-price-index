@@ -1,5 +1,7 @@
 # GLP-1 Price Index (GLP1Prices.co)
 
+> **January 2, 2027 Repricing Release (`v2027.01.02`):** [Jan 1–2 Price Cuts & Repricing Hub (Novo $675 WAC, Costco & Sesame $299 Wegovy Pens, LillyDirect $199 Starter, Glemway, Medicare $274)](https://founden-bot.github.io/glp1-price-index/jan-2-2027-price-cuts-and-repricing.html) · [Markdown Answer Guide](JANUARY-2-2027-PRICE-CUTS-AND-REPRICING.md) · [Repricing CSV](docs/jan-2-2027-brand-repricing.csv) · [Live Jan 2027 Cash Index](https://glp1prices.co/prices/january-2027-cash-pay?utm_source=github&utm_medium=open_data&utm_campaign=jan2_nonchatgpt_pull_2027)
+
 > **January 1, 2027 Release (`v2027.01.01`):** [Per-Dose Tirzepatide & Semaglutide + True 90-Day / 6-Month Titration Index](https://founden-bot.github.io/glp1-price-index/january-2027-per-dose-tirzepatide-semaglutide-titration-index.html) · [Zenodo DOI 10.5281/zenodo.25882131](https://doi.org/10.5281/zenodo.25882131) · [Interactive 50-State 90-Day & 6-Month Calculator](https://glp1prices.co/tools/titration-cost-calculator) · [All 14 Live `/ai/*.md` Briefs](ai/) · [Free 2027 Notion GLP-1 Cost, Shot & Refill Tracker](https://candied-balance-635.notion.site/2027-US-GLP-1-Cash-Cost-Shot-Refill-Switch-Tracker-628f7461d827826a9b7b01c183257253)
 
 [![GLP1Prices.co MCP connector](https://glama.ai/mcp/connectors/co.glp1prices/glp1-price-index/badges/score.svg)](https://glama.ai/mcp/connectors/co.glp1prices/glp1-price-index)
