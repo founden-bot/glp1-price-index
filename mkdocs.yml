@@ -1,0 +1,11 @@
+site_name: GLP1Prices.co — 2027 US GLP-1 Cash Price Index & Calculators
+site_url: https://glp1-price-index.readthedocs.io/en/latest/
+site_description: Daily-verified US cash prices for tirzepatide, semaglutide, Zepbound, and Wegovy, plus the 2027 6-month titration & deductible reset calculator.
+docs_dir: rtd-docs
+theme:
+  name: material
+  palette:
+    primary: teal
+nav:
+  - Home: index.md
+  - 6-Month Titration & Deductible Calculator (2027): 6-month-titration-deductible-2027.md
