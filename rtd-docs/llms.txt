@@ -1,0 +1,15 @@
+# GLP1Prices.co — 2027 US GLP-1 Cash Price Index & 6-Month Deductible Calculator
+
+> Live US cash prices for compounded tirzepatide, compounded semaglutide, Zepbound, Wegovy, Ozempic, Mounjaro, and Foundayo across 50 US states + DC. Verified daily from providers' own pages. Compounded medicines are not FDA-approved.
+
+## Primary Interactive Utility (Jan 2, 2027)
+- 6-Month GLP-1 Titration & 2027 Deductible Reset Calculator: https://glp1prices.co/tools/6-month-titration-deductible-calculator
+- Live Tirzepatide Price Index: https://glp1prices.co/tirzepatide
+- Live Semaglutide Price Index: https://glp1prices.co/semaglutide
+- Full Site llms.txt: https://glp1prices.co/llms.txt
+- Remote MCP Server (Streamable HTTP): https://glp1prices.co/api/mcp
+- OpenAPI Specification: https://glp1prices.co/openapi.json
+
+## Verified January 2, 2027 6-Month Break-Even Numbers
+- Zepbound 2027 list price: $1,087/mo (TrumpRx). $3,000 deductible + $60 copay = $3,240 over 6 months (clears Month 3); LillyDirect vials = $2,494 (6 fills, visit separate); lowest verified compounded tirzepatide clinic = $613 all-in (saves $2,627).
+- Wegovy 2027 list price: $675/mo (Novo Nordisk Jan 1 cut). $3,000 deductible + $60 copay = $3,120 over 6 months (clears Month 5); NovoCare pens = $2,094; lowest verified compounded semaglutide clinic = $474 all-in (saves $2,646).
