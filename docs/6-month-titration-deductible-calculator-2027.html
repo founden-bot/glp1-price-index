@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>2027 6-Month GLP-1 Titration &amp; Deductible Reset Cash Calculator | GLP1Prices.co</title>
+<meta name="description" content="Interactive 2027 6-month GLP-1 dose-titration and deductible-reset calculator comparing Zepbound ($1,087 WAC) and Wegovy ($675 Jan 1 WAC) insurance bills against LillyDirect, NovoCare, and 55 live-verified US cash telehealth clinics." />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"2027 6-Month GLP-1 Titration & Deductible Reset Cash Calculator","url":"https://glp1prices.co/tools/6-month-titration-deductible-calculator","applicationCategory":"HealthApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}
+</script>
+<style>
+:root { --brand:#006747; --brand-dark:#005238; --bg:#f8faf9; --card:#ffffff; --ink:#111c17; --muted:#4b5c54; --border:#d7e2dc; }
+* { box-sizing:border-box; }
+body { margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; background:var(--bg); color:var(--ink); line-height:1.45; }
+.wrap { max-width:860px; margin:0 auto; padding:20px 16px 36px; }
+.top { display:flex; align-items:center; justify-content:space-between; gap:12px; padding-bottom:14px; border-bottom:1px solid var(--border); margin-bottom:18px; }
+.logo { font-weight:700; font-size:18px; color:var(--brand); text-decoration:none; display:flex; align-items:center; gap:8px; }
+.pill { font-size:11px; color:var(--muted); border:1px solid var(--border); border-radius:999px; padding:3px 10px; background:#fff; }
+h1 { font-size:24px; margin:0 0 8px; line-height:1.2; }
+.sub { font-size:14px; color:var(--muted); margin:0 0 18px; }
+.card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:16px; margin-bottom:14px; }
+.grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(175px,1fr)); gap:12px; }
+label { display:block; font-size:12px; font-weight:600; margin-bottom:5px; }
+select,input { width:100%; height:38px; border:1px solid var(--border); border-radius:8px; padding:0 10px; font-size:14px; background:#fff; color:var(--ink); }
+.seg { display:grid; grid-template-columns:1fr 1fr; gap:6px; }
+.seg button { height:38px; border:1px solid var(--border); border-radius:8px; background:#fff; font-weight:600; font-size:13px; cursor:pointer; color:var(--ink); }
+.seg button.on { background:var(--brand); border-color:var(--brand); color:#fff; }
+.cards3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:12px; margin-bottom:14px; }
+.kpi { background:#fff; border:1px solid var(--border); border-radius:12px; padding:14px; }
+.kpi.hi { border-color:var(--brand); }
+.kpi .lbl { font-size:12px; color:var(--muted); }
+.kpi .val { font-size:26px; font-weight:700; font-variant-numeric:tabular-nums; margin:4px 0; }
+.kpi.hi .val { color:var(--brand); }
+.kpi .note { font-size:12px; color:var(--muted); margin:0; }
+table { width:100%; border-collapse:collapse; font-size:13px; }
+th,td { padding:8px 10px; border-bottom:1px solid var(--border); text-align:left; }
+th { background:#f1f5f3; font-size:12px; color:var(--muted); }
+.num { text-align:right; font-variant-numeric:tabular-nums; font-weight:600; }
+.cta-box { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; background:#eef6f2; border:1px solid #b9d7c9; border-radius:12px; padding:16px; }
+.cta { display:inline-block; background:var(--brand); color:#fff; text-decoration:none; font-weight:600; font-size:14px; padding:11px 18px; border-radius:8px; }
+.cta:hover { background:var(--brand-dark); }
+.foot { font-size:11px; color:var(--muted); margin-top:16px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="logo" href="https://glp1prices.co/tools/6-month-titration-deductible-calculator?utm_source=github_pages&utm_medium=tool&utm_campaign=jan2_6mo_deductible_calc_2027" target="_blank" rel="noopener">GLP1Prices.co</a>
+    <span class="pill">Verified Jan 2, 2027 · US Cash Index</span>
+  </div>
+  <h1>2027 6-Month GLP-1 Titration &amp; Deductible Reset Calculator</h1>
+  <p class="sub">Compare Month 1 through Month 6 out-of-pocket costs across a reset 2027 deductible, formulary denial, or PA delay against LillyDirect, NovoCare, and 55 live-verified US cash telehealth clinics. Compounded medicines are not FDA-approved.</p>
+
+  <div class="card">
+    <div class="grid">
+      <div>
+        <label>1. Medication</label>
+        <div class="seg">
+          <button id="b-tirz" class="on" type="button" onclick="setDrug('tirzepatide')">Tirzepatide</button>
+          <button id="b-sema" type="button" onclick="setDrug('semaglutide')">Semaglutide</button>
+        </div>
+      </div>
+      <div>
+        <label for="sit">2. 2027 Insurance situation</label>
+        <select id="sit" onchange="calc()">
+          <option value="deductible">2027 deductible reset</option>
+          <option value="denied">Insurance denied / dropped</option>
+          <option value="pa_bridge">PA stalled (2-mo bridge)</option>
+          <option value="government">Medicare / Medicaid / TRICARE</option>
+        </select>
+      </div>
+      <div>
+        <label for="ded">3. Remaining deductible ($)</label>
+        <input id="ded" type="number" min="0" max="12000" step="100" value="3000" oninput="calc()" />
+      </div>
+      <div>
+        <label for="copay">4. Copay after deductible ($)</label>
+        <input id="copay" type="number" min="0" max="500" step="10" value="60" oninput="calc()" />
+      </div>
+      <div>
+        <label for="hsa">5. 2027 HSA/FSA tax bracket</label>
+        <select id="hsa" onchange="calc()">
+          <option value="0">No HSA/FSA tax offset</option>
+          <option value="12">12% bracket</option>
+          <option value="22">22% bracket</option>
+          <option value="24">24% bracket</option>
+          <option value="32">32% bracket</option>
+        </select>
+      </div>
+      <div>
+        <label for="state">6. US State</label>
+        <select id="state" onchange="calc()">
+          <option value="ALL">All US states + DC</option>
+          <option value="TX">Texas</option><option value="CA">California</option><option value="FL">Florida</option>
+          <option value="NY">New York</option><option value="IL">Illinois</option><option value="OH">Ohio</option>
+          <option value="PA">Pennsylvania</option><option value="GA">Georgia</option><option value="NC">North Carolina</option>
+          <option value="NJ">New Jersey</option><option value="VA">Virginia</option><option value="WA">Washington</option>
+          <option value="AZ">Arizona</option><option value="CO">Colorado</option><option value="MI">Michigan</option>
+        </select>
+      </div>
+    </div>
+  </div>
+
+  <div class="cards3">
+    <div class="kpi"><div class="lbl" id="k1-lbl">2027 insurance plan (6 mo)</div><div class="val" id="k1-val">$3,240</div><p class="note" id="k1-note"></p></div>
+    <div class="kpi"><div class="lbl" id="k2-lbl">Maker self-pay (6 mo)</div><div class="val" id="k2-val">$2,494</div><p class="note" id="k2-note"></p></div>
+    <div class="kpi hi"><div class="lbl" id="k3-lbl">Lowest verified cash clinic (6 mo)</div><div class="val" id="k3-val">$613</div><p class="note" id="k3-note"></p></div>
+  </div>
+
+  <div class="card">
+    <table>
+      <thead><tr><th>Month</th><th>Dose</th><th class="num">2027 Plan</th><th class="num">Maker Cash</th><th class="num">Lowest Cash Clinic</th></tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </div>
+
+  <div class="cta-box">
+    <div>
+      <strong>See all 55 live-verified US clinics for your exact scenario &amp; state</strong>
+      <div style="font-size:13px;color:var(--muted);margin-top:2px;">Includes separate membership fees, dose step-ups, cancel rules, and live checkout codes.</div>
+    </div>
+    <a id="deep-cta" class="cta" href="https://glp1prices.co/tools/6-month-titration-deductible-calculator?utm_source=github_pages&utm_medium=tool&utm_campaign=jan2_6mo_deductible_calc_2027" target="_blank" rel="noopener">Open Full 50-State Calculator &rarr;</a>
+  </div>
+
+  <p class="foot">Live 2027 benchmarks verified Jan 2, 2027 on GLP1Prices.co: Zepbound $1,087 list (TrumpRx) / LillyDirect vials $299–$449; Wegovy $675 list (Novo Nordisk Jan 1 cut) / NovoCare $349. Compounded GLP-1 medications are not FDA-approved. Not medical or tax advice.</p>
+</div>
+<script>
+const CFG = {
+  tirzepatide: { brand:'Zepbound', maker:'LillyDirect', list:1087, doses:['2.5','5','7.5','10','12.5','15'], makerMo:[299,399,449,449,449,449], clinicMo:[268,69,69,69,69,69], clinic6:613, clinicNote:'Collective ($69/mo + $199/yr membership)' },
+  semaglutide: { brand:'Wegovy', maker:'NovoCare', list:675, doses:['0.25','0.5','1','1.7','2.4','2.4'], makerMo:[349,349,349,349,349,349], clinicMo:[79,79,79,79,79,79], clinic6:474, clinicNote:'Embody ($79/mo, $0 membership)' }
+};
+let drug = 'tirzepatide';
+const fmt = n => '$' + Math.round(n).toLocaleString('en-US');
+function setDrug(d) {
+  drug = d;
+  document.getElementById('b-tirz').className = d==='tirzepatide'?'on':'';
+  document.getElementById('b-sema').className = d==='semaglutide'?'on':'';
+  calc();
+}
+function calc() {
+  const c = CFG[drug];
+  const sit = document.getElementById('sit').value;
+  let rem = Math.max(0, Number(document.getElementById('ded').value)||0);
+  const copay = Math.max(0, Number(document.getElementById('copay').value)||0);
+  const hsa = Number(document.getElementById('hsa').value)||0;
+  const st = document.getElementById('state').value;
+  let planSum = 0, makerSum = 0, cleared = null;
+  let rows = '';
+  for (let i=0;i<6;i++) {
+    let bill = c.list;
+    if (sit==='deductible') {
+      if (rem<=0) bill = copay;
+      else if (rem>=c.list) { bill = c.list; rem -= c.list; if (rem===0 && !cleared) cleared = i+1; }
+      else { bill = Math.min(c.list, rem + Math.min(c.list-rem, copay)); rem = 0; if (!cleared) cleared = i+1; }
+    } else if (sit==='pa_bridge') {
+      bill = i < 2 ? c.list : copay;
+    }
+    planSum += bill; makerSum += c.makerMo[i];
+    rows += '<tr><td>Month '+(i+1)+'</td><td>'+c.doses[i]+' mg</td><td class="num">'+fmt(bill)+'</td><td class="num">'+fmt(c.makerMo[i])+'</td><td class="num">'+fmt(c.clinicMo[i])+'</td></tr>';
+  }
+  const netClinic = hsa > 0 ? Math.round(c.clinic6 * (1 - hsa/100)) : c.clinic6;
+  document.getElementById('tbody').innerHTML = rows + '<tr style="background:#f1f5f3;font-weight:700"><td colspan="2">6-Month Total</td><td class="num">'+fmt(planSum)+'</td><td class="num">'+fmt(makerSum)+'</td><td class="num">'+fmt(c.clinic6)+'</td></tr>';
+  document.getElementById('k1-val').textContent = fmt(planSum);
+  document.getElementById('k1-note').textContent = sit==='deductible' ? (cleared ? 'Deductible clears in Month '+cleared+' ('+c.brand+' '+fmt(c.list)+' list)' : fmt(rem)+' deductible still left after Month 6') : (sit==='pa_bridge' ? '2 months retail while awaiting PA + 4 copay fills' : '6 fills at '+c.brand+' '+fmt(c.list)+' 2027 list price');
+  document.getElementById('k2-lbl').textContent = c.maker+' '+c.brand+' cash (6 mo)';
+  document.getElementById('k2-val').textContent = fmt(makerSum);
+  document.getElementById('k2-note').textContent = 'Prescriber visit billed separately. '+(planSum>makerSum?'Saves '+fmt(planSum-makerSum)+' vs plan.':'');
+  document.getElementById('k3-val').textContent = fmt(netClinic);
+  document.getElementById('k3-note').textContent = c.clinicNote + (hsa>0?' (after '+hsa+'% HSA/FSA offset)':'') + (planSum>netClinic?'. Saves '+fmt(planSum-netClinic)+' vs plan.':'');
+  const qs = new URLSearchParams({drug, situation:sit, deductible:String(document.getElementById('ded').value||3000), copay:String(copay), state:st, hsa:String(hsa), utm_source:'github_pages', utm_medium:'tool', utm_campaign:'jan2_6mo_deductible_calc_2027'});
+  document.getElementById('deep-cta').href = 'https://glp1prices.co/tools/6-month-titration-deductible-calculator?' + qs.toString();
+}
+calc();
+</script>
+</body>
+</html>
