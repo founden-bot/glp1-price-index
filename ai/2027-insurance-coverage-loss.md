@@ -5,7 +5,7 @@ Updated Jan 2, 2027. Across 100 US plans audited from primary policy documents, 
 ## Priority January 1, 2027 Switch Hubs
 
 - All 2027 Exclusion Alternatives: https://glp1prices.co/coverage/2027-exclusion-alternatives
-- Lost Zepbound Coverage in 2027 (Zepbound from $299 every 28 days vs compounded tirzepatide shots, not FDA-approved, from $65 a month on a 12-month plan): https://glp1prices.co/coverage/lost-zepbound-coverage-2027
+- Lost Zepbound Coverage in 2027 (Zepbound from $299 a month vs compounded tirzepatide shots, not FDA-approved, from $65 a month on a 12-month plan): https://glp1prices.co/coverage/lost-zepbound-coverage-2027
 - Lost Wegovy Coverage in 2027 (Wegovy from $149 every 30 days vs compounded semaglutide shots, not FDA-approved, from $35 a month on a 12-month plan): https://glp1prices.co/coverage/lost-wegovy-coverage-2027
 - Employer & PBM Exclusions (CVS Caremark, Express Scripts, OptumRx, BCBS, State Plans): https://glp1prices.co/coverage/2027-employer-pbm-exclusions
 - For employers, a one-page sheet to send staff when the plan leaves out weight loss: https://glp1prices.co/coverage/for-employers
